@@ -1,0 +1,33 @@
+URL: https://dientutuyetnga.com/products/man-hinh-lcd-1-54-inch-tft-st7789-giao-tiep-spi
+TITLE: Màn Hình LCD 1.54 inch TFT ST7789 Giao Tiếp SPI
+PRICE_VND: 100000
+STOCK: {'available': True, 'inventory_quantity': -62}
+MM_TOKENS: ['26.5x25.5mm']
+---
+Size 26.5x25.5mm
+####
+Màn Hình LCD 1.54 inch TFT ST7789 Giao Tiếp SPI
+Thông số kỹ thuật :
+Điện áp : 3.3V
+Độ phân giải : 240x240điểm
+IC điều khiển ST7789
+Chế độ giao tiếp SPI
+Màu sắc RGB
+Số chân 8
+Chân giao tiếp
+GND
+: Chân nối đất (mass nguồn)
+VCC
+: Chân nguồn dương
+SCL
+: Tín hiệu xung clock
+SDA
+: Dây dữ liệu SPI
+RES
+: Chân reset (khởi động lại)
+DC
+: Chân chọn dữ liệu / lệnh
+CS
+: Tín hiệu chọn chip màn hình
+BLK
+: Điều khiển đèn nền (mặc định để hở; mức thấp sẽ tắt đèn nền)

@@ -1,0 +1,19 @@
+URL: https://dientutuyetnga.com/products/max98357-mach-khuech-dai-am-thanh-i2s-class-d
+TITLE: MAX98357 Mạch Khuếch Đại Âm Thanh I2S Class D
+PRICE_VND: 73000
+STOCK: {'available': True, 'inventory_quantity': -219}
+MM_TOKENS: []
+---
+ESP32- Raspberry
+####
+Ưu điểm bản MAX98357
+Sử dụng chip MAX98357 chất lượng cao.
+PCB gia công chắc chắn, linh kiện đầy đủ.
+Hoạt động ổn định, âm thanh sạch và ít nhiễu.
+Thích hợp cho ESP32, Raspberry Pi, Arduino và các dự án yêu cầu độ tin cậy cao.
+MAX98357 Mạch Khuếch Đại Âm Thanh I2S Class D
+hỗ trợ cho cả ESP32 - Raspberry Pi.
+Thống số kỹ thuật :
+Điện áp hoạt động : 2.5~5.5VDC
+Công suất : 3W
+Sơ đồ chân :

@@ -1,0 +1,15 @@
+URL: https://dientutuyetnga.com/products/everlight-do-line-mat-thu-hong-ngoai-itr9909
+TITLE: Everlight Dò Line Mắt Thu Hồng Ngoại ITR9909
+PRICE_VND: 7000
+STOCK: {'available': True, 'inventory_quantity': 55}
+MM_TOKENS: []
+---
+Điện áp : max 30V
+####
+Everlight Dò Line Mắt Thu Hồng Ngoại ITR9909
+Thông số kỹ thuât :
+Điện áp - Sự cố bộ phát cực thu (Tối đa) :30 V
+Dòng Collector (Ic) (Max) :50 mA
+Loại đầu ra :Transistor quang điện
+Nhiệt độ hoạt động :-25°C ~ 85°C
+Dip 4

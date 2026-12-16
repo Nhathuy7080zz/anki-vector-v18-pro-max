@@ -1,0 +1,16 @@
+URL: https://icdayroi.com/cam-bien-khoang-cach-tof-laser-radar-vl53l0x
+TITLE: None
+PRICE_VND: 45000
+STOCK: numstock: Còn hàng
+MM_TOKENS: ['10.5 x 13.3mm']
+---
+Cảm biến khoảng cách ToF laser radar VL53L0X sử dụng tia laser để đo khoảng cách đến vật thể với độ chính xác và ổn định cao, thích hợp cho các ứng dụng robot tránh vật cản, đo khoảng cách, đặc biệt các ứng dụng radar bằng tia laser
+Thông số kĩ thuật:
+- Điện áp sử dụng: 2.8 - 5vdc
+- Dòng sử dụng trung bình: lúc hoạt động 20mA, lúc nghỉ 6uA
+- Phương pháo đo khoảng cách: tia laser
+- Khoảng cách đo trung bình:
+Trong nhà: nền màu trắng 200cm+, các màu khác 80cm
+Ngoài trời: nền màu trắng 80cm, các màu khác 50cm
+- Dạng tín hiệu trả về: I2C mức TTL 3.3-5VDC
+- Kích thước: 10.5 x 13.3mm

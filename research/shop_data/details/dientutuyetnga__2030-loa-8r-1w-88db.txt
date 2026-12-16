@@ -1,0 +1,46 @@
+URL: https://dientutuyetnga.com/products/2030-loa-8r-1w-88db
+TITLE: 2030 Loa 8R 1W 88dB
+PRICE_VND: 10000
+STOCK: {'available': True, 'inventory_quantity': 0}
+MM_TOKENS: ['20 × 30 mm', '20x30mm']
+---
+Kích thước 20x30mm
+####
+Loa mini XHXZD-2030 là dòng loa điện tử kích thước nhỏ gọn, thiết kế dạng oval mỏng, dễ dàng tích hợp vào nhiều loại thiết bị điện tử. Sản phẩm có trở kháng 8Ω và công suất 1W, đáp ứng nhu cầu phát âm thanh thông báo, cảnh báo và âm thanh cơ bản trong các hệ thống điện tử.
+Với kích thước 20 × 30 mm, độ dày khoảng 5 mm và dây kết nối được tích hợp sẵn, loa thuận tiện cho việc lắp đặt trong các thiết bị có không gian giới hạn. Sản phẩm phù hợp cho robot, đồ chơi điện tử, thiết bị di động và các dự án DIY.
+2. Đặc điểm nổi bật
+Thiết kế nhỏ gọn:
+Dạng oval thuôn dài, kích thước 20 × 30 mm.
+Công suất 1W:
+Phù hợp với các ứng dụng phát âm thanh công suất nhỏ.
+Trở kháng 8Ω:
+Dễ dàng kết hợp với các mạch khuếch đại âm thanh tương thích.
+Độ nhạy 88 ± 3 dB:
+Hỗ trợ tái tạo âm thanh rõ ràng.
+Kết nối thuận tiện:
+Tích hợp sẵn dây đỏ (+) và dây đen (-), dễ dàng đấu nối.
+3. Thông số kỹ thuật
+Thông số
+Giá trị
+Model
+XHXZD-2030
+Loại sản phẩm
+Loa mini dạng oval
+Trở kháng
+8Ω ± 20%
+Công suất
+1W
+Dải tần
+0–20 kHz
+Độ nhạy âm thanh (SPL)
+88 ± 3 dB
+Kích thước
+20 × 30 mm
+Độ dày
+5,0 mm
+Chiều dài dây
+60 ± 3 mm
+Nhiệt độ hoạt động
+-25°C đến +50°C
+Dây kết nối
+Đỏ (+), Đen (-)

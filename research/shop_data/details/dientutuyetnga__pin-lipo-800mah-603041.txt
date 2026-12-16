@@ -1,0 +1,15 @@
+URL: https://dientutuyetnga.com/products/pin-lipo-800mah-603041
+TITLE: Pin Lipo 800mAh 603040
+PRICE_VND: 72000
+STOCK: {'available': True, 'inventory_quantity': -3}
+MM_TOKENS: ['40x30x6mm']
+---
+Size 40x30x6mm
+####
+Pin Lipo 800mAh 603040
+Size 40x30x6mm
+Điện áp định mức:
++3.7V
+Dung lượng:
+800mAh
+→ Dung lượng này cho biết pin có thể cung cấp dòng 600mA trong 1 giờ, hoặc 300mA trong 2 giờ

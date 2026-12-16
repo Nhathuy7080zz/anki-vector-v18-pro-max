@@ -1,0 +1,11 @@
+URL: https://dientutuyetnga.com/products/p169h002-man-hinh-tft-1-69-inch-spi-st7789
+TITLE: P169H002 Màn Hình TFT 1.69 Inch SPI ST7789
+PRICE_VND: 85000
+STOCK: {'available': True, 'inventory_quantity': -2}
+MM_TOKENS: []
+---
+Phân giải 240x280
+####
+P169H002 Màn Hình TFT 1.69 Inch SPI Màn hình cảm ứng 1.69 inch
+240x280 Full Viewing Angle IPS TFT LCD với công nghệ IPS mang lại góc nhìn rộng và chất lượng hiển thị sắc nét. Độ phân giải 240x280 pixels.Giao diện SPI 4 dòng giúp kết nối nhanh chóng và ổn định, sử dụng chip ST7789V cho hiệu suất cao. Sản phẩm phù hợp cho đồng hồ thông minh, thiết bị đeo tay với nhiệt độ hoạt động từ -20°C đến 70°C.
+Thông số kỹ thuật :

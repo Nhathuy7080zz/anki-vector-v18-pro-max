@@ -1,0 +1,161 @@
+URL: https://linhkienthuduc.com/san-pham/ads1115-mach-chuyen-doi-adc/
+TITLE: ADS1115 Mạch Chuyển Đổi ADC
+PRICE_VND: 70000
+STOCK: Còn 17
+MM_TOKENS: ['18×28 mm']
+---
+ADS1115 Mạch Chuyển Đổi ADC – Linh Kiện Thủ Đức
+Chuyển tới nội dung
+Giới thiệu
+Tuyển dụng
+Liên hệ
+Hệ thống cửa hàng
+Tin tức
+Hotline:
+0347.764.607
+Báo giá sỉ:
+0333.938.195
+Mở menu
+Đăng nhập
+0
+Giỏ hàng
+0
+₫
+Sản phẩm
+Danh Sách Sản Phẩm
+Đặt PCB
+Lắp ráp PCB
+BOM Order
+Design service
+Tài Liệu
+Tư vấn
+0347.764.607
+Danh mục
+Đóng menu
+Tìm sản phẩm
+Danh Sách Sản Phẩm
+Đặt PCB
+Lắp ráp PCB
+BOM Order
+Design service
+Tài Liệu
+Xem tất cả sản phẩm
+0347.764.607
+sales@linhkienthuduc.com
+Trang chủ
+/
+Sản phẩm
+/
+Linh Kiện Điện Tử
+/
+IC - Mạch Tích Hợp
+/
+IC Chuyển Đổi Dữ Liệu
+/
+ADS1115 Mạch Chuyển Đổi ADC
+Bấm để xem ảnh lớn
+Nhấn ESC để đóng
+IC Chuyển Đổi Dữ Liệu
+ADS1115 Mạch Chuyển Đổi ADC
+SKU:
+TDM2416
+Còn 17
+70.000
+₫
+Còn 17 trong kho
+ADS1115 Mạch Chuyển Đổi ADC số lượng
+Thêm vào giỏ hàng
+Mua ngay
+Giá chưa bao gồm VAT. Số lượng lớn vui lòng liên hệ để nhận giá tốt hơn.
+Báo giá sỉ công ty
+0333.938.195
+Free ship từ 400.000đ
+Chính sách vận chuyển
+Tư vấn KT & thiết kế
+T2-T7: 8h30-12h & 13h-18h
+Chưa đúng nhu cầu?
+Nhận thiết kế riêng theo yêu cầu
+›
+Mô tả
+ADS1115 là một mạch chuyển đổi ADC 16-bit 4 kênh với bộ khuếch đại độ lợi hầu hết được sử dụng cho dự án vi điều khiển cần bộ chuyển đổi tương tự – kỹ thuật số hoặc khi bạn muốn một bộ ADC có độ chính xác cao hơn.
+Mạch có thể sử dụng nguồn 2V đến 5.5V, có thể đo một loạt các tín hiệu và cực kỳ dễ sử dụng, cùng với kích thước siêu nhỏ gọn, sẽ là một sự lựa chọn tuyệt vời cho các dự án của bạn.
+Thông số kỹ thuật:
+Tốc độ bit: 16 BitKiểu giao tiếp: I2CKênh: 4 kênh AN0 AN1 AN2 AN3 hoặc 2 đầu vào riêng biệt.Điện áp vào: 2.0 ~ 5.5VDCDòng tiêu thụ: Chỉ 150μAĐầu vào điều khiển chương trình, 7 loại đầu vào khoảng: -0.256V ~ 0.256V, -0.512V ~ 0.512V, -1.024V ~ 1.024 V, -2.048V ~ + 4.048V, -4.096V ~ 4.096 V, -6.144V ~ + 6.144V.Kích thước: 18×28 mm
+Sản phẩm liên quan
+Xem tất cả
+EVERLIGHT
+EL817S1(C)(TU)-F Optocoupler
+1.500
+₫
+Còn hàng
+OEM
+Nuvoton MS51FB9AE (Thay thế N76E003AT20)
+9.900
+₫
+Hết hàng
+OEM
+L78M05CDT 5V TO-252 7805 LDO
+500mA
+3.200
+₫
+Hết hàng
+MPS
+MP175GS-Z MPS 700V IC nguồn không cách ly ACDC 600mA
+MP175GS
+9.000
+₫
+Còn hàng
+WCH
+Vi điều khiển CH32V003F4P6 TTSOP20 RISC-V MCU
+6.000
+₫
+Còn hàng
+OEM
+CH340K
+13.500
+₫
+Còn hàng
+WCH
+Vi điều khiển CH32V003J4M6 SOP8 RISC-V MCU
+SOP-8
+6.000
+₫
+Còn hàng
+Torex
+IC nguồn XC6206P332MR XC6206-3.3V SOT-23
+XC6206P332
+1.500
+₫
+Hết hàng
+ADS1115 Mạch Chuyển Đổi ADC
+70.000
+₫
+Thêm vào giỏ
+CÔNG TY TNHH ĐIỆN TỬ TD
+MST: 0319401528
+7A Tân Hòa 2, P. Tăng Nhơn Phú, TP. Hồ Chí Minh
+Hotline:
+0347.764.607
+sales@linhkienthuduc.com
+T2-T7: 8h30-12h & 13h-18h
+Phân phối sỉ lẻ linh kiện điện tử chính hãng hàng đầu Việt Nam
+Chính sách
+Chính sách bảo vệ thông tin cá nhân của người tiêu dùng
+Chính sách kiểm hàng
+Về chúng tôi
+Linh Kiện Thủ Đức phân phối linh kiện điện tử, module và vật tư PCB chính hãng, hỗ trợ kỹ thuật và giao hàng toàn quốc.
+Giới thiệu
+Hệ thống cửa hàng
+Tin tức
+Liên hệ
+© 2026 Linh Kiện Thủ Đức. Tất cả các quyền được bảo lưu.
+CHUYỂN KHOẢN
+TIỀN MẶT
+Giỏ hàng
+(0 sản phẩm)
+Đóng giỏ hàng
+Giỏ hàng đang trống.
+Thêm sản phẩm để xem tạm tính tại đây.
+Tiếp tục mua sắm
+Xem giỏ hàng
+Thanh toán

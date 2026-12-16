@@ -1,0 +1,18 @@
+URL: https://dientutuyetnga.com/products/mach-tang-ap-typec-2a-mt3608
+TITLE: Mạch Tăng Áp TypeC 2A MT3608
+PRICE_VND: 15000
+STOCK: {'available': True, 'inventory_quantity': -80}
+MM_TOKENS: ['31.1x17.4mm']
+---
+DC:5V sang 5~28V(2A)
+####
+Mạch Tăng Áp MT3608 2A TypeC
+với kích thước nhỏ gọn kèm theo biến trở để quý khách có thể dễ dàng điều chỉnh điện áp.
+Thông số kỹ thuật :
+Dòng điện đầu ra tối đa : 2A
+Điện áp vào : 5V
+Điện áp ra : 5~28V
+Hiệu suất : >93%
+Kích thức : 31.1x17.4mm
+Điện áp đầu ra phải => đầu vào
+Lưu ý : When the module output voltage can not be adjusted, the output  voltage is always equal to the input voltage.Please adjust the potentiometer counterclockwise 20 laps or more. (Let potentiometer against your chest, counterclockwise turn boost)

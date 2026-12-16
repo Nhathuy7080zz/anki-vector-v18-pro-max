@@ -1,0 +1,23 @@
+URL: https://dientutuyetnga.com/products/man-hinh-lcd-1-69-inch-st7789-spi
+TITLE: Màn Hình LCD 1.69 inch ST7789 SPI
+PRICE_VND: 66000
+STOCK: {'available': True, 'inventory_quantity': -6}
+MM_TOKENS: ['24.74x16.9mm']
+---
+Size : 24.74x16.9mm
+####
+Màn Hình LCD 1.69 inch ST7789 SPI ST7789 Giao Tiếp IPS
+có kích thước nhỏ gọn 12 chân.
+Ưu điểm :
+1. Màn hình hiển thị rõ ràng và độ tương phản cao.
+2. Kết cấu siêu rõ ràng và hiệu ứng hình ảnh tốt.
+3. Bảo vệ mắt khỏe mạnh, không nhấp nháy và không gây mỏi mắt.
+4. Độ tin cậy cao, độ phân giải cao, hiệu ứng hiển thị tốt, có thể nhìn thấy dưới ánh sáng mặt trời.
+5. Áp dụng cho nhiều dự án khác nhau.
+Thông số kỹ thuật :
+Hiển thị RGB 240x280 điểm
+Chip sử dụng ILI9341
+Giao diện SPI
+Điện áp : 2.8~3.3V
+Có 12 chân
+Hỗ trợ IPS độ phân giải cao

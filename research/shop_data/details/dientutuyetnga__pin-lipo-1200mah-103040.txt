@@ -1,0 +1,7 @@
+URL: https://dientutuyetnga.com/products/pin-lipo-1200mah-103040
+TITLE: Pin Lipo 1200mAh 103040
+PRICE_VND: 78000
+STOCK: {'available': True, 'inventory_quantity': 1}
+MM_TOKENS: []
+---
+

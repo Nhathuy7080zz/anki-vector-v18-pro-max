@@ -1,0 +1,1380 @@
+{
+ "Pin Lipo 3.7V": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 602050 600mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-602050-600mah-3-7v",
+    "price_vnd": 20520,
+    "stock": 0,
+    "desc": "Size: 50x20x6mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 803040 900mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-803040-900mah-3-7v",
+    "price_vnd": 21660,
+    "stock": 0,
+    "desc": "Size: 40x30x8mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 102530 800mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-102530-800mah-3-7v",
+    "price_vnd": 19380,
+    "stock": 0,
+    "desc": "Size: 30x25x10mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 502525 300mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-502525-300mah-3-7v",
+    "price_vnd": 14820,
+    "stock": 0,
+    "desc": "Size: 25x25x5mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 454261 1500mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-454261-1500mah-3-7v",
+    "price_vnd": 33060,
+    "stock": 0,
+    "desc": "Size: 61x42x4.5mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 1260110 10000mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-1260110-10000mah-3-7v",
+    "price_vnd": 90060,
+    "stock": 0,
+    "desc": "Size: 110x60x12mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 901430 360mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-901430-360mah-3-7v",
+    "price_vnd": 18240,
+    "stock": 0,
+    "desc": "Size: 30x14x9mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 901538 500mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-901538-500mah-3-7v",
+    "price_vnd": 15960,
+    "stock": 0,
+    "desc": "Size: 38x15x9mm, có mạch bảo vệ"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Đồng hồ đo điện áp pin Lipo Bx100 1-8S",
+    "url": "https://icdayroi.com/do-ho-do-dien-ap-pin-lipo-bx100-1-8s",
+    "price_vnd": 25000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60H-M Đầu Jack Nối Điện XT60 Đực (vỏ đen)",
+    "url": "https://dientutuyetnga.com/products/xt60h-m-dau-jack-noi-dien-xt60-duc-vo-den",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60H-F Đầu Jack Nối Điện XT60 Cái (vỏ đen)",
+    "url": "https://dientutuyetnga.com/products/xt60h-f-dau-jack-noi-dien-xt60-cai-vo-den",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MT60-F Đầu Jack Nối Điện MT60 Cái",
+    "url": "https://dientutuyetnga.com/products/mt60-f-dau-jack-noi-dien-mt60-cai",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MT60-M Đầu Jack Nối Điện MT60 Đực",
+    "url": "https://dientutuyetnga.com/products/mt60-m-dau-jack-noi-dien-mt60-duc",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60E-M Đầu Jack Nối Điện XT60 Đực",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-xt60h-m-dau-jack-noi-dien-xt60-duc",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin AAAA Camelion 1.5V",
+    "url": "https://dientutuyetnga.com/products/pin-aaaa-camelion-1-5v",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Kiểm Tra Pin Lipo 1-8S Có Vỏ",
+    "url": "https://dientutuyetnga.com/products/mach-kiem-tra-pin-lipo-1-8s-co-vo",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 2200mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-2200mah-40c",
+    "price_vnd": 345000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 0.5V 100mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-0-5v-100ma",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-180ma",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 120mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-120ma",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 60mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-60ma",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 1S 6Mos 3.2V Lifepo4 12A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-1s-6mos-3-2v-lifepo4-12a",
+    "price_vnd": 17000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 1500mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-1500mah-40c",
+    "price_vnd": 255000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 1100mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-1100mah-30c",
+    "price_vnd": 155000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 1100mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-1100mah-30c",
+    "price_vnd": 300000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 2200mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-2200mah-30c",
+    "price_vnd": 200000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 1500mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-1500mah-40c",
+    "price_vnd": 225000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 500mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-500ma",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ 4S 20A V2",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-4s-20a-v2",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Cân Bằng Bảo Vệ Pin 6S 24V 40A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-can-bang-bao-ve-pin-6s-24v-40a",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TP5000 Mạch Sạc Pin Lithium 1A",
+    "url": "https://dientutuyetnga.com/products/tp5000-mach-sac-pin-lithium-1a",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60PW-M Đầu Jack Nối Điện XT60 Đực",
+    "url": "https://dientutuyetnga.com/products/xt60pw-m-dau-jack-noi-dien-xt60-duc",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60PW-F Đầu Jack Nối Điện XT60 Cái",
+    "url": "https://dientutuyetnga.com/products/xt60pw-f-dau-jack-noi-dien-xt60-cai",
+    "price_vnd": 8000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "Pin Lipo 1000mAh": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 1000mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-1000mah-3-7v",
+    "price_vnd": 70680,
+    "stock": 0,
+    "desc": "Size: 41x25x8 mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 10000mAh 7.4V 35C Dùng Cho RC",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-10000mah-7-4v-35c-dung-cho-rc",
+    "price_vnd": 910860,
+    "stock": 0,
+    "desc": "Size: 127x43x39mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 602560 1000mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-602560-1000mah-3-7v",
+    "price_vnd": 21660,
+    "stock": 0,
+    "desc": "Size: 60x25x6mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 1260110 10000mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-1260110-10000mah-3-7v",
+    "price_vnd": 90060,
+    "stock": 0,
+    "desc": "Size: 110x60x12mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 523450 1000mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-523450-1000mah-3-7v",
+    "price_vnd": 33060,
+    "stock": 0,
+    "desc": "Size: 50x34x5.2mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 102050 1000mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-102050-1000mah-3-7v",
+    "price_vnd": 46740,
+    "stock": 0,
+    "desc": "Size: 50x20x10mm, có mạch bảo vệ"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60H-M Đầu Jack Nối Điện XT60 Đực (vỏ đen)",
+    "url": "https://dientutuyetnga.com/products/xt60h-m-dau-jack-noi-dien-xt60-duc-vo-den",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60H-F Đầu Jack Nối Điện XT60 Cái (vỏ đen)",
+    "url": "https://dientutuyetnga.com/products/xt60h-f-dau-jack-noi-dien-xt60-cai-vo-den",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MT60-F Đầu Jack Nối Điện MT60 Cái",
+    "url": "https://dientutuyetnga.com/products/mt60-f-dau-jack-noi-dien-mt60-cai",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MT60-M Đầu Jack Nối Điện MT60 Đực",
+    "url": "https://dientutuyetnga.com/products/mt60-m-dau-jack-noi-dien-mt60-duc",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60E-M Đầu Jack Nối Điện XT60 Đực",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-xt60h-m-dau-jack-noi-dien-xt60-duc",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin AAAA Camelion 1.5V",
+    "url": "https://dientutuyetnga.com/products/pin-aaaa-camelion-1-5v",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 1000mAh 523450",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-1000mah-523450",
+    "price_vnd": 70000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Kiểm Tra Pin Lipo 1-8S Có Vỏ",
+    "url": "https://dientutuyetnga.com/products/mach-kiem-tra-pin-lipo-1-8s-co-vo",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 2200mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-2200mah-40c",
+    "price_vnd": 345000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 0.5V 100mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-0-5v-100ma",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-180ma",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 120mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-120ma",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 60mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-60ma",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 1S 6Mos 3.2V Lifepo4 12A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-1s-6mos-3-2v-lifepo4-12a",
+    "price_vnd": 17000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 1500mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-1500mah-40c",
+    "price_vnd": 255000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 1100mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-1100mah-30c",
+    "price_vnd": 155000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 1100mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-1100mah-30c",
+    "price_vnd": 300000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 2200mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-2200mah-30c",
+    "price_vnd": 200000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 1500mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-1500mah-40c",
+    "price_vnd": 225000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 500mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-500ma",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ 4S 20A V2",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-4s-20a-v2",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Cân Bằng Bảo Vệ Pin 6S 24V 40A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-can-bang-bao-ve-pin-6s-24v-40a",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TP5000 Mạch Sạc Pin Lithium 1A",
+    "url": "https://dientutuyetnga.com/products/tp5000-mach-sac-pin-lithium-1a",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 1000mAh 404050",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-1000mah-404050",
+    "price_vnd": 65000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "Pin Lipo 500mAh": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 503040 500mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-503040-500mah-3-7v",
+    "price_vnd": 14820,
+    "stock": 0,
+    "desc": "Size: 40x30x5mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 505573 2500mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-505573-2500mah-3-7v",
+    "price_vnd": 78660,
+    "stock": 0,
+    "desc": "Size: 73x55x5mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 103048 1500mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-103048-1500mah-3-7v",
+    "price_vnd": 49020,
+    "stock": 0,
+    "desc": "Size: 48x30x10mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 4025130 1500mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-4025130-1500mah-3-7v",
+    "price_vnd": 62700,
+    "stock": 0,
+    "desc": "Size: 130x25x4mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 803450 1500mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-803450-1500mah-3-7v",
+    "price_vnd": 48000,
+    "stock": 0,
+    "desc": "Size: 50x34x8mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 802035 500mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-802035-500mah-3-7v",
+    "price_vnd": 62700,
+    "stock": 0,
+    "desc": "Size: 35x20x8mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 801350 500mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-801350-500mah-3-7v",
+    "price_vnd": 51300,
+    "stock": 0,
+    "desc": "Size: 50x13x8mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 502248 500mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-502248-500mah-3-7v",
+    "price_vnd": 44460,
+    "stock": 0,
+    "desc": "Size: 48x22x5mm, có mạch bảo vệ"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60H-M Đầu Jack Nối Điện XT60 Đực (vỏ đen)",
+    "url": "https://dientutuyetnga.com/products/xt60h-m-dau-jack-noi-dien-xt60-duc-vo-den",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60H-F Đầu Jack Nối Điện XT60 Cái (vỏ đen)",
+    "url": "https://dientutuyetnga.com/products/xt60h-f-dau-jack-noi-dien-xt60-cai-vo-den",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MT60-F Đầu Jack Nối Điện MT60 Cái",
+    "url": "https://dientutuyetnga.com/products/mt60-f-dau-jack-noi-dien-mt60-cai",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MT60-M Đầu Jack Nối Điện MT60 Đực",
+    "url": "https://dientutuyetnga.com/products/mt60-m-dau-jack-noi-dien-mt60-duc",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60E-M Đầu Jack Nối Điện XT60 Đực",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-xt60h-m-dau-jack-noi-dien-xt60-duc",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 500mAh 503035",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-500mah-503035",
+    "price_vnd": 64000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin AAAA Camelion 1.5V",
+    "url": "https://dientutuyetnga.com/products/pin-aaaa-camelion-1-5v",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Kiểm Tra Pin Lipo 1-8S Có Vỏ",
+    "url": "https://dientutuyetnga.com/products/mach-kiem-tra-pin-lipo-1-8s-co-vo",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 2200mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-2200mah-40c",
+    "price_vnd": 345000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 0.5V 100mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-0-5v-100ma",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-180ma",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 120mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-120ma",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 60mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-60ma",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 1S 6Mos 3.2V Lifepo4 12A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-1s-6mos-3-2v-lifepo4-12a",
+    "price_vnd": 17000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 1500mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-1500mah-40c",
+    "price_vnd": 255000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 1100mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-1100mah-30c",
+    "price_vnd": 155000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 1100mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-1100mah-30c",
+    "price_vnd": 300000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 2200mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-2200mah-30c",
+    "price_vnd": 200000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 1500mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-1500mah-40c",
+    "price_vnd": 225000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 500mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-500ma",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ 4S 20A V2",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-4s-20a-v2",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Cân Bằng Bảo Vệ Pin 6S 24V 40A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-can-bang-bao-ve-pin-6s-24v-40a",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TP5000 Mạch Sạc Pin Lithium 1A",
+    "url": "https://dientutuyetnga.com/products/tp5000-mach-sac-pin-lithium-1a",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 500mAh 602530",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-500mah-602530",
+    "price_vnd": 60000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "Pin Lipo 1200mAh": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 103040 1200mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-103040-1200mah-3-7v",
+    "price_vnd": 33060,
+    "stock": 0,
+    "desc": "Size: 40x30x10mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 503759 1200mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-503759-1200mah-3-7v",
+    "price_vnd": 26220,
+    "stock": 0,
+    "desc": "Size: 59x37x5mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 603450 1200mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-603450-1200mah-3-7v",
+    "price_vnd": 61788,
+    "stock": 0,
+    "desc": "Size: 50x34x12mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 803048 1200mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-803048-1200mah-3-7v",
+    "price_vnd": 79800,
+    "stock": 0,
+    "desc": "Size: 48x30x8mm, có mạch bảo vệ"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 1200mAh 103040",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-1200mah-103040",
+    "price_vnd": 78000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60H-M Đầu Jack Nối Điện XT60 Đực (vỏ đen)",
+    "url": "https://dientutuyetnga.com/products/xt60h-m-dau-jack-noi-dien-xt60-duc-vo-den",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60H-F Đầu Jack Nối Điện XT60 Cái (vỏ đen)",
+    "url": "https://dientutuyetnga.com/products/xt60h-f-dau-jack-noi-dien-xt60-cai-vo-den",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MT60-F Đầu Jack Nối Điện MT60 Cái",
+    "url": "https://dientutuyetnga.com/products/mt60-f-dau-jack-noi-dien-mt60-cai",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MT60-M Đầu Jack Nối Điện MT60 Đực",
+    "url": "https://dientutuyetnga.com/products/mt60-m-dau-jack-noi-dien-mt60-duc",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60E-M Đầu Jack Nối Điện XT60 Đực",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-xt60h-m-dau-jack-noi-dien-xt60-duc",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin AAAA Camelion 1.5V",
+    "url": "https://dientutuyetnga.com/products/pin-aaaa-camelion-1-5v",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Kiểm Tra Pin Lipo 1-8S Có Vỏ",
+    "url": "https://dientutuyetnga.com/products/mach-kiem-tra-pin-lipo-1-8s-co-vo",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 2200mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-2200mah-40c",
+    "price_vnd": 345000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 0.5V 100mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-0-5v-100ma",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-180ma",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 120mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-120ma",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 60mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-60ma",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 1S 6Mos 3.2V Lifepo4 12A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-1s-6mos-3-2v-lifepo4-12a",
+    "price_vnd": 17000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 1500mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-1500mah-40c",
+    "price_vnd": 255000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 1100mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-1100mah-30c",
+    "price_vnd": 155000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 1100mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-1100mah-30c",
+    "price_vnd": 300000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 2200mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-2200mah-30c",
+    "price_vnd": 200000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 1500mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-1500mah-40c",
+    "price_vnd": 225000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 500mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-500ma",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ 4S 20A V2",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-4s-20a-v2",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Cân Bằng Bảo Vệ Pin 6S 24V 40A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-can-bang-bao-ve-pin-6s-24v-40a",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TP5000 Mạch Sạc Pin Lithium 1A",
+    "url": "https://dientutuyetnga.com/products/tp5000-mach-sac-pin-lithium-1a",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 1200mAh 603450",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-1200mah-603450",
+    "price_vnd": 77000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "pin lithium polymer": {
+  "tgic": [],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Mạch sạc pin lithium TP5000 1A",
+    "url": "https://icdayroi.com/mach-sac-pin-lithium-tp5000-1a",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch sạc pin năng lượng mặt trời mini 500MA",
+    "url": "https://icdayroi.com/mach-sac-pin-nang-luong-mat-troi-mini-500ma",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module hiển thị điện áp - mức dung lượng Pin Acquy",
+    "url": "https://icdayroi.com/module-hien-thi-dien-ap-muc-dung-luong-pin-acquy",
+    "price_vnd": 50000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "DW01A",
+    "url": "https://icdayroi.com/dw01a",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch sạc nhanh QC TPS61088",
+    "url": "https://icdayroi.com/mach-sac-nhanh-qc-tps61088",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module thu phát bluetooth âm thanh OVC3860",
+    "url": "https://icdayroi.com/module-thu-phat-bluetooth-am-thanh-ovc3860",
+    "price_vnd": 90000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Nhanh Hai Chiều IP2368 PD 100W Tăng Giảm Áp",
+    "url": "https://dientutuyetnga.com/products/mach-sac-nhanh-hai-chieu-ip2368-pd-100w-tang-giam-ap",
+    "price_vnd": 185000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Nhanh Dự Phòng 22.5W (sạc xả)",
+    "url": "https://dientutuyetnga.com/products/mach-sac-nhanh-du-phong-22-5w-sac-xa",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin AAAA Camelion 1.5V",
+    "url": "https://dientutuyetnga.com/products/pin-aaaa-camelion-1-5v",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Kiểm Tra Pin Lipo 1-8S Có Vỏ",
+    "url": "https://dientutuyetnga.com/products/mach-kiem-tra-pin-lipo-1-8s-co-vo",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 0.5V 100mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-0-5v-100ma",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-180ma",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 120mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-120ma",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 60mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-60ma",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 1S 6Mos 3.2V Lifepo4 12A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-1s-6mos-3-2v-lifepo4-12a",
+    "price_vnd": 17000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 500mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-500ma",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "134N3P Mạch Sạc Dự Phòng 1 Cổng TypeC (sạc xả)",
+    "url": "https://dientutuyetnga.com/products/134n3p-mach-sac-du-phong-1-cong-typec-sac-xa",
+    "price_vnd": 8500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Tăng Áp Và Sạc Pin J5019 TypeC",
+    "url": "https://dientutuyetnga.com/products/mach-tang-ap-va-sac-pin-j5019-typec",
+    "price_vnd": 19000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ 4S 20A V2",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-4s-20a-v2",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Cân Bằng Bảo Vệ Pin 6S 24V 40A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-can-bang-bao-ve-pin-6s-24v-40a",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TP5000 Mạch Sạc Pin Lithium 1A",
+    "url": "https://dientutuyetnga.com/products/tp5000-mach-sac-pin-lithium-1a",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Hộp Sạc Pin Dự Phòng 4 Pin 18650",
+    "url": "https://dientutuyetnga.com/products/hop-sac-pin-du-phong-4-pin-18650",
+    "price_vnd": 45000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Kẽm Hàn Cell Pin 0.15x10mm",
+    "url": "https://dientutuyetnga.com/products/kem-han-cell-pin-0-15x10mm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Hiển Thị Dung Lượng Pin 1-8S",
+    "url": "https://dientutuyetnga.com/products/mach-hien-thi-dung-luong-pin-1-8s",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 5S 100A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-5s-100a",
+    "price_vnd": 138000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 4S 100A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-4s-100a",
+    "price_vnd": 138000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 550mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-550ma",
+    "price_vnd": 92000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-180ma",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 240mA (không dây)",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-240ma-khong-day",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 240mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-240ma",
+    "price_vnd": 62000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "Pin Lipo 800mAh": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 803035 800mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-803035-800mah-3-7v",
+    "price_vnd": 42180,
+    "stock": 0,
+    "desc": "Size: 35x30x8mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 102040 3.7V 800mAh",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-102040-3-7v-800mah",
+    "price_vnd": 33060,
+    "stock": 0,
+    "desc": "Size: 10x20x10 mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 104040 1800mAh 3.7",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-104040-1800mah-3-7",
+    "price_vnd": 37620,
+    "stock": 0,
+    "desc": "Size: 40x40x10mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 101550 800mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-101550-800mah-3-7v",
+    "price_vnd": 22800,
+    "stock": 0,
+    "desc": "Size: 40x40x10mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 102530 800mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-102530-800mah-3-7v",
+    "price_vnd": 19380,
+    "stock": 0,
+    "desc": "Size: 30x25x10mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 802050 800mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-802050-800mah-3-7v",
+    "price_vnd": 19380,
+    "stock": 0,
+    "desc": "Size: 50x20x8mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 802540 800mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-802540-800mah-3-7v",
+    "price_vnd": 19380,
+    "stock": 0,
+    "desc": "Size: 40x25x8mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 803160 1800mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-803160-1800mah-3-7v",
+    "price_vnd": 93480,
+    "stock": 0,
+    "desc": "Size: 60x31x8mm, có mạch bảo vệ"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60H-M Đầu Jack Nối Điện XT60 Đực (vỏ đen)",
+    "url": "https://dientutuyetnga.com/products/xt60h-m-dau-jack-noi-dien-xt60-duc-vo-den",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60H-F Đầu Jack Nối Điện XT60 Cái (vỏ đen)",
+    "url": "https://dientutuyetnga.com/products/xt60h-f-dau-jack-noi-dien-xt60-cai-vo-den",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MT60-F Đầu Jack Nối Điện MT60 Cái",
+    "url": "https://dientutuyetnga.com/products/mt60-f-dau-jack-noi-dien-mt60-cai",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MT60-M Đầu Jack Nối Điện MT60 Đực",
+    "url": "https://dientutuyetnga.com/products/mt60-m-dau-jack-noi-dien-mt60-duc",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60E-M Đầu Jack Nối Điện XT60 Đực",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-xt60h-m-dau-jack-noi-dien-xt60-duc",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin AAAA Camelion 1.5V",
+    "url": "https://dientutuyetnga.com/products/pin-aaaa-camelion-1-5v",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Kiểm Tra Pin Lipo 1-8S Có Vỏ",
+    "url": "https://dientutuyetnga.com/products/mach-kiem-tra-pin-lipo-1-8s-co-vo",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 2200mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-2200mah-40c",
+    "price_vnd": 345000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 0.5V 100mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-0-5v-100ma",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-180ma",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 120mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-120ma",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 800mAh 603040",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-800mah-603041",
+    "price_vnd": 72000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 60mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-60ma",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 1S 6Mos 3.2V Lifepo4 12A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-1s-6mos-3-2v-lifepo4-12a",
+    "price_vnd": 17000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 1500mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-1500mah-40c",
+    "price_vnd": 255000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 1100mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-1100mah-30c",
+    "price_vnd": 155000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 1100mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-1100mah-30c",
+    "price_vnd": 300000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 2200mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-2200mah-30c",
+    "price_vnd": 200000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 1500mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-1500mah-40c",
+    "price_vnd": 225000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 500mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-500ma",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ 4S 20A V2",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-4s-20a-v2",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Cân Bằng Bảo Vệ Pin 6S 24V 40A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-can-bang-bao-ve-pin-6s-24v-40a",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TP5000 Mạch Sạc Pin Lithium 1A",
+    "url": "https://dientutuyetnga.com/products/tp5000-mach-sac-pin-lithium-1a",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60PW-M Đầu Jack Nối Điện XT60 Đực",
+    "url": "https://dientutuyetnga.com/products/xt60pw-m-dau-jack-noi-dien-xt60-duc",
+    "price_vnd": 8000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ }
+}

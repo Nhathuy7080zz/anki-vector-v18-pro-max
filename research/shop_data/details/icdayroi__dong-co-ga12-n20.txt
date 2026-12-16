@@ -1,0 +1,14 @@
+URL: https://icdayroi.com/dong-co-ga12-n20
+TITLE: None
+PRICE_VND: 58000
+STOCK: numstock: Còn hàng
+MM_TOKENS: []
+---
+Động cơ giảm tốc GA12-N20 được làm bằng kim loại, hộp số được thu nhỏ, thích hợp cho các mô hình sản xuất và mô hình robot điều khiển. Động cơ giảm tốc GA12-N20 được nâng cấp, cập nhật so với phiên bản trước đây, sử dụng động cơ N20 chất lượng cao, chiều dài trục đã được đổi thành 10mm.
+Đặc điểm:
+- Chiều dài của động cơ (với hộp số): 24.3mm
+- Chiều rộng: 12mm
+- Chiều cao: 10mm
+- Đường kính trục: loại trục 3mm D
+- Trục chiều dài: 10mm
+- Điện áp: 3-6v

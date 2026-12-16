@@ -1,0 +1,20 @@
+URL: https://icdayroi.com/mach-sac-bao-ve-pin-lithium-tp4056-1a-cong-type-c
+TITLE: None
+PRICE_VND: 10000
+STOCK: numstock: Còn hàng
+MM_TOKENS: ['25 x 19 x 10 mm']
+---
+Mạch sạc bảo vệ pin lithium TP4056 1A cổng TYPE-C :
+- Chân sạc sử dụng cổng TYPE C
+- Hỗ trợ giúp bạn sạc cho pin Lithium 3.7-4.2V
+- Mạch nhỏ gọn, dùng IC TP4056
+- Nguồn vào: 4.5 - 5.5V
+- Điện áp khi đầy pin: 4.2V-4.25V
+- Kích thước: 25 x 19 x 10 mm
+- Dòng sạc tối đa 1A
+- Có IC bảo vệ pin tránh kiệt pin khi xả
+HƯỚNG DẪN SỬ DỤNG
++ Sử dụng cổng kết nối Type C  để cấp nguồn cho mạch sạc
++ 2 đầu ra B+ và B - nối vào pin
++ IN (-) và IN (+) sẽ cho đầu ra 5V  cũng có thể sạc , nhưng thường ta sẽ dùng nó để cấp nguồn cho 1 thiết bị sử dụng điện 5V khác
++ Sạc tối đa 1- 2Cell pin để an Toàn cho mạch

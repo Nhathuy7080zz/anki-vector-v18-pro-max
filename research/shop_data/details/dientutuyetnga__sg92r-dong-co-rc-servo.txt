@@ -1,0 +1,18 @@
+URL: https://dientutuyetnga.com/products/sg92r-dong-co-rc-servo
+TITLE: SG92R Động Cơ RC Servo
+PRICE_VND: 34000
+STOCK: {'available': True, 'inventory_quantity': -54}
+MM_TOKENS: ['23x12.2x27mm']
+---
+DC:4.8~5V
+####
+SG92R Động cơ servo rc servo
+các khớp đươc làm từ nhựa có tôc độ phản ứng nhanh tich hợp sẵn Driver điêu khiển động cơ bên trong nên có thể dễ dàng điêu khiển góc quay bằng phương pháp điêu độ rộng xung PWM.
+Ứng dụng :
+làm các mô hình nhỏ...
+Thông số kỹ thuật :
+Lực kéo 2.5kg
+Điện áp hoạt động : 4.8~5VDC
+Tôc độ: 0.1s/ 60 độ (4.8VDC)
+Kich thước: 23x12.2x27mm
+Quý khách có thể liên hệ tại cửa hàng để mua số lượng lớn với giá cực tốt.

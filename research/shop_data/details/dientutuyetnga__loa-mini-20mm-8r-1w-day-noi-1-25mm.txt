@@ -1,0 +1,46 @@
+URL: https://dientutuyetnga.com/products/loa-mini-20mm-8r-1w-day-noi-1-25mm
+TITLE: Loa Mini 20mm 8R 1W Dây Nối 1.25mm
+PRICE_VND: 13000
+STOCK: {'available': True, 'inventory_quantity': 0}
+MM_TOKENS: ['20 × 4.2mm', '20x4.2mm']
+---
+Kích thước 20x4.2mm
+####
+Loa mini XHX DZ-20MM là loa phát âm thanh kích thước nhỏ gọn, có đường kính 20mm, độ dày 4.2mm, trở kháng 8Ω và công suất định mức 1W. Với thiết kế mỏng nhẹ, sản phẩm phù hợp tích hợp vào các thiết bị điện tử cần tối ưu không gian lắp đặt.
+Loa được trang bị sẵn dây kết nối dài 80mm và đầu nối 2P1.25 (2 chân), hỗ trợ kết nối thuận tiện với các mạch điều khiển hoặc mạch khuếch đại âm thanh tương thích. Sản phẩm thích hợp cho các ứng dụng phát âm báo, cảnh báo và các dự án điện tử DIY.
+2. Đặc điểm nổi bật
+Thiết kế nhỏ gọn:
+Kích thước Ø20 × 4.2mm, dễ dàng bố trí trong các thiết bị điện tử.
+Công suất 1W:
+Phù hợp cho nhu cầu phát âm thanh và tín hiệu cảnh báo.
+Trở kháng 8Ω:
+Dễ dàng kết hợp với các mạch khuếch đại âm thanh tương thích.
+Kèm dây kết nối:
+Dây dài 80mm, tích hợp đầu nối 2P1.25 tiện lợi.
+Ứng dụng đa dạng:
+Sử dụng trong thiết bị cảnh báo, đồ chơi điện tử, robot và sản phẩm DIY.
+3. Thông số kỹ thuật
+Thông số
+Giá trị
+Model
+XHX DZ-20MM
+Loại sản phẩm
+Loa mini
+Trở kháng
+8Ω ±20%
+Công suất định mức
+1W
+Dải tần đáp ứng
+0–20kHz
+Độ nhạy âm thanh (SPL)
+88 ±3dB
+Kích thước
+Ø20 × 4.2mm
+Độ dày
+4.2mm
+Chiều dài dây
+80mm
+Đầu nối
+2P1.25 (2 chân)
+Nhiệt độ hoạt động
+-25°C đến +50°C

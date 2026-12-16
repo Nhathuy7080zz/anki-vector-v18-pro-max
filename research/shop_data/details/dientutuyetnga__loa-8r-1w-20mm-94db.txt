@@ -1,0 +1,14 @@
+URL: https://dientutuyetnga.com/products/loa-8r-1w-20mm-94db
+TITLE: Loa 8R 1W 20mm 94dB
+PRICE_VND: 7500
+STOCK: {'available': True, 'inventory_quantity': 0}
+MM_TOKENS: ['20x4.2mm', '20x4.4mm']
+---
+Kích thước 20x4.2mm
+####
+Loa 8R 1W 25mm 94dB
+Thông số kỹ thuật :
+Đường kính : 20x4.4mm
+Công suất : 1W
+Tần số phản hồi : 0~20Khz
+Trở kháng : 8 ohm

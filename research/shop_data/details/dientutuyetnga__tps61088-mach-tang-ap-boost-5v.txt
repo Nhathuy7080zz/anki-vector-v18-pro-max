@@ -1,0 +1,73 @@
+URL: https://dientutuyetnga.com/products/tps61088-mach-tang-ap-boost-5v
+TITLE: TPS61088 Mạch Tăng Áp Boost 5V
+PRICE_VND: 65000
+STOCK: {'available': True, 'inventory_quantity': 0}
+MM_TOKENS: ['40 × 22mm']
+---
+Đầu ra mặc định 5V
+####
+Module tăng áp DC-DC là mạch nguồn chuyển đổi điện áp một chiều, có khả năng nâng điện áp đầu vào thấp lên mức điện áp đầu ra cao hơn. Sản phẩm hỗ trợ điện áp đầu vào từ 2.7V đến 12V, điện áp đầu ra từ 4.5V đến 12.6V, phù hợp với nhiều ứng dụng cấp nguồn cho thiết bị và mạch điện tử.
+Module được tích hợp các tùy chọn điện áp đầu ra 5V, 9V, 12V thông qua vị trí hàn jumper. Ngoài ra, người dùng có thể lựa chọn chế độ ADJ để điều chỉnh điện áp bằng biến trở trên mạch.
+Với công suất tối đa 30W, tần số chuyển mạch khoảng 1MHz và hiệu suất tối đa công bố 92%, module phù hợp cho các dự án DIY, thiết bị điện tử sử dụng pin và những ứng dụng cần nguồn DC tăng áp nhỏ gọn.
+2. Đặc điểm nổi bật
+Dải điện áp đầu vào rộng:
+Hoạt động với nguồn DC 2.7–12V.
+Điện áp đầu ra linh hoạt:
+Hỗ trợ mức điện áp 4.5–12.6V.
+Nhiều chế độ lựa chọn:
+Có thể chọn 5V, 9V, 12V hoặc điều chỉnh thủ công bằng ADJ.
+Công suất tối đa 30W:
+Đáp ứng nhu cầu cấp nguồn cho nhiều loại mạch điện tử.
+Hiệu suất cao:
+Hiệu suất chuyển đổi tối đa công bố khoảng 92%.
+Hai chế độ hoạt động:
+PWM và PFM.
+Thiết kế nhỏ gọn:
+Dễ dàng tích hợp vào các hệ thống điện tử và dự án DIY.
+3. Thông số kỹ thuật
+Thông số
+Giá trị
+Loại module
+Nguồn tăng áp DC-DC
+Điện áp đầu vào
+2.7–12V DC
+Dòng điện đầu vào tối đa
+9A
+Điện áp đầu ra
+4.5–12.6V DC
+Công suất đầu ra tối đa
+30W
+Tần số chuyển mạch
+Khoảng 1MHz
+Chế độ hoạt động
+PWM / PFM
+Hiệu suất tối đa
+Khoảng 92%
+Độ gợn điện áp đầu ra
+Khoảng 30mVpp (không tải)
+Chế độ lựa chọn điện áp
+5V / 9V / 12V / ADJ
+Kiểu kết nối
+Terminal KF301-5.08 hoặc hàn trực tiếp
+Kích thước
+40 × 22mm
+Khối lượng
+Khoảng 5.4–10g (tùy cấu hình)
+4. Ứng dụng
+Nâng áp nguồn pin và nguồn DC điện áp thấp.
+Cấp nguồn cho các module điện tử cần điện áp 5V, 9V hoặc 12V.
+Sử dụng trong các dự án Arduino, ESP32 và vi điều khiển.
+Ứng dụng trong thiết bị DIY, mạch thử nghiệm và hệ thống nguồn nhỏ gọn.
+Tích hợp vào các thiết bị điện tử sử dụng nguồn pin.
+5. Hướng dẫn sử dụng
+VIN:
+Kết nối cực dương nguồn đầu vào.
+GND:
+Kết nối cực âm nguồn đầu vào.
+VOUT:
+Cực dương điện áp đầu ra.
+GND:
+Cực âm điện áp đầu ra.
+PWM:
+Chân tín hiệu điều khiển theo thiết kế mạch.
+Người dùng có thể lựa chọn mức điện áp 5V, 9V hoặc 12V bằng cách hàn jumper tương ứng. Nếu sử dụng chế độ ADJ, điều chỉnh biến trở để thiết lập điện áp đầu ra mong muốn.

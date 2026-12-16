@@ -1,0 +1,14 @@
+# Moi truong Python
+.venv/
+__pycache__/
+*.pyc
+
+# 13 repo tham khao tai ve (chi giu danh sach lien ket trong research/repos/README.md)
+research/repos/*
+!research/repos/README.md
+
+# KiCad: file khoa / cache / backup cuc bo
+*.lck
+*.kicad_prl
+fp-info-cache
+*-backups/

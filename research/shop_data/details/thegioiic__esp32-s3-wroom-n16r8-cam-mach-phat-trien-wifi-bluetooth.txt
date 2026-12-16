@@ -1,0 +1,7 @@
+URL: https://www.thegioiic.com/esp32-s3-wroom-n16r8-cam-mach-phat-trien-wifi-bluetooth
+TITLE: None
+PRICE_VND: None
+STOCK: None
+MM_TOKENS: []
+---
+ESP32-S3 WROOM N16R8 CAM Mạch Phát Triển Wifi Bluetooth

@@ -1,0 +1,14 @@
+URL: https://dientutuyetnga.com/products/module-dieu-khien-dong-co-drv8833-thay-the-tb6612fng
+TITLE: Module Điều Khiển Động Cơ DRV8833 Thay Thế TB6612FNG
+PRICE_VND: 34000
+STOCK: {'available': True, 'inventory_quantity': 14}
+MM_TOKENS: []
+---
+DC:2.7~10.8V(1.5A)
+####
+Module điều khiển động cơ DRV8833
+dùng trực tiếp để thay thế TB6612FNG,về cơ bản hoàn toàn tương thích với nhau.Với giá thành thấp và độ tương đương DRV8833 là lựa chọn tốt cho điều khiển động cơ.
+Thông số kỹ thuật:
+Điện áp hoạt động: 2.7~10.8VDC
+Dòng điện : 1.5A ( sử dụng cho 2 động cơ DC dưới 1.5A và động cơ bước)
+Tích hợp bảo vệ quá dòng và điện áp thấp, bảo vệ ngắn mạch, bảo vệ quá nhiệt.

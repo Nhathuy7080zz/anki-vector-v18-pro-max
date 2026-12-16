@@ -1,0 +1,1025 @@
+{
+  "meta": {
+    "project": "Vector v18 Pro Max",
+    "units": "mm",
+    "frame": "X tien (mat robot), Y trai, Z len. Goc = tam robot tren mat ban (z=0 la mat ban).",
+    "frozen_on": "2026-12-16",
+    "rule": "Moi kich thuoc linh kien phai co 'src'. confidence: shop_page | datasheet | image_measured | image_estimated. CAD doc truc tiep file nay; khong hard-code kich thuoc linh kien trong cad/src.",
+    "revision": "v2 - Vector chibi (2026-12-16): xich banh truoc to/sau nho, pin trong u lung, dau long vao hoc lung"
+  },
+  "tolerances": {
+    "fit": 0.3,
+    "fit_image_measured": 0.5,
+    "moving_clearance": 1.0,
+    "note": "Hoc lap linh kien = kich thuoc + 2*fit (in FDM 0.25-0.35). Mon do tu anh dung fit_image_measured."
+  },
+  "fasteners": {
+    "m2": {
+      "pilot_d": 1.7,
+      "clear_d": 2.3,
+      "head_d": 3.8,
+      "head_h": 2.0,
+      "cbore_d": 4.4,
+      "nut_af": 4.0,
+      "nut_t": 1.6,
+      "src": "DIN912 M2 (thegioiic Oc Luc Giac M2 x 6/8/10 DIN912); dai oc M2 inox 304",
+      "confidence": "datasheet"
+    }
+  },
+  "print": {
+    "wall": 2.2,
+    "floor": 2.5,
+    "fillet": 4.0,
+    "min_feature": 0.8,
+    "note": "Tuong >= 2.2 theo workflow (2.0-2.4)."
+  },
+  "components": {
+    "esp32s3_cam_board": {
+      "L": 59.1,
+      "W": 27.8,
+      "pcb_t": 1.6,
+      "top_keepout_h": 3.2,
+      "bottom_keepout_h": 1.4,
+      "module": {
+        "L": 25.5,
+        "W": 18.0,
+        "H": 3.1,
+        "offset_from_front_end": 1.0
+      },
+      "usb_c": {
+        "L": 7.35,
+        "W": 8.94,
+        "H": 3.2,
+        "overhang": 1.0,
+        "y_centers": [
+          -7.0,
+          7.0
+        ],
+        "which": "y=-7 la cong COM (CH340), y=+7 la USB native - can xac nhan khi nhan hang"
+      },
+      "fpc_conn": {
+        "L": 5.0,
+        "W": 16.0,
+        "H": 1.6,
+        "x_from_front_end": 30.0
+      },
+      "src": "Do tren anh pinout dientutuyetnga (research/shop_data/images/dttn_s3cam_desc2_conv.jpg), thuoc = buoc chan 2.54mm (6.90 px/mm). Module ESP32-S3-WROOM-1: datasheet Espressif 18x25.5x3.1.",
+      "confidence": "image_measured",
+      "url": "https://www.thegioiic.com/esp32-s3-wroom-n16r8-cam-mach-phat-trien-wifi-bluetooth"
+    },
+    "ov2640_75mm": {
+      "body": {
+        "L": 8.0,
+        "W": 8.0,
+        "H": 3.0
+      },
+      "barrel": {
+        "D": 7.0,
+        "H": 3.0
+      },
+      "fpc": {
+        "W": 8.0,
+        "T": 0.3,
+        "len": 75.0
+      },
+      "fov_deg": 66,
+      "src": "Shop: FOV 66, 1/4 inch, cap 75mm. Khoi kinh uoc luong tren anh luoi 1cm thegioiic (tgic_ov2640_75_25854.jpg).",
+      "confidence": "image_estimated",
+      "url": "https://www.thegioiic.com/ov2640-camera-goc-66-do-cho-esp32-cam-dai-75mm"
+    },
+    "lcd_154": {
+      "pcb": {
+        "L": 43.79,
+        "W": 32.11,
+        "T": 1.6
+      },
+      "module_T": 5.33,
+      "panel": {
+        "L": 33.72,
+        "W": 31.52
+      },
+      "aa": {
+        "L": 27.72,
+        "W": 27.72
+      },
+      "panel_at_end": "panel nam sat dau khong co chan cam; duoi PCB (43.79-33.72=10.07) mang hang chan",
+      "src": "icdayroi: Active area 27.72x27.72, panel 31.52x33.72x1.5, module 32.11x43.79x5.33",
+      "confidence": "shop_page",
+      "url": "https://icdayroi.com/man-hinh-lcd-spi-1-54-inch-240x240-ic-st7789-tft-ips"
+    },
+    "bmi160": {
+      "L": 18.0,
+      "W": 13.0,
+      "T": 3.0,
+      "src": "icdayroi GY-BMI160: 13x18mm; T = PCB 1.6 + IC 1.0 + du phong",
+      "confidence": "shop_page",
+      "url": "https://icdayroi.com/cam-bien-gyroscope-6-truc-gy-bmi160"
+    },
+    "vl53l0x_gy530": {
+      "L": 13.3,
+      "W": 10.5,
+      "T": 3.0,
+      "sensor": {
+        "L": 4.4,
+        "W": 2.4,
+        "from_top_edge": 3.5
+      },
+      "window": {
+        "L": 6.0,
+        "W": 4.0
+      },
+      "src": "dientutuyetnga: 10.5 x 13.3 mm; cam bien VL53L0X 4.4x2.4x1.0 (datasheet ST)",
+      "confidence": "shop_page",
+      "url": "https://dientutuyetnga.com/products/vl53l0x-cam-bien-khoang-cach-tof-laser-radar-gy-530"
+    },
+    "tcrt5000": {
+      "L": 10.2,
+      "W": 5.8,
+      "H": 7.0,
+      "lens_d": 3.0,
+      "lens_pitch": 5.1,
+      "src": "datasheet Vishay TCRT5000 10.2x5.8x7.0 (dientutuyetnga ghi cung so)",
+      "confidence": "datasheet",
+      "url": "https://www.thegioiic.com/tcrt5000-cam-bien-hong-ngoai-phan-xa"
+    },
+    "ads1115": {
+      "L": 28.0,
+      "W": 18.0,
+      "T": 4.0,
+      "src": "linhkienthuduc / dientutuyetnga: 18x28mm",
+      "confidence": "shop_page",
+      "url": "https://linhkienthuduc.com/san-pham/ads1115-mach-chuyen-doi-adc/"
+    },
+    "max98357": {
+      "L": 19.4,
+      "W": 17.8,
+      "T": 3.0,
+      "src": "Layout Adafruit #3006 (anh icdayroi trung khop): 19.4 x 17.8 x 3.0",
+      "confidence": "datasheet",
+      "url": "https://icdayroi.com/mach-khuech-dai-am-thanh-max98357-i2s-class-d"
+    },
+    "spk204": {
+      "D": 20.0,
+      "H": 4.3,
+      "src": "thegioiic SPK-204: Kich thuoc 20 x 4.3mm",
+      "confidence": "shop_page",
+      "url": "https://www.thegioiic.com/spk-204-loa-8-ohm-1w-20mm"
+    },
+    "n20": {
+      "W": 12.0,
+      "H": 10.0,
+      "gearbox_len": 9.0,
+      "body_len": 24.3,
+      "terminal_len": 1.5,
+      "shaft_d": 3.0,
+      "shaft_flat": 2.5,
+      "shaft_len": 10.0,
+      "boss_d": 4.0,
+      "boss_h": 0.8,
+      "src": "icdayroi GA12-N20: dai 24.3, rong 12, cao 10, truc D3 dai 10; thegioiic: dai 24, rong 12, truc 3mm x 10. Hop so 9mm, bac truc 4x0.8 theo ban ve GA12-N20 chuan.",
+      "confidence": "shop_page",
+      "url": "https://www.thegioiic.com/ga12-n20-dong-co-giam-toc-6vdc-100-rpm-truc-3mm"
+    },
+    "drv8833": {
+      "L": 18.5,
+      "W": 16.0,
+      "T": 4.0,
+      "src": "icdayroi: 18.5 x 16 mm",
+      "confidence": "shop_page",
+      "url": "https://icdayroi.com/mach-dieu-khien-dong-co-dc-drv8833"
+    },
+    "sg90": {
+      "L": 22.5,
+      "W": 11.8,
+      "H": 22.7,
+      "tab_span": 32.2,
+      "tab_t": 2.5,
+      "tab_z": 15.9,
+      "tab_hole_d": 2.0,
+      "tab_hole_from_end": 2.2,
+      "shaft_offset": 5.9,
+      "dome_d": 11.8,
+      "dome_h": 4.0,
+      "spline_d": 4.8,
+      "spline_h": 3.2,
+      "horn": {
+        "hub_d": 7.0,
+        "hub_h": 3.5,
+        "arm_len": 14.0,
+        "arm_w_root": 6.0,
+        "arm_w_tip": 4.0,
+        "arm_t": 1.5
+      },
+      "src": "thegioiic SG90 21.5x11.8x22.7; icdayroi 22.2x11.8x32 (gom tai); dientutuyetnga 23x12.2x29. Lay L=22.5 (bao trum), tai 32.2 + vi tri tai 15.9 theo datasheet TowerPro SG90.",
+      "confidence": "shop_page",
+      "url": "https://www.thegioiic.com/sg90-dong-co-servo-180-do-1-2-2-4-kg-cm-4-8-6v"
+    },
+    "lipo_603450": {
+      "L": 50.0,
+      "W": 34.0,
+      "T": 6.0,
+      "T_swell": 6.5,
+      "src": "dientutuyetnga: 6x34x50mm",
+      "confidence": "shop_page",
+      "url": "https://dientutuyetnga.com/products/pin-lipo-1200mah-603450"
+    },
+    "tp4056_typec": {
+      "L": 25.0,
+      "W": 19.0,
+      "H": 10.0,
+      "pcb_t": 1.6,
+      "usb_c": {
+        "W": 8.94,
+        "H": 3.2,
+        "overhang": 0.6
+      },
+      "src": "icdayroi: 25 x 19 x 10 mm (dung lam bao hinh)",
+      "confidence": "shop_page",
+      "url": "https://icdayroi.com/mach-sac-bao-ve-pin-lithium-tp4056-1a-cong-type-c"
+    },
+    "mt3608": {
+      "L": 36.0,
+      "W": 17.0,
+      "H": 7.0,
+      "src": "thegioiic MT3608 mini 2A: 36x17x7 mm",
+      "confidence": "shop_page",
+      "url": "https://www.thegioiic.com/mt3608-mach-tang-ap-mini-2a"
+    },
+    "ss12d06g5": {
+      "L": 13.0,
+      "W": 6.6,
+      "H": 5.0,
+      "lever": {
+        "L": 2.0,
+        "W": 2.0,
+        "H": 4.0,
+        "travel": 3.0
+      },
+      "src": "thegioiic: 13 x 6.6 x 5 mm; can gat 4mm hanh trinh 3mm (ban ve SS-12D06 chuan)",
+      "confidence": "shop_page",
+      "url": "https://www.thegioiic.com/ss-12d06g5-cong-tac-truot-3-chan-xuyen-lo-on-on-chinh-ngang-1p2t-2a"
+    },
+    "perfboard_cut": {
+      "L": 24.0,
+      "W": 12.0,
+      "T": 4.5,
+      "src": "Cat tu Board dong duc lo 5x7cm (dientutuyetnga); T = PCB 1.6 + linh kien nam",
+      "confidence": "datasheet",
+      "url": "https://dientutuyetnga.com/products/board-dong-duc-lo-pcb-5x7cm"
+    }
+  },
+  "drivetrain": {
+    "pitch": 6.1803,
+    "pitch_note": "buoc mat xich = day cung cua nhong 10 rang R10 (giu nguyen mat xich ban cu)",
+    "front_teeth": 14,
+    "rear_teeth": 10,
+    "n_bottom": 9,
+    "n_top": 9,
+    "k_front": 7,
+    "k_rear": 5,
+    "closure_note": "Giai dong vong xich: nhanh duoi n_bottom buoc, nhanh tren n_top buoc, om nhong truoc k_front buoc, nhong sau k_rear buoc -> 30 mat/ben. Khoang truc va pha nhong sau giai so (common.drivetrain_geom).",
+    "ground_pin_z": 1.8,
+    "track_center_y": 28.0,
+    "track_width": 12.0,
+    "wall_gap": 0.6,
+    "link": {
+      "plate_t": 1.6,
+      "knuckle_d": 3.4,
+      "pin_hole_d": 1.85,
+      "pin_note": "chot = doan soi nhua 1.75mm",
+      "grouser_h": 1.0,
+      "grouser_len": 1.6,
+      "center_half": 1.7,
+      "center_notch": 1.3,
+      "inner_band": [
+        1.9,
+        4.0
+      ],
+      "outer_band": [
+        4.2,
+        6.0
+      ],
+      "knuckle_clear": 0.3,
+      "socket_half_len": 1.0,
+      "center_end_gap": 0.6,
+      "note": "Tam mat xich nam doi xung quanh duong tam chot (z=0). Hoc rang = hoc mu sau 1.3 tu mat trong, dai 2*socket_half_len. Rang nhong (tip 9.7) an vao hoc."
+    },
+    "sprocket": {
+      "hub_inset": 2.4,
+      "tooth_root_inset": 3.0,
+      "tooth_tip_inset": 0.3,
+      "tooth_half_w": 1.5,
+      "tooth_w_root": 2.0,
+      "tooth_w_tip": 1.2,
+      "drive_bore_fit": 0.1,
+      "idler_bore_d": 6.4,
+      "idler_stub_d": 6.0,
+      "idler_stub_end_y": 30.2,
+      "idler_cbore_d": 10.6,
+      "washer_d": 10.0,
+      "washer_t": 1.2,
+      "rim_inset": 1.2,
+      "rim_t": 1.2
+    },
+    "driven": {
+      "left": "rear",
+      "right": "front",
+      "speed_note": "Ben trai dan o nhong sau R10, ben phai o nhong truoc R13.89 -> cung rpm thi xich phai nhanh hon 1.389 lan; firmware phai nhan he so PWM + bu huong bang gyro BMI160."
+    },
+    "pin_d": 1.75
+  },
+  "chassis": {
+    "x_min": -44.0,
+    "x_max": 44.0,
+    "half_w": 21.4,
+    "z_bottom": 4.0,
+    "z_top": 21.0,
+    "corner_r": 2.0,
+    "bottom_fillet": 2.5,
+    "cliff": {
+      "x_from_axle": 10.9,
+      "y": 8.0,
+      "face_z": 4.5,
+      "long_axis": "y",
+      "window": [
+        8.6,
+        4.4
+      ],
+      "block_wall": 1.2,
+      "block_top_z": 12.0
+    },
+    "corner_screws": [
+      [
+        40.5,
+        18.2
+      ],
+      [
+        40.5,
+        -18.2
+      ],
+      [
+        -40.5,
+        17.0
+      ],
+      [
+        -40.5,
+        -17.0
+      ]
+    ],
+    "corner_screw_d": 6.4,
+    "cbore_top_z": 16.0,
+    "motor_rail_t": {
+      "inner": 1.8,
+      "outer": 1.2
+    },
+    "outer_rail_y_len": 4.7,
+    "motor_rail_above_axle": 1.0,
+    "motor_end_stop": {
+      "t": 1.7,
+      "w": 2.0,
+      "x_off": 4.5,
+      "top_z": 9.5
+    },
+    "motor_saddle_w": 8.0,
+    "board_posts": {
+      "x_rear": -16.0,
+      "x_front": null,
+      "note": "v2-QA1: bo cot truoc tren thung (board khong con toi); do sau = goi tren thung, chan truoc = gan tren than"
+    },
+    "tray_rib": {
+      "y_in": 17.9,
+      "x_half": 18.5,
+      "h": 1.2
+    },
+    "esp_rear_ledge": {
+      "x": [
+        -40.5,
+        -37.3
+      ],
+      "y_half": 12.0,
+      "z_bottom": 19.0,
+      "wall_x": -42.5
+    }
+  },
+  "body": {
+    "ZB": 21.0,
+    "fender_clear": 1.6,
+    "hump_sections": [
+      [
+        -44.0,
+        21.0,
+        49.0,
+        8.0
+      ],
+      [
+        -42.5,
+        26.0,
+        55.0,
+        10.0
+      ],
+      [
+        -39.0,
+        28.6,
+        59.0,
+        10.0
+      ],
+      [
+        -33.0,
+        29.4,
+        61.0,
+        10.0
+      ],
+      [
+        -22.0,
+        29.5,
+        61.8,
+        10.0
+      ],
+      [
+        -10.0,
+        29.5,
+        61.3,
+        10.0
+      ],
+      [
+        0.0,
+        29.5,
+        59.3,
+        10.0
+      ],
+      [
+        8.0,
+        29.5,
+        56.5,
+        10.0
+      ],
+      [
+        15.0,
+        29.5,
+        53.0,
+        10.0
+      ]
+    ],
+    "hump_sections_note": "[x, nua rong, dinh z, R bo canh noc] - loft B-spline qua cac mat cat YZ",
+    "deck": {
+      "x0": 0.0,
+      "x1": 44.2,
+      "top": 30.5,
+      "nose_r": 5.0,
+      "plan_r": 4.0
+    },
+    "nest_gap": 1.0,
+    "neck_post": {
+      "t": 3.0,
+      "disk_r": 6.0,
+      "y_inner": 18.6,
+      "stem_half_w": 3.0,
+      "stem_deg": 215.0,
+      "sweep_clear": 0.5,
+      "horn_screw_r": 8.0,
+      "horn_pilot_d": 1.3,
+      "access_d": 3.5,
+      "stem_len": 21.0,
+      "leg_bottom_z": 24.0,
+      "leg_w": 6.0,
+      "stem_w": 6.0,
+      "horn_pilots_r": [
+        8.0,
+        12.0
+      ],
+      "pivot_pilot_d": 1.7
+    },
+    "lift_wall_hole_d": 12.4,
+    "lift_servo_ears": {
+      "t": 3.0,
+      "w": 5.0,
+      "h": 5.0
+    },
+    "corner_boss": {
+      "d": 5.0,
+      "h": 4.5,
+      "note": "vit M2x8 tu duoi: dau vit tai z16, ngam 3.4 mm trong vau"
+    },
+    "upper_tray": {
+      "x": [
+        -40.5,
+        3.0
+      ],
+      "z": [
+        38.1,
+        39.3
+      ],
+      "fit": 0.3,
+      "ledge": {
+        "x": [
+          -36.0,
+          -4.0
+        ],
+        "y_in": 25.4,
+        "h": 1.1
+      },
+      "screws": [
+        [
+          -20.0,
+          26.3
+        ],
+        [
+          -20.0,
+          -26.3
+        ]
+      ]
+    },
+    "speaker": {
+      "center_xy": [
+        -22.0,
+        -14.0
+      ],
+      "top_z": 57.8,
+      "ring_wall": 1.2,
+      "ring_h": 3.3,
+      "keep_y_max": -4.3
+    },
+    "strip": {
+      "x": [
+        -38.0,
+        -2.0
+      ],
+      "w": 16.0,
+      "recess": 1.2,
+      "t": 0.9,
+      "clear": 0.3,
+      "grille_y": [
+        -8.0,
+        -6.9
+      ],
+      "grille_x": [
+        [
+          -30.0,
+          -26.5
+        ],
+        [
+          -25.0,
+          -21.5
+        ],
+        [
+          -20.0,
+          -16.5
+        ]
+      ]
+    },
+    "bay": {
+      "y": [
+        -19.5,
+        19.5
+      ],
+      "z": [
+        22.2,
+        47.0
+      ],
+      "r": 4.0,
+      "depth": 2.0,
+      "chamfer": 0.8,
+      "floor_t": 1.2
+    },
+    "usb_opening": {
+      "W": 9.6,
+      "H": 3.8,
+      "r": 1.0,
+      "note": "lo om vo cong USB-C (8.94x3.2 + 2*0.3)"
+    },
+    "switch": {
+      "center_yz": [
+        4.0,
+        41.8
+      ],
+      "slot": [
+        5.2,
+        2.6
+      ],
+      "set_back": 1.0
+    },
+    "fpc_slot": {
+      "x": [
+        19.0,
+        25.0
+      ],
+      "y": [
+        -12.0,
+        4.0
+      ]
+    },
+    "battery_ribs": {
+      "x": [
+        -39.0,
+        -6.5
+      ],
+      "y": [
+        21.6,
+        24.6
+      ]
+    },
+    "tp_usb_opening": {
+      "W": 9.6,
+      "H": 3.8,
+      "r": 1.0,
+      "note": "om sat vo cong USB-C (8.94x3.2 + 2*0.3), cong lui 0.6 mm sau mat hoc"
+    },
+    "lift_pin_hole_d": 6.4,
+    "usb_plug_step": {
+      "W": 12.95,
+      "H": 7.1,
+      "r": 2.5,
+      "note": "bac lom cho dau cap (overmold toi da theo USB-IF 12.35x6.5 + 2*0.3), sau toi mat cong"
+    },
+    "esp_front_stop": {
+      "x": [
+        17.9,
+        18.9
+      ],
+      "y": [
+        9.5,
+        13.4
+      ],
+      "z_bottom": 22.5,
+      "note": "gan chan mep truoc board ESP32 khi cam cap USB"
+    },
+    "fpc_channel": {
+      "x": [
+        11.5,
+        19.5
+      ],
+      "y": [
+        -6.0,
+        6.0
+      ],
+      "z": [
+        27.9,
+        29.3
+      ],
+      "note": "ranh cap FPC man hinh/camera di tren module ESP32 duoi tran deck"
+    },
+    "lift_cbore": {
+      "d": 15.0,
+      "floor_from_wall": 1.3
+    }
+  },
+  "head": {
+    "W": 62.0,
+    "H": 40.0,
+    "wall": 2.2,
+    "front_t": 2.6,
+    "x_face": 42.0,
+    "z_bottom": 36.0,
+    "back_r": 17.0,
+    "front_view_r": 8.0,
+    "plan": {
+      "back_half_w": 26.0,
+      "taper_from_x": 24.0,
+      "front_r": 4.0
+    },
+    "visor": {
+      "W": 54.0,
+      "H": 32.0,
+      "r": 8.0,
+      "recess": 1.0,
+      "bulge": 2.0,
+      "R": 245.0,
+      "fit": 0.3
+    },
+    "window": {
+      "W": 29.0,
+      "H": 25.0,
+      "r": 4.0
+    },
+    "camera_lens_hole_d": 7.4,
+    "camera_flare_half_angle_deg": 33,
+    "tof_window": {
+      "W": 4.6,
+      "H": 2.6,
+      "r": 0.5,
+      "note": "om sat chip VL53L0X 4.4x2.4 -> khong lo PCB tim"
+    },
+    "servo_shaft": "+y",
+    "servo_case_y_top": 10.7,
+    "tilt_deg": {
+      "min": -22.0,
+      "max": 35.0
+    },
+    "servo_ears": {
+      "t": 3.0,
+      "w": 8.0
+    },
+    "pivot_boss_d": 6.0,
+    "side_access_d": 4.0,
+    "camera_frame": {
+      "t": 1.0
+    },
+    "tof_ledge": {
+      "t": 1.0
+    },
+    "cap_screws": [
+      [
+        24.5,
+        62.0
+      ],
+      [
+        -24.5,
+        62.0
+      ]
+    ],
+    "cap_screws_note": "[y, dz tu truc gat]; vit M2 doc X tu nap lung vao khoi trong vo truoc",
+    "cap_boss_d": 5.0,
+    "cap_boss_len": 5.0,
+    "cap_cbore_depth": 1.2,
+    "wire_hole": {
+      "x": [
+        19.0,
+        25.0
+      ],
+      "y": [
+        -12.0,
+        3.4
+      ]
+    },
+    "pivot": [
+      27.2,
+      50.0
+    ],
+    "back_arc_top_deg": 160.0,
+    "top_back_r": 8.0,
+    "front_r": 4.5,
+    "bottom_back_r": 3.0,
+    "edge_fillet": 2.0,
+    "split_x": 20.0,
+    "lcd_center_z": 56.0,
+    "lcd_front_gap": 0.3,
+    "sensor_y": 22.6,
+    "sensor_dz": -9.0,
+    "lcd_clips": {
+      "y": [
+        [
+          -24.0,
+          -18.0
+        ],
+        [
+          10.0,
+          15.0
+        ]
+      ],
+      "t": 0.6,
+      "overlap": 1.0
+    },
+    "window_shell_extra": 1.5,
+    "pivot_cap": {
+      "d": 7.0,
+      "t": 0.8,
+      "recess": 1.0
+    }
+  },
+  "lift": {
+    "pivot_x": -15.5,
+    "pivot_z": 49.0,
+    "arm_y": [
+      34.2,
+      37.2
+    ],
+    "angle_deg": {
+      "min": 0.0,
+      "max": 70.0
+    },
+    "angle_note": "0 = ha thap nhat (thanh ngang truoc mui), duong = nang len",
+    "servo_case_y_top": 25.9,
+    "center_hole_d": 4.0,
+    "center_cbore_d": 6.0,
+    "center_cbore_depth": 1.5,
+    "horn_screw_r": [
+      5.5
+    ],
+    "horn_screw_d": 1.8,
+    "tip": [
+      49.0,
+      15.0
+    ],
+    "knee": [
+      30.0,
+      40.0
+    ],
+    "arm_h": 5.0,
+    "arm_r": 1.2,
+    "hub_d": 16.0,
+    "hub_y_in": 30.1,
+    "pin_d": 6.0,
+    "cap_d": 12.0,
+    "cap_t": 1.2,
+    "cap_recess": 1.5,
+    "cross": {
+      "w": 5.0,
+      "h": 5.0,
+      "r": 1.5
+    },
+    "shroud": {
+      "r": 8.0,
+      "len": 15.5,
+      "half_w": 4.2
+    },
+    "right_boss": {
+      "d": 10.0,
+      "len": 3.0
+    },
+    "note": "Sung servo nang nam NGOAI vach than, trong hoc kin cua bau vai (shroud) duoi tay nang; nap hub D12 che lo vit.",
+    "skirt": {
+      "od": 14.4,
+      "id": 12.4,
+      "depth": 1.0,
+      "note": "vay hub trai lun vao hoc vach than -> che kin vom servo xanh"
+    }
+  },
+  "layout": {
+    "battery": {
+      "part": "lipo_603450",
+      "center": [
+        -22.7,
+        0.0,
+        34.55
+      ],
+      "axes": "yxz",
+      "note": "nam ngang trong u lung, gac len 2 go chan bun"
+    },
+    "motor_L": {
+      "part": "n20",
+      "shaft_dir": "+y",
+      "shaft_y": 19.2,
+      "at": "rear"
+    },
+    "motor_R": {
+      "part": "n20",
+      "shaft_dir": "-y",
+      "shaft_y": -19.2,
+      "at": "front"
+    },
+    "cliff": {
+      "part": "tcrt5000",
+      "from": "chassis.cliff"
+    },
+    "esp32_board": {
+      "part": "esp32s3_cam_board",
+      "pcb_rear_x": -40.5,
+      "y_center": 0.0,
+      "pcb_bottom_z": 23.4,
+      "note": "v2-QA1: lui board ve sau -> mat cong USB-C cach mat hoc sau 0.5 mm (cam cap binh thuong, khong ong dan)"
+    },
+    "ads1115": {
+      "part": "ads1115",
+      "center": [
+        5.0,
+        9.6,
+        17.3
+      ],
+      "axes": "xyz"
+    },
+    "perfboard": {
+      "part": "perfboard_cut",
+      "center": [
+        -3.2,
+        0.0,
+        41.55
+      ],
+      "axes": "yxz"
+    },
+    "drv8833": {
+      "part": "drv8833",
+      "center": [
+        9.9,
+        -8.6,
+        17.3
+      ],
+      "axes": "xyz"
+    },
+    "bmi160": {
+      "part": "bmi160",
+      "center": [
+        -6.5,
+        -9.5,
+        16.8
+      ],
+      "axes": "yxz"
+    },
+    "tp4056": {
+      "part": "tp4056_typec",
+      "center": [
+        -28.3,
+        -12.7,
+        44.3
+      ],
+      "axes": "xyz",
+      "usb_end": "-x"
+    },
+    "mt3608_act": {
+      "part": "mt3608",
+      "center": [
+        0.0,
+        9.0,
+        10.3
+      ],
+      "axes": "xyz"
+    },
+    "mt3608_logic": {
+      "part": "mt3608",
+      "center": [
+        0.0,
+        -9.0,
+        10.3
+      ],
+      "axes": "xyz"
+    },
+    "max98357": {
+      "part": "max98357",
+      "center": [
+        -20.0,
+        12.0,
+        40.8
+      ],
+      "axes": "xyz"
+    },
+    "speaker": {
+      "part": "spk204",
+      "from": "body.speaker",
+      "face_gap": 0.1
+    },
+    "switch": {
+      "part": "ss12d06g5",
+      "from": "body.switch"
+    },
+    "lcd": {
+      "part": "lcd_154",
+      "tail_dir": "-y"
+    },
+    "camera": {
+      "part": "ov2640_75mm",
+      "y": -22.6,
+      "fpc_stub": 3.0,
+      "front_x": 41.7
+    },
+    "tof": {
+      "part": "vl53l0x_gy530",
+      "y": 22.6
+    },
+    "servo_head": {
+      "part": "sg90",
+      "in": "head"
+    },
+    "servo_lift": {
+      "part": "sg90",
+      "in": "body"
+    }
+  },
+  "floor_tray": {
+    "note": "v2: thay bang module_tray trong thung de"
+  },
+  "module_tray": {
+    "z": [
+      14.1,
+      15.3
+    ],
+    "x_half": 19.2,
+    "y_half": 19.0,
+    "corner_r": 2.0,
+    "board_post_x": -16.0,
+    "board_post": {
+      "size": 3.0,
+      "lip_t": 1.2,
+      "lip_h": 1.6,
+      "hook": 0.6,
+      "pad_w": 0.8
+    },
+    "module_guide": {
+      "t": 1.0,
+      "h": 1.5,
+      "len": 4.0
+    },
+    "wire_slots": [
+      [
+        -17.5,
+        0.0,
+        3.0,
+        10.0
+      ],
+      [
+        17.5,
+        0.0,
+        3.0,
+        10.0
+      ]
+    ],
+    "screws": [
+      [
+        0.0,
+        18.0
+      ],
+      [
+        0.0,
+        -18.0
+      ]
+    ]
+  }
+}

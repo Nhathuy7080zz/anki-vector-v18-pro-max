@@ -1,0 +1,27 @@
+URL: https://dientutuyetnga.com/products/dong-co-servo-sg90-1
+TITLE: Động Cơ Servo SG90
+PRICE_VND: 40000
+STOCK: {'available': True, 'inventory_quantity': -180}
+MM_TOKENS: ['23x12.2x29mm']
+---
+DC:4.2~6V quay 180 độ
+####
+SG90 bản cũ
+có giới hạn
+(limit cơ khí)
+Có chốt/giới hạn cơ khí bên trong
+Chỉ quay đúng trong khoảng 0–180°
+Động cơ servo SG90
+là loại động cơ có thể điều khiển tốc độ quay và đảo chiều dễ dàng sử dụng khi kết hợp Arduino.Thường được ứng dụng nhiều trong các dự án điện tử,các mô hình.
+Thông số kỹ thuật SG90:
+Điện áp hoạt động : 4.2~6VDC
+Nhiệt độ : 0~55 độ
+Khả năng kéo : 1.5kg/cm
+Kích thước : 23x12.2x29mm
+Trọng lượng:9g
+Chiều dài đường dây : 20cm
+Góc quay : 0~180 độ
+Cách kết nối :
+Dây nâu : GND
+Dây đỏ : VCC 4.8~7.2VDC
+Dây cam : Data

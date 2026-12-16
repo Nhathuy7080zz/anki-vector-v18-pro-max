@@ -1,0 +1,7 @@
+URL: https://www.thegioiic.com/ov2640-camera-goc-66-do-cho-esp32-cam-dai-75mm
+TITLE: None
+PRICE_VND: None
+STOCK: None
+MM_TOKENS: []
+---
+OV2640 Camera Góc 66 Độ Cho ESP32-CAM Dài 75mm

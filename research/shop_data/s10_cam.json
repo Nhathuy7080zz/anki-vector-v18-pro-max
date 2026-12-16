@@ -1,0 +1,1002 @@
+{
+ "camera OV2640 dài": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "OV2640 Camera Góc 66 Độ Cho ESP32-CAM Dài 40mm",
+    "url": "https://www.thegioiic.com/ov2640-camera-goc-66-do-cho-esp32-cam-dai-40mm",
+    "price_vnd": 219000,
+    "stock": 19,
+    "desc": "2 triệu điểm ảnh, góc: 66 °"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "OV2640 Camera Góc 120 Độ Cho ESP32-CAM Dài 75mm",
+    "url": "https://www.thegioiic.com/ov2640-camera-goc-120-do-cho-esp32-cam-dai-75mm",
+    "price_vnd": 286000,
+    "stock": 19,
+    "desc": "2 triệu điểm ảnh, góc: 120 °"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "OV2640 Camera Góc 66 Độ Cho ESP32-CAM Dài 75mm",
+    "url": "https://www.thegioiic.com/ov2640-camera-goc-66-do-cho-esp32-cam-dai-75mm",
+    "price_vnd": 202000,
+    "stock": 18,
+    "desc": "2 triệu điểm ảnh, góc: 66 °"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "OV2640 Camera Góc 120 Độ Cho ESP32-CAM Dài 40mm",
+    "url": "https://www.thegioiic.com/ov2640-camera-goc-120-do-cho-esp32-cam-dai-40mm",
+    "price_vnd": 286000,
+    "stock": 16,
+    "desc": "2 triệu điểm ảnh, góc: 120 °"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "OV2640 Camera Góc 160 Độ 650nm Cho ESP32-CAM Dài 40mm",
+    "url": "https://www.thegioiic.com/ov2640-camera-goc-160-do-650nm-cho-esp32-cam-dai-40mm",
+    "price_vnd": 286000,
+    "stock": 0,
+    "desc": "2 triệu điểm ảnh, góc: 160 °, 650nm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "OV2640 Camera Góc 160 Độ 850nm Cho ESP32-CAM Dài 40mm",
+    "url": "https://www.thegioiic.com/ov2640-camera-goc-160-do-850nm-cho-esp32-cam-dai-40mm",
+    "price_vnd": 286000,
+    "stock": 0,
+    "desc": "2 triệu điểm ảnh, góc: 160 °, 850nm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "OV2640 Camera Góc 160 Độ 650nm Cho ESP32-CAM Dài 75mm",
+    "url": "https://www.thegioiic.com/ov2640-camera-goc-160-do-650nm-cho-esp32-cam-dai-75mm",
+    "price_vnd": 286000,
+    "stock": 0,
+    "desc": "2 triệu điểm ảnh, góc: 160 °"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đầu Chuyển BNC Cái Sang Domino Camera",
+    "url": "https://dientutuyetnga.com/products/dau-chuyen-bnc-cai-sang-domino-camera",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân Nạp ESP32-Cam TypeC V2",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-nap-esp32-cam-typec-v2",
+    "price_vnd": 45000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-CAM Module Wifi ESP32 Camera OV3660",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-module-wifi-esp32-camera-ov3660",
+    "price_vnd": 195000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân Nạp ESP32-Cam TypeC",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-nap-esp32-cam-typec",
+    "price_vnd": 42000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Camera OV2640 2MP",
+    "url": "https://dientutuyetnga.com/products/module-camera-ov2640-2mp",
+    "price_vnd": 105000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Balun Camera ADH/HDCVI/HDTVI",
+    "url": "https://dientutuyetnga.com/products/balun-camera-adh-hdcvi-hdtvi-1",
+    "price_vnd": 33000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Balun Camera ADH/HDCVI/HDTVI",
+    "url": "https://dientutuyetnga.com/products/balun-camera-adh-hdcvi-hdtvi",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Camera M5Stack ESP32-CAM OV2640 TypeC",
+    "url": "https://dientutuyetnga.com/products/module-camera-m5stack-esp32-cam-ov2640-typec",
+    "price_vnd": 325000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân Nạp ESP32-Cam",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-nap-esp32-cam",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-CAM Module Wifi BLE ESP32 Camera Ai-Thinker",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-module-wifi-ble-esp32-camera-ai-thinker",
+    "price_vnd": 195000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-CAM Module Wifi ESP32 Camera OV2640",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-module-wifi-esp32-camera-ov2640",
+    "price_vnd": 205000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đầu Chụp Jack Camera F5",
+    "url": "https://dientutuyetnga.com/products/dau-chup-camera-1",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đầu Chụp Jack Camera F5 Đui Sọc",
+    "url": "https://dientutuyetnga.com/products/dau-chup-jack-camera-f5-dui-soc",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Jack Camera BNC",
+    "url": "https://dientutuyetnga.com/products/jack-camera",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Jack Camera BNC Đui Chống Gãy",
+    "url": "https://dientutuyetnga.com/products/jack-camera-bnc-dui-chong-gay",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đầu Chuyển BNC Đực Sang Domino Camera",
+    "url": "https://dientutuyetnga.com/products/dau-chuyen-bnc-duc-sang-domino-camera",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Camera OV7670",
+    "url": "https://dientutuyetnga.com/products/module-camera-ov7670",
+    "price_vnd": 80000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera GC2145 dài 21mm góc chiếu 120 độ  thay thế OV2640",
+    "url": "https://linhkienthuduc.com/san-pham/camera-gc2145-dai-21mm-goc-chieu-120-do/",
+    "price_vnd": 70000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera GC2145 dài 21mm góc rộng 120 độ thay thế OV2640",
+    "url": "https://linhkienthuduc.com/san-pham/camera-gc2145-dai-21mm-goc-rong-120-do/",
+    "price_vnd": 100000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera GC2145 dài 21mm góc chiếu 65 độ thay thế OV2640",
+    "url": "https://linhkienthuduc.com/san-pham/camera-gc2145-dai-21mm-goc-chieu-65-do/",
+    "price_vnd": 50000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera OV2640 góc rộng 120 độ dài 75mm",
+    "url": "https://linhkienthuduc.com/san-pham/camera-2640-120-do/",
+    "price_vnd": 150000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera OV2640 dài 2cm (20mm)",
+    "url": "https://linhkienthuduc.com/san-pham/camera-ov2640-dai-20cm-2/",
+    "price_vnd": 88000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera OV2640 góc rộng 160 độ dài 20cm",
+    "url": "https://linhkienthuduc.com/san-pham/camera-ov2640-goc-rong-160-do-dai-20cm/",
+    "price_vnd": 75000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera OV2640 dây dài 75mm góc chiếu 68 độ",
+    "url": "https://linhkienthuduc.com/san-pham/camera-ov2640-day-dai-75mm-goc-chieu-68-do/",
+    "price_vnd": 158000,
+    "stock": 0
+   }
+  ]
+ },
+ "camera OV2640 20cm": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đầu Chuyển BNC Cái Sang Domino Camera",
+    "url": "https://dientutuyetnga.com/products/dau-chuyen-bnc-cai-sang-domino-camera",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân Nạp ESP32-Cam TypeC V2",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-nap-esp32-cam-typec-v2",
+    "price_vnd": 45000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-CAM Module Wifi ESP32 Camera OV3660",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-module-wifi-esp32-camera-ov3660",
+    "price_vnd": 195000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân Nạp ESP32-Cam TypeC",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-nap-esp32-cam-typec",
+    "price_vnd": 42000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Camera OV2640 2MP",
+    "url": "https://dientutuyetnga.com/products/module-camera-ov2640-2mp",
+    "price_vnd": 105000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Balun Camera ADH/HDCVI/HDTVI",
+    "url": "https://dientutuyetnga.com/products/balun-camera-adh-hdcvi-hdtvi-1",
+    "price_vnd": 33000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Balun Camera ADH/HDCVI/HDTVI",
+    "url": "https://dientutuyetnga.com/products/balun-camera-adh-hdcvi-hdtvi",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bẹ Cắm Test Board Đực Đực 30cm",
+    "url": "https://dientutuyetnga.com/products/day-be-cam-test-board-duc-duc-30cm",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bẹ Cắm Test Board Cái Cái 30cm",
+    "url": "https://dientutuyetnga.com/products/day-be-cam-test-board-cai-cai-30cm",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bẹ Cắm Test Board Đực Cái 30cm",
+    "url": "https://dientutuyetnga.com/products/day-be-cam-test-board-duc-cai-30cm",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Camera M5Stack ESP32-CAM OV2640 TypeC",
+    "url": "https://dientutuyetnga.com/products/module-camera-m5stack-esp32-cam-ov2640-typec",
+    "price_vnd": 325000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân Nạp ESP32-Cam",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-nap-esp32-cam",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-CAM Module Wifi BLE ESP32 Camera Ai-Thinker",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-module-wifi-ble-esp32-camera-ai-thinker",
+    "price_vnd": 195000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-CAM Module Wifi ESP32 Camera OV2640",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-module-wifi-esp32-camera-ov2640",
+    "price_vnd": 205000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đầu Chụp Jack Camera F5",
+    "url": "https://dientutuyetnga.com/products/dau-chup-camera-1",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đầu Chụp Jack Camera F5 Đui Sọc",
+    "url": "https://dientutuyetnga.com/products/dau-chup-jack-camera-f5-dui-soc",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Jack Camera BNC",
+    "url": "https://dientutuyetnga.com/products/jack-camera",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Jack Camera BNC Đui Chống Gãy",
+    "url": "https://dientutuyetnga.com/products/jack-camera-bnc-dui-chong-gay",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đầu Chuyển BNC Đực Sang Domino Camera",
+    "url": "https://dientutuyetnga.com/products/dau-chuyen-bnc-duc-sang-domino-camera",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bẹ Cắm Test Board Cái Cái 20cm",
+    "url": "https://dientutuyetnga.com/products/day-be-cam-test-board-cai-cai-20cm",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bẹ Cắm Test Board Đực Cái 20cm",
+    "url": "https://dientutuyetnga.com/products/day-be-cam-test-board-duc-cai-20cm",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Camera OV7670",
+    "url": "https://dientutuyetnga.com/products/module-camera-ov7670",
+    "price_vnd": 80000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera OV2640 dài 2cm (20mm)",
+    "url": "https://linhkienthuduc.com/san-pham/camera-ov2640-dai-20cm-2/",
+    "price_vnd": 88000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera OV2640 góc rộng 160 độ dài 20cm",
+    "url": "https://linhkienthuduc.com/san-pham/camera-ov2640-goc-rong-160-do-dai-20cm/",
+    "price_vnd": 75000,
+    "stock": 0
+   }
+  ]
+ },
+ "OV2640 FPC dài": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 32P 0.5mm Ngược Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-32p-0-5mm-nguoc-dai-15cm",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 32P 0.5mm Thuận Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-32p-0-5mm-thuan-dai-15cm",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 34P 0.5mm Ngược Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-34p-0-5mm-nguoc-dai-15cm",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 34P 0.5mm Thuận Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-34p-0-5mm-thuan-dai-15cm",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 60P 0.5mm Thuận Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-60p-0-5mm-thuan-dai-15cm",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 60P 0.5mm Ngược Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-60p-0-5mm-nguoc-dai-15cm",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 50P 0.5mm Ngược Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-50p-0-5mm-nguoc-dai-15cm",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 50P 0.5mm Thuận Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-50p-0-5mm-thuan-dai-15cm",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 40P 0.5mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-40p-0-5mm-nguoc-dai-20cm",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 30P 1.0mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-30p-1-0mm-nguoc-dai-20cm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 30P 1.0mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-30p-1-0mm-thuan-dai-20cm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 30P 0.5mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-30p-0-5mm-nguoc-dai-20cm",
+    "price_vnd": 10500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 30P 0.5mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-30p-0-5mm-thuan-dai-20cm",
+    "price_vnd": 10500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 24P 1.0mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-24p-1-0mm-nguoc-dai-20cm",
+    "price_vnd": 9500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 24P 1.0mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-24p-1-0mm-thuan-dai-20cm",
+    "price_vnd": 9500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 24P 0.5mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-24p-0-5mm-nguoc-dai-20cm",
+    "price_vnd": 8500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 24P 0.5mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-24p-0-5mm-thuan-dai-20cm",
+    "price_vnd": 8500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 34P 0.5mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-34p-0-5mm-nguoc-dai-20cm",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 34P 0.5mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-34p-0-5mm-thuan-dai-20cm",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 18P 1.0mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-18p-1-0mm-nguoc-dai-20cm",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 18P 1.0mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-18p-1-0mm-thuan-dai-20cm",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 18P 0.5mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-18p-0-5mm-nguoc-dai-20cm",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 18P 0.5mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-18p-0-5mm-thuan-dai-20cm",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 16P 1.0mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-16p-1-0mm-nguoc-dai-20cm",
+    "price_vnd": 8500,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "cáp FPC 24 pin": {
+  "tgic": [],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Cáp FFC/FPC 24P-1.0MM-15CM ngược chiều",
+    "url": "https://icdayroi.com/cap-ffc-fpc-24p-1-0mm-15cm-nguoc-chieu",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cáp FFC/FPC 24P-1.0MM-10CM cùng chiều",
+    "url": "https://icdayroi.com/cap-ffc-fpc-24p-1-0mm-10cm-cung-chieu",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cáp FFC/FPC 24P-0.5MM-10CM ngược chiều",
+    "url": "https://icdayroi.com/cap-ffc-fpc-24p-0-5mm-10cm-nguoc-chieu",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cáp FFC/FPC 24P-0.5MM-20CM cùng chiều",
+    "url": "https://icdayroi.com/cap-ffc-fpc-24p-0-5mm-20cm-cung-chieu",
+    "price_vnd": 3000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin AAAA Camelion 1.5V",
+    "url": "https://dientutuyetnga.com/products/pin-aaaa-camelion-1-5v",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Kiểm Tra Pin Lipo 1-8S Có Vỏ",
+    "url": "https://dientutuyetnga.com/products/mach-kiem-tra-pin-lipo-1-8s-co-vo",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 0.5V 100mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-0-5v-100ma",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-180ma",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 120mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-120ma",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 60mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-60ma",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 1S 6Mos 3.2V Lifepo4 12A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-1s-6mos-3-2v-lifepo4-12a",
+    "price_vnd": 17000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 500mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-500ma",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ 4S 20A V2",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-4s-20a-v2",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Cân Bằng Bảo Vệ Pin 6S 24V 40A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-can-bang-bao-ve-pin-6s-24v-40a",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 32P 0.5mm Ngược Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-32p-0-5mm-nguoc-dai-15cm",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 32P 0.5mm Thuận Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-32p-0-5mm-thuan-dai-15cm",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 34P 0.5mm Ngược Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-34p-0-5mm-nguoc-dai-15cm",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 34P 0.5mm Thuận Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-34p-0-5mm-thuan-dai-15cm",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 60P 0.5mm Thuận Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-60p-0-5mm-thuan-dai-15cm",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 60P 0.5mm Ngược Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-60p-0-5mm-nguoc-dai-15cm",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 50P 0.5mm Ngược Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-50p-0-5mm-nguoc-dai-15cm",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 50P 0.5mm Thuận Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-50p-0-5mm-thuan-dai-15cm",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TP5000 Mạch Sạc Pin Lithium 1A",
+    "url": "https://dientutuyetnga.com/products/tp5000-mach-sac-pin-lithium-1a",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "IRFZ24N Mosfet IRF Z24 17A 55V N-Channel TO-220",
+    "url": "https://dientutuyetnga.com/products/irfz24n-mosfet-irf-z24-17a-55v-n-channel-to-220",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 40P 0.5mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-40p-0-5mm-nguoc-dai-20cm",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 30P 1.0mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-30p-1-0mm-nguoc-dai-20cm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 30P 1.0mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-30p-1-0mm-thuan-dai-20cm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 30P 0.5mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-30p-0-5mm-nguoc-dai-20cm",
+    "price_vnd": 10500,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Bo mạch nối dài cáp FPC 24 Chân 0.5mm Tiếp Điểm Dưới",
+    "url": "https://linhkienthuduc.com/san-pham/bo-mach-noi-dai-cap-fpc-24-chan-0-5mm-tiep-diem-duoi/",
+    "price_vnd": 16000,
+    "stock": 0
+   }
+  ]
+ },
+ "nối dài FPC 24P": {
+  "tgic": [],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Cáp FFC/FPC 24P-1.0MM-15CM ngược chiều",
+    "url": "https://icdayroi.com/cap-ffc-fpc-24p-1-0mm-15cm-nguoc-chieu",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cáp FFC/FPC 24P-1.0MM-10CM cùng chiều",
+    "url": "https://icdayroi.com/cap-ffc-fpc-24p-1-0mm-10cm-cung-chieu",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cáp FFC/FPC 24P-0.5MM-10CM ngược chiều",
+    "url": "https://icdayroi.com/cap-ffc-fpc-24p-0-5mm-10cm-nguoc-chieu",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cáp FFC/FPC 24P-0.5MM-20CM cùng chiều",
+    "url": "https://icdayroi.com/cap-ffc-fpc-24p-0-5mm-20cm-cung-chieu",
+    "price_vnd": 3000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 32P 0.5mm Ngược Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-32p-0-5mm-nguoc-dai-15cm",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 32P 0.5mm Thuận Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-32p-0-5mm-thuan-dai-15cm",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 34P 0.5mm Ngược Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-34p-0-5mm-nguoc-dai-15cm",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 34P 0.5mm Thuận Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-34p-0-5mm-thuan-dai-15cm",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 60P 0.5mm Thuận Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-60p-0-5mm-thuan-dai-15cm",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 60P 0.5mm Ngược Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-60p-0-5mm-nguoc-dai-15cm",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 50P 0.5mm Ngược Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-50p-0-5mm-nguoc-dai-15cm",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 50P 0.5mm Thuận Dài 15cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-50p-0-5mm-thuan-dai-15cm",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 40P 0.5mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-40p-0-5mm-nguoc-dai-20cm",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 30P 1.0mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-30p-1-0mm-nguoc-dai-20cm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 30P 1.0mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-30p-1-0mm-thuan-dai-20cm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 30P 0.5mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-30p-0-5mm-nguoc-dai-20cm",
+    "price_vnd": 10500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 30P 0.5mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-30p-0-5mm-thuan-dai-20cm",
+    "price_vnd": 10500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 24P 1.0mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-24p-1-0mm-nguoc-dai-20cm",
+    "price_vnd": 9500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 24P 1.0mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-24p-1-0mm-thuan-dai-20cm",
+    "price_vnd": 9500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 24P 0.5mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-24p-0-5mm-nguoc-dai-20cm",
+    "price_vnd": 8500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 24P 0.5mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-24p-0-5mm-thuan-dai-20cm",
+    "price_vnd": 8500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 34P 0.5mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-34p-0-5mm-nguoc-dai-20cm",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 34P 0.5mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-34p-0-5mm-thuan-dai-20cm",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 18P 1.0mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-18p-1-0mm-nguoc-dai-20cm",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 18P 1.0mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-18p-1-0mm-thuan-dai-20cm",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 18P 0.5mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-18p-0-5mm-nguoc-dai-20cm",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 18P 0.5mm Thuận Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-18p-0-5mm-thuan-dai-20cm",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp FFC FPC 16P 1.0mm Ngược Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/cap-ffc-fpc-16p-1-0mm-nguoc-dai-20cm",
+    "price_vnd": 8500,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ }
+}

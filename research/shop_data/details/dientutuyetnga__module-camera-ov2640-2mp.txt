@@ -1,0 +1,19 @@
+URL: https://dientutuyetnga.com/products/module-camera-ov2640-2mp
+TITLE: Module Camera OV2640 2MP
+PRICE_VND: 105000
+STOCK: {'available': False, 'inventory_quantity': -7}
+MM_TOKENS: []
+---
+DC:2.5 ~ 3V (giao tiếp I2C)
+####
+Module Camera OV2640 2MP
+được làm bằng cảm biến CMOS độ phân giải cao 1/4 inch OV2640 . Nó có đặc điểm là độ nhạy cao, tính linh hoạt cao và hỗ trợ đầu ra JPEG.Có thể hỗ trợ nhiều cài đặt tham số như độ phơi sáng, cân bằng trắng, màu sắc, độ bão hòa, độ tương phản, v.v. và hỗ trợ đầu ra định dạng JPEG/RGB565, có thể đáp ứng nhu cầu trong các trường hợp khác nhau.
+Thông số kỹ thuật :
+Điểm ảnh: 1600*1200 (200W).
+Định dạng đầu ra: RGB565/JPEG/YUV/YCbCr, v.v.
+Giao diện điều khiển: SCCB.
+Điện áp làm việc: 3.3V
+Hỗ trợ UXGA , SXGA, VGA, QVGA, QQVGA, CIF, QCIF và nhiều kích cỡ khác nhau lên tới 40x30
+Hỗ trợ cài đặt thu phóng, xoay và cửa sổ hình ảnh
+Tích hợp bộ dao động tinh thể hoạt động 12M, không cần xung nhịp ngoài
+Kích thước : 27mmX27mm

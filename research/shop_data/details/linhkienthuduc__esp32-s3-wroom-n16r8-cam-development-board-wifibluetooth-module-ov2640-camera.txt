@@ -1,0 +1,156 @@
+URL: https://linhkienthuduc.com/san-pham/esp32-s3-wroom-n16r8-cam-development-board-wifibluetooth-module-ov2640-camera/
+TITLE: ESP32-S3 WROOM N16R8 CAM Development Board WiFi+Bluetooth Module OV2640 Camera
+PRICE_VND: 255000
+STOCK: Hết hàng
+MM_TOKENS: []
+---
+ESP32-S3 WROOM N16R8 CAM Development Board WiFi+Bluetooth Module OV2640 Camera – Linh Kiện Thủ Đức
+Chuyển tới nội dung
+Giới thiệu
+Tuyển dụng
+Liên hệ
+Hệ thống cửa hàng
+Tin tức
+Hotline:
+0347.764.607
+Báo giá sỉ:
+0333.938.195
+Mở menu
+Đăng nhập
+0
+Giỏ hàng
+0
+₫
+Sản phẩm
+Danh Sách Sản Phẩm
+Đặt PCB
+Lắp ráp PCB
+BOM Order
+Design service
+Tài Liệu
+Tư vấn
+0347.764.607
+Danh mục
+Đóng menu
+Tìm sản phẩm
+Danh Sách Sản Phẩm
+Đặt PCB
+Lắp ráp PCB
+BOM Order
+Design service
+Tài Liệu
+Xem tất cả sản phẩm
+0347.764.607
+sales@linhkienthuduc.com
+Trang chủ
+/
+Sản phẩm
+/
+Kit Phát Triển
+/
+ESP32-S3 WROOM N16R8 CAM Development Board WiFi+Bluetooth Module OV2640 Camera
+Bấm để xem ảnh lớn
+Nhấn ESC để đóng
+Kit Phát Triển
+ESP32-S3 WROOM N16R8 CAM Development Board WiFi+Bluetooth Module OV2640 Camera
+SKU:
+SP24120701
+Hết hàng
+255.000
+₫
+Tạm hết hàng
+Gọi 0347.764.607 để đặt hàng trước
+Báo giá sỉ công ty
+0333.938.195
+Free ship từ 400.000đ
+Chính sách vận chuyển
+Tư vấn KT & thiết kế
+T2-T7: 8h30-12h & 13h-18h
+Mô tả
+Goouuu ESP32-S3 là bảng phát triển IoT dựa trên Espressif Systems ESP32-S3-WROOM-1 N16R8. WIFI chính là Wi-Fi 2,4 GHz (802.11 b/g/n) + mô-đun Bluetooth® 5 (LE) được tích hợp sẵn. trong chip dòng ESP32- S3, bộ xử lý LX7 lõi ​​kép 32 bit Xtensa®, Flash 16 MB, PSRAM lên đến 8 MB tùy chọn, 36 GPIO, ăng-ten PCB trên bo mạch ngoại vi phong phú.
+Thông số kỹ thuật
+– Lõi: Xtensa dual-core 32-bit LX7 CPU, tần số lên đến 240MHz
+– Bộ nhớ: 384 KB ROM, 512 KB SRAM, 16 KB RTCSRAM, 16 MB Flash, 8 MB PSRAM
+– Tích hợp Wi-Fi 2.4 GHz chuẩn 802.11 b/g/n
+– Bluetooth (LE) 5.0
+– Điện áp làm việc: Từ 3V đến 3.6V DC
+– Chân I/O: 45 GPIO
+– 2X12-bit ADC (lên đến 20 kênh)
+– Giao diện giao tiếp: 2 giao diện I2C, 2 giao diện I2S, 4 giao diện SPI, 3 giao diện UART, 1 giao diện USB OTG
+– Bảo mật: 4096 bit OTP, AES, SHA, RSA, ECC, RNG
+– Khởi động an toàn, Mã hóa Flash, Chữ ký số, Mô-đun HMAC
+– Nhiệt độ hoạt động: -40 ~ 65 °C
+Thong tin tham khảo:
+ESP32-S3 WROOM N16R8 CAM Development Board WiFi+Bluetooth Module OV2640 Camera – AliExpress 502
+Sản phẩm liên quan
+Xem tất cả
+OEM
+Kit phát triển Wifi Bluetooth Nano ESP32-S3 N16R8
+179.000
+₫
+Còn hàng
+ESP32-S3-ETH bo mạch phát triển Ethernet ESP32-S3
+470.000
+₫
+Hết hàng
+OEM
+Kit phát triển STM32F103C8T6 TYPE C
+58.000
+₫
+Còn hàng
+WCH
+Kit phát triển WCH CH32V003F4P6
+45.000
+₫
+Hết hàng
+Nuvoton
+Kit phát triển NuTiny-Mini57E
+60.000
+₫
+Hết hàng
+TDMaker
+Kit phát triển ESP32-S3-N16R8 Wifi Bluetooth TDM2533
+165.000
+₫
+Còn hàng
+Kit phát triển Wi-Fi Bluetooth ESP32 ESP32S NodeMCU USB Type C 38 chân
+135.000
+₫
+Hết hàng
+Ai-Thinker
+BW16 Kit phát triển Dual-Band Wi-Fi 2.4Ghz và 5.8Ghz + Bluetooth SoC RTL8720DN Kit Ai-Thinker
+155.000
+₫
+Hết hàng
+ESP32-S3 WROOM N16R8 CAM Development Board WiFi+Bluetooth Module OV2640 Camera
+255.000
+₫
+Liên hệ
+CÔNG TY TNHH ĐIỆN TỬ TD
+MST: 0319401528
+7A Tân Hòa 2, P. Tăng Nhơn Phú, TP. Hồ Chí Minh
+Hotline:
+0347.764.607
+sales@linhkienthuduc.com
+T2-T7: 8h30-12h & 13h-18h
+Phân phối sỉ lẻ linh kiện điện tử chính hãng hàng đầu Việt Nam
+Chính sách
+Chính sách bảo vệ thông tin cá nhân của người tiêu dùng
+Chính sách kiểm hàng
+Về chúng tôi
+Linh Kiện Thủ Đức phân phối linh kiện điện tử, module và vật tư PCB chính hãng, hỗ trợ kỹ thuật và giao hàng toàn quốc.
+Giới thiệu
+Hệ thống cửa hàng
+Tin tức
+Liên hệ
+© 2026 Linh Kiện Thủ Đức. Tất cả các quyền được bảo lưu.
+CHUYỂN KHOẢN
+TIỀN MẶT
+Giỏ hàng
+(0 sản phẩm)
+Đóng giỏ hàng
+Giỏ hàng đang trống.
+Thêm sản phẩm để xem tạm tính tại đây.
+Tiếp tục mua sắm
+Xem giỏ hàng
+Thanh toán

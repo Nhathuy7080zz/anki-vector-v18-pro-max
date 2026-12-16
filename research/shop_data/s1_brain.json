@@ -1,0 +1,1760 @@
+{
+ "ESP32-S3 N16R8": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3-DevKitC N16R8 Mạch Phát Triển Wifi Bluetooth",
+    "url": "https://www.thegioiic.com/esp32-s3-devkitc-n16r8-mach-phat-trien-wifi-bluetooth",
+    "price_vnd": 192660,
+    "stock": 146,
+    "desc": "Điện áp: 3-3.6VDC, 16MB flash, 8MB PSRAM"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3 WROOM N16R8 CAM Mạch Phát Triển Wifi Bluetooth",
+    "url": "https://www.thegioiic.com/esp32-s3-wroom-n16r8-cam-mach-phat-trien-wifi-bluetooth",
+    "price_vnd": 171360,
+    "stock": 32,
+    "desc": "Điện áp: 3-3.6VDC, 16MB flash, 8MB PSRAM"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3 WROOM N16R8 CAM Mạch Phát Triển Wifi Bluetooth Kèm Camera OV2640",
+    "url": "https://www.thegioiic.com/esp32-s3-wroom-n16r8-cam-mach-phat-trien-wifi-bluetooth-kem-camera-ov2640",
+    "price_vnd": 336294,
+    "stock": 10,
+    "desc": "Điện áp: 3-3.6VDC, 16MB flash, 8MB PSRAM"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "MINI ESP32-S3-N16R8 Kit Phát Triển Đối Thoại Bằng Giọng Nói Xiaozhi AI",
+    "url": "https://www.thegioiic.com/mini-esp32-s3-n16r8-kit-phat-trien-doi-thoai-bang-giong-noi-xiaozhi-ai",
+    "price_vnd": 268606,
+    "stock": 6,
+    "desc": "Điện áp: 3~3.6VDC, 512KB SRAM"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3-N16R8 CAM Wifi Bluetooth Camera OV2640 Module",
+    "url": "https://www.thegioiic.com/esp32-s3-n16r8-cam-wifi-bluetooth-camera-ov2640-module",
+    "price_vnd": 331254,
+    "stock": 1,
+    "desc": "Nguồn: 3.0~3.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3-WROOM-1-N16R8 Module WiFi Bluetooth 16MB Flash, 8MB PSRAM 2.4GHz",
+    "url": "https://www.thegioiic.com/esp32-s3-wroom-1-n16r8-module-wifi-bluetooth-16mb-flash-8mb-psram-2-4ghz",
+    "price_vnd": 172000,
+    "stock": 1,
+    "desc": ""
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3-N16R8 CAM Mạch Phát Triển Wifi Bluetooth",
+    "url": "https://www.thegioiic.com/esp32-s3-n16r8-cam-mach-phat-trien-wifi-bluetooth",
+    "price_vnd": 166320,
+    "stock": 1,
+    "desc": "Nguồn: 3.0~3.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3-WROOM-1U-N16R8 Module WiFi Bluetooth 16MB Flash, 8MB SRAM 2.4GHz",
+    "url": "https://www.thegioiic.com/esp32-s3-wroom-1u-n16r8-module-wifi-bluetooth-16mb-flash-8mb-sram-2-4ghz",
+    "price_vnd": 260610,
+    "stock": 0,
+    "desc": "Điện áp: 3-3.6VDC, 16MB flash, 8MB PSRAM"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Module Wifi Bluetooth ESP32-S3-N16R8 TDM2533",
+    "url": "https://icdayroi.com/module-wifi-bluetooth-esp32-s3-n16r8-tdm2533",
+    "price_vnd": 175000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Kit ESP32-S3 WROOM N16R8 CAM Development",
+    "url": "https://icdayroi.com/kit-esp32-s3-wroom-n16r8-cam-development",
+    "price_vnd": 380000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch RF thu phát Wifi BLE ESP32-S3-N16R8",
+    "url": "https://icdayroi.com/mach-rf-thu-phat-wifi-ble-esp32-s3-n16r8",
+    "price_vnd": 135000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "ESP32-S3 N16R8 DevKitC Module Wifi Bluetooth có...",
+    "url": "https://icdayroi.com/esp32-s3-n16r8-devkitc-module-wifi-bluetooth-co-ipex",
+    "price_vnd": 259000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module Wifi Bluetooth WROOM-1-N16R8 ESP32-S3-De...",
+    "url": "https://icdayroi.com/module-wifi-bluetooth-wroom-1-n16r8-esp32-s3-devkitc-1",
+    "price_vnd": 239000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Loa AI ESP32-S3 trò chuyện tiếng việt (Opensource)",
+    "url": "https://icdayroi.com/box-loa-ai-esp32-s3-n16r8-tro-chuyen-tieng-viet",
+    "price_vnd": 480000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Combo ESP32-S3-N16R8 trò chuyện bằng giọng nói ...",
+    "url": "https://icdayroi.com/combo-esp32-s3-n16r8-tro-chuyen-bang-giong-noi-voi-ai-xiaozhi",
+    "price_vnd": 499000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch ESP32-S3-N16R8 trò chuyện bằng giọng nói v...",
+    "url": "https://icdayroi.com/mach-esp32-s3-n16r8-tro-chuyen-bang-giong-noi-voi-ai-xiaozhi-co-phat-nhac-tieng-viet-open-source",
+    "price_vnd": 319000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 OV3660 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-ov3660-typec",
+    "price_vnd": 200000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 OV2640 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-ov2640-typec",
+    "price_vnd": 205000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 OV5640 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-ov5640-typec",
+    "price_vnd": 245000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-typec",
+    "price_vnd": 155000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "WEACT Thu Phát Wifi BLE ESP32-S3-B N16R8",
+    "url": "https://dientutuyetnga.com/products/weact-thu-phat-wifi-ble-esp32-s3-b-n16r8",
+    "price_vnd": 255000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "WEACT Thu Phát Wifi BLE ESP32-S3 N16R8",
+    "url": "https://dientutuyetnga.com/products/weact-thu-phat-wifi-ble-esp32-s3-n16r8",
+    "price_vnd": 275000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3-WROOM-1U-N16R8 Thu Phát Wifi BLE ESP32 16MB",
+    "url": "https://dientutuyetnga.com/products/esp32-s3-wroom-1u-n16r8-thu-phat-wifi-ble-esp32-16mb",
+    "price_vnd": 145000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3-Wroom-1-N16R8 Thu Phát Wifi BLE ESP32 16MB",
+    "url": "https://dientutuyetnga.com/products/esp32-s3-wroom-1-n16r8-thu-phat-wifi-ble-esp32-16mb",
+    "price_vnd": 145000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Kit phát triển ESP32-S3-N16R8 Wifi Bluetooth TDM2533",
+    "url": "https://linhkienthuduc.com/san-pham/kit-phat-trien-wifi-bluetooth-esp32-s3-devkit-n16r8-tdm2533/",
+    "price_vnd": 165000,
+    "stock": 59
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module ESP32-S3-WROOM-1U N16R8",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-wroom-1u-n16r8-module/",
+    "price_vnd": 135000,
+    "stock": 180
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3 WROOM N16R8 CAM Development Board WiFi+Bluetooth Module OV2640 Camera",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-wroom-n16r8-cam-development-board-wifibluetooth-module-ov2640-camera/",
+    "price_vnd": 255000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Kit phát triển Wifi Bluetooth Nano ESP32-S3 N16R8",
+    "url": "https://linhkienthuduc.com/san-pham/kit-phat-trien-wifi-bluetooth-nano-esp32-s3-n16r8/",
+    "price_vnd": 179000,
+    "stock": 99
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mô-đun Wifi BLE ESP32-S3-WROOM-1 N16R8 chính hãng Espressif",
+    "url": "https://linhkienthuduc.com/san-pham/mo-dun-wifi-ble-esp32-s3-wroom-1-n16r8-chinh-hang-espressif-cai/",
+    "price_vnd": 110000,
+    "stock": 757
+   }
+  ]
+ },
+ "ESP32-S3 CAM": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3 WROOM N16R8 CAM Mạch Phát Triển Wifi Bluetooth",
+    "url": "https://www.thegioiic.com/esp32-s3-wroom-n16r8-cam-mach-phat-trien-wifi-bluetooth",
+    "price_vnd": 171360,
+    "stock": 32,
+    "desc": "Điện áp: 3-3.6VDC, 16MB flash, 8MB PSRAM"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Mở Rộng IO Cho ESP32-S3-CAM Tích Hợp DHT11, TFT LCD 2.8inch, OLED 0.96inch",
+    "url": "https://www.thegioiic.com/mach-mo-rong-io-cho-esp32-s3-cam-tich-hop-dht11-tft-lcd-2-8inch-oled-0-96inch",
+    "price_vnd": 146512,
+    "stock": 29,
+    "desc": ""
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Ra Chân ESP32-S3-CAM",
+    "url": "https://www.thegioiic.com/mach-ra-chan-esp32-s3-cam",
+    "price_vnd": 43995,
+    "stock": 23,
+    "desc": "Hỗ trợ đưa 16 chân ESP32-S3-CAM ra domino, thuận tiện kết nối các thiết bị ngoại vi"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3 WROOM N16R8 CAM Mạch Phát Triển Wifi Bluetooth Kèm Camera OV2640",
+    "url": "https://www.thegioiic.com/esp32-s3-wroom-n16r8-cam-mach-phat-trien-wifi-bluetooth-kem-camera-ov2640",
+    "price_vnd": 336294,
+    "stock": 10,
+    "desc": "Điện áp: 3-3.6VDC, 16MB flash, 8MB PSRAM"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Ra Chân ESP32-S3-CAM 40 Chân",
+    "url": "https://www.thegioiic.com/mach-ra-chan-esp32-s3-cam-40-chan",
+    "price_vnd": 62100,
+    "stock": 8,
+    "desc": "Hỗ trợ đưa 40 chân ESP32-S3-CAM ra domino, thuận tiện kết nối các thiết bị ngoại vi"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Ra Chân Nạp Trực Tiếp ESP32-S3-CAM Kèm Cáp",
+    "url": "https://www.thegioiic.com/mach-ra-chan-nap-truc-tiep-esp32-s3-cam-kem-cap",
+    "price_vnd": 116800,
+    "stock": 4,
+    "desc": "Hỗ trợ nạp chương trình trực tiếp và đưa các chân ESP32-S3-CAM ra domino, tiện lợi cho lập trình và phát triển dự án"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3-N16R8 CAM Wifi Bluetooth Camera OV2640 Module",
+    "url": "https://www.thegioiic.com/esp32-s3-n16r8-cam-wifi-bluetooth-camera-ov2640-module",
+    "price_vnd": 331254,
+    "stock": 1,
+    "desc": "Nguồn: 3.0~3.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3-N16R8 CAM Mạch Phát Triển Wifi Bluetooth",
+    "url": "https://www.thegioiic.com/esp32-s3-n16r8-cam-mach-phat-trien-wifi-bluetooth",
+    "price_vnd": 166320,
+    "stock": 1,
+    "desc": "Nguồn: 3.0~3.6VDC"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Kit ESP32-S3 WROOM N16R8 CAM Development",
+    "url": "https://icdayroi.com/kit-esp32-s3-wroom-n16r8-cam-development",
+    "price_vnd": 380000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3N16R8 Mạch Thu Phát Wifi BLE ESP32-S3 Cắm Anten",
+    "url": "https://dientutuyetnga.com/products/esp32-s3n16r8-mach-thu-phat-wifi-ble-esp32-s3-cam-anten",
+    "price_vnd": 165000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Kit ESP32-S3 Màn Hình Cảm Ứng ESP32 Wifi BLE 2.8 Inch Kèm Loa TypeC",
+    "url": "https://dientutuyetnga.com/products/kit-esp32-s3-man-hinh-cam-ung-esp32-wifi-ble-2-8-inch-kem-loa-typec",
+    "price_vnd": 478000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 OV3660 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-ov3660-typec",
+    "price_vnd": 200000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 OV2640 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-ov2640-typec",
+    "price_vnd": 205000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 OV5640 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-ov5640-typec",
+    "price_vnd": 245000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-typec",
+    "price_vnd": 155000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn hình HMI ESP32-S3 3.5inch Cảm ứng điện dung",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-hmi-esp32-s3-3-5inch-cam-ung-dien-dung/",
+    "price_vnd": 699000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3 Touch LCD 4.3 inch RGB V1",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-touch-lcd-4-3-inch-rgb-v1/",
+    "price_vnd": 590000,
+    "stock": 3
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32‑S3 Ethernet Kit",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-ethernet-kit-rj45/",
+    "price_vnd": 420000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn hình LCD 4.3 Inch IPS RGB 800×480",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-lcd-4-3-inch-ips-rgb-800x480/",
+    "price_vnd": 280000,
+    "stock": null
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Kit phát triển ESP32-S3-N16R8 Wifi Bluetooth TDM2533",
+    "url": "https://linhkienthuduc.com/san-pham/kit-phat-trien-wifi-bluetooth-esp32-s3-devkit-n16r8-tdm2533/",
+    "price_vnd": 165000,
+    "stock": 59
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3-ETH-CAM-KIT Ethernet ESP32-S3 CAMERA",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-eth-cam-kit-ethernet-esp32-s3-camera/",
+    "price_vnd": 650000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3-ETH bo mạch phát triển Ethernet ESP32-S3",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-eth-bo-mach-phat-trien-ethernet-esp32-s3/",
+    "price_vnd": 470000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3 WROOM N16R8 CAM Development Board WiFi+Bluetooth Module OV2640 Camera",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-wroom-n16r8-cam-development-board-wifibluetooth-module-ov2640-camera/",
+    "price_vnd": 255000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Kit phát triển Wifi Bluetooth Nano ESP32-S3 N16R8",
+    "url": "https://linhkienthuduc.com/san-pham/kit-phat-trien-wifi-bluetooth-nano-esp32-s3-n16r8/",
+    "price_vnd": 179000,
+    "stock": 99
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mô-đun Wifi BLE ESP32-S3-WROOM-1 N16R8 chính hãng Espressif",
+    "url": "https://linhkienthuduc.com/san-pham/mo-dun-wifi-ble-esp32-s3-wroom-1-n16r8-chinh-hang-espressif-cai/",
+    "price_vnd": 110000,
+    "stock": 757
+   }
+  ]
+ },
+ "ESP32-S3": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3-WROOM-1U-N8R2 Module WiFi Bluetooth 8MB Flash, 2MB SRAM 2.4GHz",
+    "url": "https://www.thegioiic.com/esp32-s3-wroom-1u-n8r2-module-wifi-bluetooth-8mb-flash-2mb-sram-2-4ghz",
+    "price_vnd": 139080,
+    "stock": 244,
+    "desc": "Giao tiếp GPIO, PWM, I2C, UART, SPI và ADC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3-DevKitC N16R8 Mạch Phát Triển Wifi Bluetooth",
+    "url": "https://www.thegioiic.com/esp32-s3-devkitc-n16r8-mach-phat-trien-wifi-bluetooth",
+    "price_vnd": 192660,
+    "stock": 146,
+    "desc": "Điện áp: 3-3.6VDC, 16MB flash, 8MB PSRAM"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3-DevKitC N8R2 Mạch Phát Triển Wifi Bluetooth",
+    "url": "https://www.thegioiic.com/esp32-s3-devkitc-n8r2-mach-phat-trien-wifi-bluetooth",
+    "price_vnd": 170772,
+    "stock": 66,
+    "desc": "Điện áp: 3-3.6VDC, 8MB flash, 2MB PSRAM"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3-WROOM-1U-N4 Module WiFi Bluetooth 4MB Flash 2.4GHz",
+    "url": "https://www.thegioiic.com/esp32-s3-wroom-1u-n4-module-wifi-bluetooth-4mb-flash-2-4ghz",
+    "price_vnd": 58140,
+    "stock": 50,
+    "desc": "ESP32 44 chân"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Module Wifi Bluetooth ESP32-S3-N16R8 TDM2533",
+    "url": "https://icdayroi.com/module-wifi-bluetooth-esp32-s3-n16r8-tdm2533",
+    "price_vnd": 175000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Kit ESP32-S3 WROOM N16R8 CAM Development",
+    "url": "https://icdayroi.com/kit-esp32-s3-wroom-n16r8-cam-development",
+    "price_vnd": 380000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch thu phát Wifi BLE SoC ESP32-S3-WROOM-1",
+    "url": "https://icdayroi.com/mach-thu-phat-wifi-ble-soc-esp32-s3-wroom-1",
+    "price_vnd": 145000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Loa AI ESP32-S3 trò chuyện tiếng việt (Opensource)",
+    "url": "https://icdayroi.com/box-loa-ai-esp32-s3-n16r8-tro-chuyen-tieng-viet",
+    "price_vnd": 480000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch RF thu phát Wifi BLE ESP32-S3-N16R8",
+    "url": "https://icdayroi.com/mach-rf-thu-phat-wifi-ble-esp32-s3-n16r8",
+    "price_vnd": 135000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "ESP32-S3 N16R8 DevKitC Module Wifi Bluetooth có...",
+    "url": "https://icdayroi.com/esp32-s3-n16r8-devkitc-module-wifi-bluetooth-co-ipex",
+    "price_vnd": 259000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module Wifi Bluetooth WROOM-1-N16R8 ESP32-S3-De...",
+    "url": "https://icdayroi.com/module-wifi-bluetooth-wroom-1-n16r8-esp32-s3-devkitc-1",
+    "price_vnd": 239000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Combo ESP32-S3-N16R8 trò chuyện bằng giọng nói ...",
+    "url": "https://icdayroi.com/combo-esp32-s3-n16r8-tro-chuyen-bang-giong-noi-voi-ai-xiaozhi",
+    "price_vnd": 499000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch ESP32-S3-N16R8 trò chuyện bằng giọng nói v...",
+    "url": "https://icdayroi.com/mach-esp32-s3-n16r8-tro-chuyen-bang-giong-noi-voi-ai-xiaozhi-co-phat-nhac-tieng-viet-open-source",
+    "price_vnd": 319000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cáp DAC Type-C sang Jack âm thanh 3.5 (Có hỗ tr...",
+    "url": "https://icdayroi.com/cap-dac-type-c-sang-jack-am-thanh-3-5-co-ho-tro-mic",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bộ chuyển đổi DAC Type-C to 3.5 tích hợp cổng sạc",
+    "url": "https://icdayroi.com/bo-chuyen-doi-dac-type-c-to-3-5-tich-hop-cong-sac",
+    "price_vnd": 50000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Kit ESP32-S3 Màn Hình 2.8 Inch Kèm Loa TypeC ESP32 Wifi BLE",
+    "url": "https://dientutuyetnga.com/products/kit-esp32-s3-man-hinh-2-8-inch-kem-loa-typec-esp32-wifi-ble",
+    "price_vnd": 450000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3N16R8 Mạch Thu Phát Wifi BLE ESP32-S3 Cắm Anten",
+    "url": "https://dientutuyetnga.com/products/esp32-s3n16r8-mach-thu-phat-wifi-ble-esp32-s3-cam-anten",
+    "price_vnd": 165000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Bộ Kit Phát Triển ESP32-S3 Hỗ Trợ Arduino, MicroPython & AI",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-kit-rf-thu-phat-wifi-ble-esp32-esp32-32w-devkitc-typec",
+    "price_vnd": 370000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3 Đế Ra Chân Mở Rộng ESP32 ( dùng cho ESP 44pin)",
+    "url": "https://dientutuyetnga.com/products/esp32-s3-de-ra-chan-mo-rong-esp32-dung-cho-esp-44pin",
+    "price_vnd": 50000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Kit Phát Triển Wifi Bluetooth ESP32-S3 Super Mini (bản nâng cấp)",
+    "url": "https://dientutuyetnga.com/products/kit-phat-trien-wifi-bluetooth-esp32-s3-super-mini-ban-nang-cap",
+    "price_vnd": 155000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "WEACT Thu Phát Wifi BLE ESP32-S3 N8R8",
+    "url": "https://dientutuyetnga.com/products/weact-thu-phat-wifi-ble-esp32-s3-n8r8",
+    "price_vnd": 255000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3N8R8 Mạch Thu Phát Wifi BLE ESP32-S3 CH340K",
+    "url": "https://dientutuyetnga.com/products/esp32-s3n8r8-mach-thu-phat-wifi-ble-esp32-s3-ch340k",
+    "price_vnd": 165000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Kit ESP32-S3 Màn Hình Cảm Ứng ESP32 Wifi BLE 2.8 Inch Kèm Loa TypeC",
+    "url": "https://dientutuyetnga.com/products/kit-esp32-s3-man-hinh-cam-ung-esp32-wifi-ble-2-8-inch-kem-loa-typec",
+    "price_vnd": 478000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 OV3660 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-ov3660-typec",
+    "price_vnd": 200000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Kit Phát Triển Wifi Bluetooth ESP32-S3 Super Mini",
+    "url": "https://dientutuyetnga.com/products/kit-phat-trien-wifi-bluetooth-esp32-s3-super-mini",
+    "price_vnd": 92000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3-Wroom-1-N8 Thu Phát Wifi BLE ESP32 8MB",
+    "url": "https://dientutuyetnga.com/products/esp32-s3-wroom-1-n8-thu-phat-wifi-ble-esp32-8mb",
+    "price_vnd": 105000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3-Wroom-1-N8R8 Thu Phát Wifi BLE ESP32 8MB",
+    "url": "https://dientutuyetnga.com/products/esp32-s3-wroom-1-n8r8-thu-phat-wifi-ble-esp32-8mb",
+    "price_vnd": 125000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3-WROOM-1U-N8R8 Thu Phát Wifi BLE ESP32 8MB",
+    "url": "https://dientutuyetnga.com/products/esp32-s3-wroom-1u-n8r8-thu-phat-wifi-ble-esp32-8mb",
+    "price_vnd": 125000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3N16R8 Mạch Thu Phát Wifi BLE ESP32-S3 CH343P",
+    "url": "https://dientutuyetnga.com/products/esp32-s3n16r8-mach-thu-phat-wifi-ble-esp32-s3-ch343p",
+    "price_vnd": 205000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3N16R8 Mạch Thu Phát Wifi BLE ESP32-S3 CH340K",
+    "url": "https://dientutuyetnga.com/products/esp32-s3n16r8-mach-thu-phat-wifi-ble-esp32-s3-ch340k",
+    "price_vnd": 188000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3N8R8 Mạch Thu Phát Wifi BLE ESP32 S3 Pico",
+    "url": "https://dientutuyetnga.com/products/esp32-s3n8r8-mach-thu-phat-wifi-ble-esp32-s3-pico",
+    "price_vnd": 165000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân Mở Rộng ESP32 ESP32-S3",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-mo-rong-esp32-esp32-s3",
+    "price_vnd": 125000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 OV2640 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-ov2640-typec",
+    "price_vnd": 205000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 OV5640 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-ov5640-typec",
+    "price_vnd": 245000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-typec",
+    "price_vnd": 155000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "WEACT Thu Phát Wifi BLE ESP32-S3-B N16R8",
+    "url": "https://dientutuyetnga.com/products/weact-thu-phat-wifi-ble-esp32-s3-b-n16r8",
+    "price_vnd": 255000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "WEACT Thu Phát Wifi BLE ESP32-S3 N16R8",
+    "url": "https://dientutuyetnga.com/products/weact-thu-phat-wifi-ble-esp32-s3-n16r8",
+    "price_vnd": 275000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3-WROOM-1U-N16R8 Thu Phát Wifi BLE ESP32 16MB",
+    "url": "https://dientutuyetnga.com/products/esp32-s3-wroom-1u-n16r8-thu-phat-wifi-ble-esp32-16mb",
+    "price_vnd": 145000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-S3-Wroom-1-N16R8 Thu Phát Wifi BLE ESP32 16MB",
+    "url": "https://dientutuyetnga.com/products/esp32-s3-wroom-1-n16r8-thu-phat-wifi-ble-esp32-16mb",
+    "price_vnd": 145000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn hình HMI ESP32-S3 3.5inch Cảm ứng điện dung",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-hmi-esp32-s3-3-5inch-cam-ung-dien-dung/",
+    "price_vnd": 699000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3 Touch LCD 4.3 inch RGB V1",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-touch-lcd-4-3-inch-rgb-v1/",
+    "price_vnd": 590000,
+    "stock": 3
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32‑S3 Ethernet Kit",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-ethernet-kit-rj45/",
+    "price_vnd": 420000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn hình LCD 4.3 Inch IPS RGB 800×480",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-lcd-4-3-inch-ips-rgb-800x480/",
+    "price_vnd": 280000,
+    "stock": null
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Kit phát triển ESP32-S3-N16R8 Wifi Bluetooth TDM2533",
+    "url": "https://linhkienthuduc.com/san-pham/kit-phat-trien-wifi-bluetooth-esp32-s3-devkit-n16r8-tdm2533/",
+    "price_vnd": 165000,
+    "stock": 59
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3 Mô-đun trò chuyện bằng giọng nói Xiaozhi Ai Ban phát triển trí thông minh nhân tạo",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-mo-dun-tro-chuyen-bang-giong-noi-xiaozhi-ai-ban-phat-trien-tri-thong-minh-nhan-tao/",
+    "price_vnd": 350000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module ESP32-S3-WROOM-1U N16R8",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-wroom-1u-n16r8-module/",
+    "price_vnd": 135000,
+    "stock": 180
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3-WROOM-1U-N4",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-wroom-1u-n4/",
+    "price_vnd": 105000,
+    "stock": 6
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3-WROOM-1U-N16R2",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-wroom-1u-n16r2/",
+    "price_vnd": 120000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3-ETH-CAM-KIT Ethernet ESP32-S3 CAMERA",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-eth-cam-kit-ethernet-esp32-s3-camera/",
+    "price_vnd": 650000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3-ETH bo mạch phát triển Ethernet ESP32-S3",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-eth-bo-mach-phat-trien-ethernet-esp32-s3/",
+    "price_vnd": 470000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3 WROOM N16R8 CAM Development Board WiFi+Bluetooth Module OV2640 Camera",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-wroom-n16r8-cam-development-board-wifibluetooth-module-ov2640-camera/",
+    "price_vnd": 255000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Wifi BLE Module ESP32 S3 ESP32-S3-WROOM-1 N4",
+    "url": "https://linhkienthuduc.com/san-pham/wifi-ble-module-esp32-s3-esp32-s3-wroom-1-n4/",
+    "price_vnd": 85000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module Wifi BLE SoC ESP32-S3-WROOM-1 N8R2",
+    "url": "https://linhkienthuduc.com/san-pham/mo-dun-wifi-ble-esp32-s3-duoc-trang-bi-esp32-s3-wroom-1-n8r2-chinh-hang-espressif/",
+    "price_vnd": 82000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Kit phát triển Wifi Bluetooth Nano ESP32-S3 N16R8",
+    "url": "https://linhkienthuduc.com/san-pham/kit-phat-trien-wifi-bluetooth-nano-esp32-s3-n16r8/",
+    "price_vnd": 179000,
+    "stock": 99
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mô-đun Wifi BLE ESP32-S3-WROOM-1 N16R8 chính hãng Espressif",
+    "url": "https://linhkienthuduc.com/san-pham/mo-dun-wifi-ble-esp32-s3-wroom-1-n16r8-chinh-hang-espressif-cai/",
+    "price_vnd": 110000,
+    "stock": 757
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "IC MCU ESP32-S3FH4R2 chip truyền nhận WIFI BLE lõi kép",
+    "url": "https://linhkienthuduc.com/san-pham/ic-mcu-esp32-s3fh4r2-chip-truyen-nhan-wifi-ble-loi-kep/",
+    "price_vnd": 99000,
+    "stock": 2057
+   }
+  ]
+ },
+ "ST7789": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "LCD 1.3Inch 240x240 TFT ST7789 Giao Tiếp SPI",
+    "url": "https://www.thegioiic.com/lcd-1-3inch-240x240-tft-st7789-giao-tiep-spi",
+    "price_vnd": 102600,
+    "stock": 0,
+    "desc": "12 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LCD 1.3inch 240x240 IPS ST7789 Giao Tiếp SPI",
+    "url": "https://www.thegioiic.com/lcd-1-3inch-240x240-ips-st7789-giao-tiep-spi",
+    "price_vnd": 136800,
+    "stock": 0,
+    "desc": "7 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LCD 1.44inch 128x128 TFT ST7789 Giao Tiếp SPI",
+    "url": "https://www.thegioiic.com/lcd-1-44inch-128x128-tft-st7789-giao-tiep-spi",
+    "price_vnd": 200640,
+    "stock": 0,
+    "desc": "8 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LCD 2.4inch 240x320 TFT ST7789 Giao Tiếp SPI 48 Chân",
+    "url": "https://www.thegioiic.com/lcd-2-4inch-240x320-tft-st7789-giao-tiep-spi-48-chan",
+    "price_vnd": 114000,
+    "stock": 0,
+    "desc": "Nguồn: 2.5-3.5V, không cảm ứng"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32 4MB Mạch Phát Triển Wifi Bluetooth Kèm LCD 1.9 inch TFT ST7789 170x320",
+    "url": "https://www.thegioiic.com/esp32-4mb-mach-phat-trien-wifi-bluetooth-kem-lcd-1-9-inch-tft-st7789-170x320",
+    "price_vnd": 467400,
+    "stock": 0,
+    "desc": "Vào: 5VDC, 32Mbit SPI Flash (mặc định)"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LCD 2.0inch 240x320 IC ST7789V Giao Tiếp SPI",
+    "url": "https://www.thegioiic.com/lcd-2-0inch-240x320-ic-st7789v-giao-tiep-spi",
+    "price_vnd": 102105,
+    "stock": 0,
+    "desc": "7 chân"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Màn hình 1.54inch 12P ST7789 SPI",
+    "url": "https://icdayroi.com/man-hinh-1-54inch-12p-st7789-spi",
+    "price_vnd": 50000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Màn hình 1.83 inch 240x284 ST7789 cáp cắm 15P",
+    "url": "https://icdayroi.com/man-hinh-1-83-inch-240x284-st7789-cap-cam-15p",
+    "price_vnd": 85000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Màn hình 1.83 inch 240x280 ST7789 cáp cắm 13P",
+    "url": "https://icdayroi.com/man-hinh-1-83-inch-240x280-st7789-13p",
+    "price_vnd": 80000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Màn hình LCD TFT 2 inch 240x320 IC ST7789",
+    "url": "https://icdayroi.com/man-hinh-lcd-tft-2-inch-240x320-ic-st7789",
+    "price_vnd": 150000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Màn hình LCD SPI 1.54 inch 240x240 IC ST7789 TF...",
+    "url": "https://icdayroi.com/man-hinh-lcd-spi-1-54-inch-240x240-ic-st7789-tft-ips",
+    "price_vnd": 110000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Màn Hình LCD 1.69 inch TFT IPS ST7789V Giao Tiếp SPI",
+    "url": "https://dientutuyetnga.com/products/man-hinh-lcd-1-69-inch-tft-ips-st7789v-giao-tiep-spi",
+    "price_vnd": 145000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Màn Hình LCD 1.54 inch TFT ST7789 Giao Tiếp SPI",
+    "url": "https://dientutuyetnga.com/products/man-hinh-lcd-1-54-inch-tft-st7789-giao-tiep-spi",
+    "price_vnd": 155000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "P169H002-CTP Màn Hình Cảm Ứng Điện Dung TFT 1.69 Inch SPI ST7789",
+    "url": "https://dientutuyetnga.com/products/p169h002-ctp-man-hinh-cam-ung-dien-dung-tft-1-69-inch-spi-st7789",
+    "price_vnd": 145000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "P169H002 Màn Hình TFT 1.69 Inch SPI ST7789",
+    "url": "https://dientutuyetnga.com/products/p169h002-man-hinh-tft-1-69-inch-spi-st7789",
+    "price_vnd": 85000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Màn Hình LCD 1.69 inch ST7789 SPI",
+    "url": "https://dientutuyetnga.com/products/man-hinh-lcd-1-69-inch-st7789-spi",
+    "price_vnd": 66000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Màn Hình LCD 1.3 inch TFT ST7789 Giao Tiếp SPI",
+    "url": "https://dientutuyetnga.com/products/man-hinh-lcd-1-3-inch-tft-st7789-giao-tiep-spi",
+    "price_vnd": 105000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn Hình LCD 1.3 inch TFT ST7789 Giao Tiếp SPI",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-lcd-1-3-inch-tft-st7789-giao-tiep-spi/",
+    "price_vnd": 93000,
+    "stock": 63
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LCD 2.8 Inch cảm ứng  điên dung ST7789 SPI",
+    "url": "https://linhkienthuduc.com/san-pham/lcd-2-8-inch-cam-ung-dien-dung-st7789-spi/",
+    "price_vnd": 230000,
+    "stock": 0
+   }
+  ]
+ },
+ "1.69 inch": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Màn Hình LCD 1.69 inch TFT IPS ST7789V Giao Tiếp SPI",
+    "url": "https://dientutuyetnga.com/products/man-hinh-lcd-1-69-inch-tft-ips-st7789v-giao-tiep-spi",
+    "price_vnd": 145000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "P169H002-CTP Màn Hình Cảm Ứng Điện Dung TFT 1.69 Inch SPI ST7789",
+    "url": "https://dientutuyetnga.com/products/p169h002-ctp-man-hinh-cam-ung-dien-dung-tft-1-69-inch-spi-st7789",
+    "price_vnd": 145000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "P169H002 Màn Hình TFT 1.69 Inch SPI ST7789",
+    "url": "https://dientutuyetnga.com/products/p169h002-man-hinh-tft-1-69-inch-spi-st7789",
+    "price_vnd": 85000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Màn Hình LCD 1.69 inch ST7789 SPI",
+    "url": "https://dientutuyetnga.com/products/man-hinh-lcd-1-69-inch-st7789-spi",
+    "price_vnd": 66000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module màn hình LCD 2.4 inch có màu",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-lcd-2-4-inch-co-mau/",
+    "price_vnd": 160000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3 Touch LCD 4.3 inch RGB V1",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-touch-lcd-4-3-inch-rgb-v1/",
+    "price_vnd": 590000,
+    "stock": 3
+   }
+  ]
+ },
+ "1.54 inch": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "LCD E-Ink Đen Trắng 1.54inch 200 x 200 Giao Tiếp SPI, SKU: 12955",
+    "url": "https://www.thegioiic.com/lcd-e-ink-den-trang-1-54inch-200-x-200-giao-tiep-spi-sku-12955",
+    "price_vnd": 419520,
+    "stock": 0,
+    "desc": "Nguồn 3.3V/5V hỗ trợ raspberry pi, SKU: 12955"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LCD E-Ink Đỏ Đen Trắng 1.54inch 200 x 200 Giao Tiếp SPI, SKU: 13338",
+    "url": "https://www.thegioiic.com/lcd-e-ink-do-den-trang-1-54inch-200-x-200-giao-tiep-spi-sku-13338",
+    "price_vnd": 444600,
+    "stock": 0,
+    "desc": "Nguồn 3.3V/5V hỗ trợ raspberry pi, SKU: 13338"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LCD E-Ink Vàng Đen Trắng 1.54inch 152 x 152 Giao Tiếp SPI, SKU: 14267",
+    "url": "https://www.thegioiic.com/lcd-e-ink-vang-den-trang-1-54inch-152-x-152-giao-tiep-spi-sku-14267",
+    "price_vnd": 427500,
+    "stock": 0,
+    "desc": "Nguồn 3.3V/5V hỗ trợ raspberry pi, SKU: 14267"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Màn hình LCD SPI 1.54 inch 240x240 IC ST7789 TF...",
+    "url": "https://icdayroi.com/man-hinh-lcd-spi-1-54-inch-240x240-ic-st7789-tft-ips",
+    "price_vnd": 110000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Màn hình 1.54inch 12P ST7789 SPI",
+    "url": "https://icdayroi.com/man-hinh-1-54inch-12p-st7789-spi",
+    "price_vnd": 50000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Màn Hình LCD 1.54 inch TFT ST7789 Giao Tiếp SPI",
+    "url": "https://dientutuyetnga.com/products/man-hinh-lcd-1-54-inch-tft-st7789-giao-tiep-spi",
+    "price_vnd": 155000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module màn hình LCD TFT 240×320 2.8 Inch có màu",
+    "url": "https://linhkienthuduc.com/san-pham/module-man-hinh-lcd-2-8-inch-co-mau/",
+    "price_vnd": 160000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn hình LCD 4.3 Inch IPS RGB 800×480",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-lcd-4-3-inch-ips-rgb-800x480/",
+    "price_vnd": 280000,
+    "stock": null
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LCD 2.8 Inch cảm ứng  điên dung ST7789 SPI",
+    "url": "https://linhkienthuduc.com/san-pham/lcd-2-8-inch-cam-ung-dien-dung-st7789-spi/",
+    "price_vnd": 230000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn hình LCD TFT 5.0 inch RGB 480×854",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-lcd-tft-5-0-inch-rgb-480x854/",
+    "price_vnd": 250000,
+    "stock": 1
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn hình IPS LCD 7 inch HD 1024×600 MIPI 30PIN Cảm ứng điện dung",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-ips-lcd-7-inch-hd-1024x600-mipi-30pin-cam-ung-dien-dung/",
+    "price_vnd": 490000,
+    "stock": 9
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn hình LCD TFT 3.5 inch IPS 320×480 cảm ứng điện dung",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-lcd-tft-3-5-inch-ips-320x480-cam-ung-dien-dung/",
+    "price_vnd": 280000,
+    "stock": 2
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED 7 Đoạn 0.36inch Đỏ 6 Số Dương Chung",
+    "url": "https://linhkienthuduc.com/san-pham/led-7-doan-0-36inch-do-6-so-duong-chung/",
+    "price_vnd": 13680,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED 7 Đoạn 0.36inch Đỏ 6 Số Âm Chung",
+    "url": "https://linhkienthuduc.com/san-pham/led-7-doan-0-36inch-do-6-so-am-chung/",
+    "price_vnd": 13680,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED 7 Đoạn 0.36inch Đỏ 3 Số Dương Chung",
+    "url": "https://linhkienthuduc.com/san-pham/led-7-doan-0-36inch-do-3-so-duong-chung/",
+    "price_vnd": 7410,
+    "stock": 7
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED 7 Đoạn 0.36inch Đỏ 3 Số Âm Chung",
+    "url": "https://linhkienthuduc.com/san-pham/led-7-doan-0-36inch-do-3-so-am-chung/",
+    "price_vnd": 7410,
+    "stock": 12
+   }
+  ]
+ },
+ "1.3 inch TFT": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "LCD 1.3Inch 240x240 TFT ST7789 Giao Tiếp SPI",
+    "url": "https://www.thegioiic.com/lcd-1-3inch-240x240-tft-st7789-giao-tiep-spi",
+    "price_vnd": 102600,
+    "stock": 0,
+    "desc": "12 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LCD 1.3inch 240x240 TFT Giao Tiếp SPI, SKU: 14972",
+    "url": "https://www.thegioiic.com/lcd-1-3inch-240x240-tft-giao-tiep-spi-sku-14972",
+    "price_vnd": 253080,
+    "stock": 0,
+    "desc": "Nguồn: 3.3VDC, SKU: 14972"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Màn Hình LCD 1.3 inch TFT ST7789 Giao Tiếp SPI",
+    "url": "https://dientutuyetnga.com/products/man-hinh-lcd-1-3-inch-tft-st7789-giao-tiep-spi",
+    "price_vnd": 105000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module màn hình LCD TFT 320X480 3.5 Inch có màu SPI",
+    "url": "https://linhkienthuduc.com/san-pham/module-man-hinh-lcd-3-5-inch-co-mau/",
+    "price_vnd": 230000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module màn hình LCD TFT 128×128 1.44 Inch có màu",
+    "url": "https://linhkienthuduc.com/san-pham/module-man-hinh-lcd-1-44-inch-co-mau/",
+    "price_vnd": 75000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module màn hình LCD TFT 240×320 2.8 Inch có màu",
+    "url": "https://linhkienthuduc.com/san-pham/module-man-hinh-lcd-2-8-inch-co-mau/",
+    "price_vnd": 160000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn hình màu 0.96 inch IPS80x160 TFT ST7735",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-mau-0-96-inch-ips80x160-tft-st7735/",
+    "price_vnd": 38000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn Hình LCD 1.3 inch TFT ST7789 Giao Tiếp SPI",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-lcd-1-3-inch-tft-st7789-giao-tiep-spi/",
+    "price_vnd": 93000,
+    "stock": 63
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LCD 3.5-inch TFT Cảm ứng điện dung",
+    "url": "https://linhkienthuduc.com/san-pham/lcd-3-5-inch-tft-cam-ung-dien-dung-gt911/",
+    "price_vnd": 290000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn hình LCD TFT 5.0 inch RGB 480×854",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-lcd-tft-5-0-inch-rgb-480x854/",
+    "price_vnd": 250000,
+    "stock": 1
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn hình LCD TFT 3.5 inch IPS 320×480 cảm ứng điện dung",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-lcd-tft-3-5-inch-ips-320x480-cam-ung-dien-dung/",
+    "price_vnd": 280000,
+    "stock": 2
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn Hình IPS Oled 0.96 inch TFT Giao Tiếp SPI",
+    "url": "https://linhkienthuduc.com/san-pham/lcd-oled-0-96-inch/",
+    "price_vnd": 53000,
+    "stock": 271
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Màn hình cảm ứng ESP32 LCD TFT 2.8 inch",
+    "url": "https://linhkienthuduc.com/san-pham/man-hinh-esp32-2-8-inch-cam-ung/",
+    "price_vnd": 310000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LCD 3.2inch 320×240 TFT ILI9341 Cảm Ứng Điện Trở SPI",
+    "url": "https://linhkienthuduc.com/san-pham/lcd-3-2inch-320x240-tft-ili9341-cam-ung-dien-tro-spi/",
+    "price_vnd": 240000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LCD 3.2inch 320×240 TFT ILI9341 SPI",
+    "url": "https://linhkienthuduc.com/san-pham/lcd-3-2inch-320x240-tft-ili9341-spi/",
+    "price_vnd": 220000,
+    "stock": 0
+   }
+  ]
+ },
+ "LCD 240x240": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "LCD 1.3Inch 240x240 TFT ST7789 Giao Tiếp SPI",
+    "url": "https://www.thegioiic.com/lcd-1-3inch-240x240-tft-st7789-giao-tiep-spi",
+    "price_vnd": 102600,
+    "stock": 0,
+    "desc": "12 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LCD 1.3inch 240x240 IPS ST7789 Giao Tiếp SPI",
+    "url": "https://www.thegioiic.com/lcd-1-3inch-240x240-ips-st7789-giao-tiep-spi",
+    "price_vnd": 136800,
+    "stock": 0,
+    "desc": "7 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LCD 1.3inch 240x240 TFT Giao Tiếp SPI, SKU: 14972",
+    "url": "https://www.thegioiic.com/lcd-1-3inch-240x240-tft-giao-tiep-spi-sku-14972",
+    "price_vnd": 253080,
+    "stock": 0,
+    "desc": "Nguồn: 3.3VDC, SKU: 14972"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LCD 1.28inch 240x240 TFT GC9A01 Giao Tiếp SPI",
+    "url": "https://www.thegioiic.com/lcd-1-28inch-240x240-tft-gc9a01-giao-tiep-spi",
+    "price_vnd": 95760,
+    "stock": 0,
+    "desc": "7 chân"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Màn hình LCD SPI 1.54 inch 240x240 IC ST7789 TF...",
+    "url": "https://icdayroi.com/man-hinh-lcd-spi-1-54-inch-240x240-ic-st7789-tft-ips",
+    "price_vnd": 110000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Tăng Giảm Áp Buck Boost Hiển Thị LED",
+    "url": "https://dientutuyetnga.com/products/mach-tang-giam-ap-buck-boost-hien-thi-led",
+    "price_vnd": 160000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Tăng Giảm Áp Buck Boost 60W",
+    "url": "https://dientutuyetnga.com/products/mach-tang-giam-ap-buck-boost-60w",
+    "price_vnd": 160000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Tăng Giảm Áp Buck Boost 50W",
+    "url": "https://dientutuyetnga.com/products/mach-tang-giam-ap-buck-boost-50w",
+    "price_vnd": 160000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Tăng Áp 100W",
+    "url": "https://dientutuyetnga.com/products/mach-tang-ap-100w",
+    "price_vnd": 160000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LCD 1602 Giao Tiếp I2C SPI Xanh Dương",
+    "url": "https://dientutuyetnga.com/products/lcd-1602-giao-tiep-i2c-spi-xanh-duong",
+    "price_vnd": 48000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LCD 1602 Giao Tiếp I2C SPI Xanh Lá",
+    "url": "https://dientutuyetnga.com/products/lcd-1602-giao-tiep-i2c-spi-xanh-la",
+    "price_vnd": 48000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LCD 0802 Xanh Lá",
+    "url": "https://dientutuyetnga.com/products/lcd-0802-xanh-la",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TCA9548A Mạch Mở Rộng Giao Tiếp I2C 8 Kênh",
+    "url": "https://dientutuyetnga.com/products/tca9548a-mach-mo-rong-giao-tiep-i2c-8-kenh",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LCD 1604 Xanh Dương",
+    "url": "https://dientutuyetnga.com/products/lcd-1604-xanh-duong",
+    "price_vnd": 85000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LCD 1602 Xanh Dương Hàn I2C",
+    "url": "https://dientutuyetnga.com/products/lcd-1602-xanh-duong-han-i2c",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LCD 1602 Xanh Lá Hàn I2C",
+    "url": "https://dientutuyetnga.com/products/lcd-1602-xanh-la-han-i2c",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LCD 2004 Xanh Lá Hàn I2C",
+    "url": "https://dientutuyetnga.com/products/lcd-2004-xanh-la-han-i2c",
+    "price_vnd": 84000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LCD 1602 Hàn Chân",
+    "url": "https://dientutuyetnga.com/products/lcd-1602-han-chan",
+    "price_vnd": 32000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LCD 12864 Xanh Dương",
+    "url": "https://dientutuyetnga.com/products/lcd-12864-xanh-duong",
+    "price_vnd": 155000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LCD 1602 Xanh Lá",
+    "url": "https://dientutuyetnga.com/products/lcd-1602-xanh-la",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LCD 1602 Xanh Dương",
+    "url": "https://dientutuyetnga.com/products/lcd-1602-xanh-duong",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Giao Tiếp I2C Sang LCD",
+    "url": "https://dientutuyetnga.com/products/module-giao-tiep-i2c-sang-lcd",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module LCD 1602 Keypad Shield",
+    "url": "https://dientutuyetnga.com/products/module-lcd-1602-keypad-shield",
+    "price_vnd": 70000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Tăng Giảm Áp Buck Boost 35W Hiển Thị LCD",
+    "url": "https://dientutuyetnga.com/products/mach-tang-giam-ap-buck-boost-35w-hien-thi-lcd",
+    "price_vnd": 160000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LCD 2004 Xanh Dương",
+    "url": "https://dientutuyetnga.com/products/lcd-2004-xanh-duong",
+    "price_vnd": 77000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Màn Hình LCD Nokia 5110",
+    "url": "https://dientutuyetnga.com/products/man-hinh-lcd-nokia-5110",
+    "price_vnd": 45000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "BOARD CAO ÁP LCD",
+    "url": "https://dientutuyetnga.com/products/san-pham-board-cao-ap-man-hinh-lcd-4-bong-tuyp-15-22-cao-ap-man-hinh-lcd-da-nang-la-san-pham-duoc-san-xuat-moi-chuyen-dung-cho-do-che-cao-ap-cua-man-hinh-lcd-voi-chuc-nang-4-bong-tuyp-va-khong-bi-ngat-quang-co-the",
+    "price_vnd": 95000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LCD 2004 Xanh Lá",
+    "url": "https://dientutuyetnga.com/products/lcd-2004-xanh-la",
+    "price_vnd": 73000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Hộp Sạc Pin Dự Phòng 8 Pin 18650 LCD",
+    "url": "https://dientutuyetnga.com/products/hop-sac-pin-du-phong-8-pin-18650-lcd",
+    "price_vnd": 90000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "OV2640": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-CAM AI-Thinker Bluetooth Camera OV2640 Module",
+    "url": "https://www.thegioiic.com/esp32-cam-ai-thinker-bluetooth-camera-ov2640-module",
+    "price_vnd": 300960,
+    "stock": 29,
+    "desc": "Nguồn: 5VDC, giao tiếp UART/SPI/I2C/PWM/ADC/DAC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "OV2640 Camera Góc 66 Độ Cho ESP32-CAM Dài 40mm",
+    "url": "https://www.thegioiic.com/ov2640-camera-goc-66-do-cho-esp32-cam-dai-40mm",
+    "price_vnd": 219000,
+    "stock": 19,
+    "desc": "2 triệu điểm ảnh, góc: 66 °"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "OV2640 Camera Góc 120 Độ Cho ESP32-CAM Dài 75mm",
+    "url": "https://www.thegioiic.com/ov2640-camera-goc-120-do-cho-esp32-cam-dai-75mm",
+    "price_vnd": 286000,
+    "stock": 19,
+    "desc": "2 triệu điểm ảnh, góc: 120 °"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "OV2640 Camera Góc 66 Độ Cho ESP32-CAM Dài 75mm",
+    "url": "https://www.thegioiic.com/ov2640-camera-goc-66-do-cho-esp32-cam-dai-75mm",
+    "price_vnd": 202000,
+    "stock": 18,
+    "desc": "2 triệu điểm ảnh, góc: 66 °"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "OV2640 Camera Góc 120 Độ Cho ESP32-CAM Dài 40mm",
+    "url": "https://www.thegioiic.com/ov2640-camera-goc-120-do-cho-esp32-cam-dai-40mm",
+    "price_vnd": 286000,
+    "stock": 16,
+    "desc": "2 triệu điểm ảnh, góc: 120 °"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "OV2640 Camera Cho ESP32-CAM",
+    "url": "https://www.thegioiic.com/ov2640-camera-cho-esp32-cam",
+    "price_vnd": 164934,
+    "stock": 10,
+    "desc": "Điện áp: 1.8-3.3V, khẩu độ F2.8"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3 WROOM N16R8 CAM Mạch Phát Triển Wifi Bluetooth Kèm Camera OV2640",
+    "url": "https://www.thegioiic.com/esp32-s3-wroom-n16r8-cam-mach-phat-trien-wifi-bluetooth-kem-camera-ov2640",
+    "price_vnd": 336294,
+    "stock": 10,
+    "desc": "Điện áp: 3-3.6VDC, 16MB flash, 8MB PSRAM"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ESP32-S3-N16R8 CAM Wifi Bluetooth Camera OV2640 Module",
+    "url": "https://www.thegioiic.com/esp32-s3-n16r8-cam-wifi-bluetooth-camera-ov2640-module",
+    "price_vnd": 331254,
+    "stock": 1,
+    "desc": "Nguồn: 3.0~3.6VDC"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Module camera OV2640",
+    "url": "https://icdayroi.com/module-camera-ov2640",
+    "price_vnd": 220000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module ESP32-CAM WiFi + bluetooth Camera OV2640",
+    "url": "https://icdayroi.com/module-esp32-cam-wifi-bluetooth-camera-ov2640",
+    "price_vnd": 395000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Đế nạp chương trình ESP32-CAM cổng type-c",
+    "url": "https://icdayroi.com/de-nap-chuong-trinh-esp32-cam-cong-type-c",
+    "price_vnd": 45000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Đế nạp chương trình ESP32-CAM",
+    "url": "https://icdayroi.com/de-nap-chuong-trinh-esp32-cam",
+    "price_vnd": 27000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Màn hình cảm ứng ESP32 LCD TFT 2.8 inch",
+    "url": "https://icdayroi.com/man-hinh-cam-ung-esp32-lcd-tft-2-8-inch",
+    "price_vnd": 299000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Kit ESP32-S3 WROOM N16R8 CAM Development",
+    "url": "https://icdayroi.com/kit-esp32-s3-wroom-n16r8-cam-development",
+    "price_vnd": 380000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "WEACT STM32H7 Kit Phát Triển STM32H750VBT6 TFT 0.96 inch Camera OV2640",
+    "url": "https://dientutuyetnga.com/products/weact-stm32h7-kit-phat-trien-stm32h750vbt6-tft-0-96-inch-camera-ov2640",
+    "price_vnd": 495000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 OV2640 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-ov2640-typec",
+    "price_vnd": 205000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "DFRobot Gravity Camera AI HuskyLens OV2640",
+    "url": "https://dientutuyetnga.com/products/dfrobot-gravity-camera-ai-huskylens-ov2640-1",
+    "price_vnd": 1505000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Camera OV2640 2MP",
+    "url": "https://dientutuyetnga.com/products/module-camera-ov2640-2mp",
+    "price_vnd": 105000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Camera M5Stack ESP32-CAM OV2640 TypeC",
+    "url": "https://dientutuyetnga.com/products/module-camera-m5stack-esp32-cam-ov2640-typec",
+    "price_vnd": 325000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32-CAM Module Wifi ESP32 Camera OV2640",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-module-wifi-esp32-camera-ov2640",
+    "price_vnd": 205000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera GC2145 dài 21mm góc chiếu 120 độ  thay thế OV2640",
+    "url": "https://linhkienthuduc.com/san-pham/camera-gc2145-dai-21mm-goc-chieu-120-do/",
+    "price_vnd": 70000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera GC2145 dài 21mm góc rộng 120 độ thay thế OV2640",
+    "url": "https://linhkienthuduc.com/san-pham/camera-gc2145-dai-21mm-goc-rong-120-do/",
+    "price_vnd": 100000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera GC2145 dài 21mm góc chiếu 65 độ thay thế OV2640",
+    "url": "https://linhkienthuduc.com/san-pham/camera-gc2145-dai-21mm-goc-chieu-65-do/",
+    "price_vnd": 50000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera OV2640 góc rộng 120 độ dài 75mm",
+    "url": "https://linhkienthuduc.com/san-pham/camera-2640-120-do/",
+    "price_vnd": 150000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera OV2640 dài 2cm (20mm)",
+    "url": "https://linhkienthuduc.com/san-pham/camera-ov2640-dai-20cm-2/",
+    "price_vnd": 88000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera OV2640 góc rộng 160 độ dài 20cm",
+    "url": "https://linhkienthuduc.com/san-pham/camera-ov2640-goc-rong-160-do-dai-20cm/",
+    "price_vnd": 75000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-S3 WROOM N16R8 CAM Development Board WiFi+Bluetooth Module OV2640 Camera",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-wroom-n16r8-cam-development-board-wifibluetooth-module-ov2640-camera/",
+    "price_vnd": 255000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module ESP32-CAM Bluetooth Camera OV2640",
+    "url": "https://linhkienthuduc.com/san-pham/module-esp32-cam-bluetooth-camera-ov2640/",
+    "price_vnd": 200000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera OV2640 dây dài 75mm góc chiếu 68 độ",
+    "url": "https://linhkienthuduc.com/san-pham/camera-ov2640-day-dai-75mm-goc-chieu-68-do/",
+    "price_vnd": 158000,
+    "stock": 0
+   }
+  ]
+ },
+ "OV5640": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "OV5640 Camera Cho ESP32-CAM",
+    "url": "https://www.thegioiic.com/ov5640-camera-cho-esp32-cam",
+    "price_vnd": 149192,
+    "stock": 12,
+    "desc": "Tiêu cự 21mm, Góc nhìn 93.6°"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "OV5640-V1 Mạch Camera FPGA 5 Megapixel",
+    "url": "https://www.thegioiic.com/ov5640-v1-mach-camera-fpga-5-megapixel",
+    "price_vnd": 1014600,
+    "stock": 0,
+    "desc": "Kích thước: 35x24mm, camera dùng cho board FPGA"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "OV5640-V2 Mạch Camera FPGA 5 Megapixel",
+    "url": "https://www.thegioiic.com/ov5640-v2-mach-camera-fpga-5-megapixel",
+    "price_vnd": 1879860,
+    "stock": 0,
+    "desc": "Kích thước: 70x40mm"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "WEACT STM32H7 Kit Phát Triển STM32H750VBT6 TFT 0.96 inch Camera OV5640 AF",
+    "url": "https://dientutuyetnga.com/products/stm32h7-kit-phat-trien-stm32h750vbt6-tft-0-96-inch-camera-ov5640-af",
+    "price_vnd": 550000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 OV5640 TypeC",
+    "url": "https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-ov5640-typec",
+    "price_vnd": 245000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera OV5640 góc 155° dài 26MM",
+    "url": "https://linhkienthuduc.com/san-pham/camera-ov5640-goc-155-dai-26mm/",
+    "price_vnd": 150000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera OV5640 góc 68 độ dài 21MM",
+    "url": "https://linhkienthuduc.com/san-pham/camera-ov5640-goc-68-do-dai-21mm/",
+    "price_vnd": 89000,
+    "stock": 0
+   }
+  ]
+ }
+}

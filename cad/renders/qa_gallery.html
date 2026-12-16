@@ -1,0 +1,381 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><link rel="icon" href="data:,"><title>QA robot Vector v2</title>
+<style>body{font-family:system-ui,sans-serif;margin:16px;background:#f4f5f7;color:#111}table{border-collapse:collapse;background:#fff}
+td{border:1px solid #ccc;padding:4px 8px;vertical-align:top}figure{display:inline-block;margin:8px;background:#fff;padding:6px}
+img{width:640px;max-width:100%}pre{background:#fff;max-height:400px;overflow:auto;font-size:11px}</style></head><body>
+<h1>Robot kieu Anki Vector - ban v2 (thiet ke lai "chibi")</h1>
+<p>He toa do: X tien (mat robot), Y trai, Z len; don vi mm. Anh side_left / pose_head_* nhin tu ben TRAI robot (+Y) -> mat robot o ben TRAI anh.
+Dau gat am (pose_head_down) = mat cui xuong; duong (pose_head_up) = mat ngang len. Mat (mat mau xanh) chi la trang tri render tren LCD.</p>
+<h2>Ket qua kiem tra tu dong (checks.py)</h2><table><tr><td>Kich thuoc tong (D x R x C, mm)</td><td>95.6 x 74.4 x 76.0 (tay nang ha, dau 0 deg); khong tinh tay nang 88.2 x 68.0 x 76.0. Ban cu (&#x27;xe tang&#x27;): 108.0 x 69.0 x 78.8</td></tr><tr><td>Ket qua tong checks.py</td><td>PASS</td></tr><tr><td>Chi tiet / loi hinh hoc</td><td>169 / 0</td></tr><tr><td>The tich vo than lo ngoai bao hinh (mm3)</td><td>0.0</td></tr><tr><td>Dam xuyen tinh: so cap kiem tra / so cap giao</td><td>547 / 0</td></tr><tr><td>Quet gat dau (buoc 2.5 deg): so dam xuyen / khe ho dau-than nho nhat (mm)</td><td>0 / 0.5</td></tr><tr><td>Quet tay nang: dam xuyen / khe ho min toi than, dau, xich (mm)</td><td>0 / 0.2, 3.2, 3.486</td></tr><tr><td>Luoi cheo tay nang x gat dau</td><td>195 tu the, 0 dam xuyen, khe ho min 3.115 mm tai {&#x27;lift_deg&#x27;: 45.0, &#x27;tilt_deg&#x27;: -22.0}</td></tr><tr><td>Doc lai STEP</td><td>chassis_base.step: 2/2 solid, valid=True, drive_train.step: 126/126 solid, valid=True, body_shell.step: 3/3 solid, valid=True, head_housing.step: 5/5 solid, valid=True, lift_arm.step: 3/3 solid, valid=True, dummy_electronics.step: 31/31 solid, valid=True, full_assembly.step: 170/170 solid, valid=True</td></tr><tr><td>Hanh trinh</td><td>gat dau -22.0..35.0 deg (duong = ngang len); tay nang 0.0..70.0 deg (0 = ha thap nhat)</td></tr></table>
+<h2>13 anh render</h2><figure><img src="iso_front_left.png" alt="iso_front_left"><figcaption>iso_front_left.png</figcaption></figure><figure><img src="iso_rear_right.png" alt="iso_rear_right"><figcaption>iso_rear_right.png</figcaption></figure><figure><img src="front.png" alt="front"><figcaption>front.png</figcaption></figure><figure><img src="rear.png" alt="rear"><figcaption>rear.png</figcaption></figure><figure><img src="side_left.png" alt="side_left"><figcaption>side_left.png</figcaption></figure><figure><img src="top.png" alt="top"><figcaption>top.png</figcaption></figure><figure><img src="exploded.png" alt="exploded"><figcaption>exploded.png</figcaption></figure><figure><img src="section_y0.png" alt="section_y0"><figcaption>section_y0.png</figcaption></figure><figure><img src="section_x_headpivot.png" alt="section_x_headpivot"><figcaption>section_x_headpivot.png</figcaption></figure><figure><img src="pose_head_up.png" alt="pose_head_up"><figcaption>pose_head_up.png</figcaption></figure><figure><img src="pose_head_down.png" alt="pose_head_down"><figcaption>pose_head_down.png</figcaption></figure><figure><img src="pose_lift_up.png" alt="pose_lift_up"><figcaption>pose_lift_up.png</figcaption></figure><figure><img src="pose_lift_down.png" alt="pose_lift_down"><figcaption>pose_lift_down.png</figcaption></figure>
+<h2>Trich dimensions.json (layout / head / lift / drivetrain)</h2><pre>{
+ &quot;layout&quot;: {
+  &quot;battery&quot;: {
+   &quot;part&quot;: &quot;lipo_603450&quot;,
+   &quot;center&quot;: [
+    -22.7,
+    0.0,
+    34.55
+   ],
+   &quot;axes&quot;: &quot;yxz&quot;,
+   &quot;note&quot;: &quot;nam ngang trong u lung, gac len 2 go chan bun&quot;
+  },
+  &quot;motor_L&quot;: {
+   &quot;part&quot;: &quot;n20&quot;,
+   &quot;shaft_dir&quot;: &quot;+y&quot;,
+   &quot;shaft_y&quot;: 19.2,
+   &quot;at&quot;: &quot;rear&quot;
+  },
+  &quot;motor_R&quot;: {
+   &quot;part&quot;: &quot;n20&quot;,
+   &quot;shaft_dir&quot;: &quot;-y&quot;,
+   &quot;shaft_y&quot;: -19.2,
+   &quot;at&quot;: &quot;front&quot;
+  },
+  &quot;cliff&quot;: {
+   &quot;part&quot;: &quot;tcrt5000&quot;,
+   &quot;from&quot;: &quot;chassis.cliff&quot;
+  },
+  &quot;esp32_board&quot;: {
+   &quot;part&quot;: &quot;esp32s3_cam_board&quot;,
+   &quot;pcb_rear_x&quot;: -40.5,
+   &quot;y_center&quot;: 0.0,
+   &quot;pcb_bottom_z&quot;: 23.4,
+   &quot;note&quot;: &quot;v2-QA1: lui board ve sau -&gt; mat cong USB-C cach mat hoc sau 0.5 mm (cam cap binh thuong, khong ong dan)&quot;
+  },
+  &quot;ads1115&quot;: {
+   &quot;part&quot;: &quot;ads1115&quot;,
+   &quot;center&quot;: [
+    5.0,
+    9.6,
+    17.3
+   ],
+   &quot;axes&quot;: &quot;xyz&quot;
+  },
+  &quot;perfboard&quot;: {
+   &quot;part&quot;: &quot;perfboard_cut&quot;,
+   &quot;center&quot;: [
+    -3.2,
+    0.0,
+    41.55
+   ],
+   &quot;axes&quot;: &quot;yxz&quot;
+  },
+  &quot;drv8833&quot;: {
+   &quot;part&quot;: &quot;drv8833&quot;,
+   &quot;center&quot;: [
+    9.9,
+    -8.6,
+    17.3
+   ],
+   &quot;axes&quot;: &quot;xyz&quot;
+  },
+  &quot;bmi160&quot;: {
+   &quot;part&quot;: &quot;bmi160&quot;,
+   &quot;center&quot;: [
+    -6.5,
+    -9.5,
+    16.8
+   ],
+   &quot;axes&quot;: &quot;yxz&quot;
+  },
+  &quot;tp4056&quot;: {
+   &quot;part&quot;: &quot;tp4056_typec&quot;,
+   &quot;center&quot;: [
+    -28.3,
+    -12.7,
+    44.3
+   ],
+   &quot;axes&quot;: &quot;xyz&quot;,
+   &quot;usb_end&quot;: &quot;-x&quot;
+  },
+  &quot;mt3608_act&quot;: {
+   &quot;part&quot;: &quot;mt3608&quot;,
+   &quot;center&quot;: [
+    0.0,
+    9.0,
+    10.3
+   ],
+   &quot;axes&quot;: &quot;xyz&quot;
+  },
+  &quot;mt3608_logic&quot;: {
+   &quot;part&quot;: &quot;mt3608&quot;,
+   &quot;center&quot;: [
+    0.0,
+    -9.0,
+    10.3
+   ],
+   &quot;axes&quot;: &quot;xyz&quot;
+  },
+  &quot;max98357&quot;: {
+   &quot;part&quot;: &quot;max98357&quot;,
+   &quot;center&quot;: [
+    -20.0,
+    12.0,
+    40.8
+   ],
+   &quot;axes&quot;: &quot;xyz&quot;
+  },
+  &quot;speaker&quot;: {
+   &quot;part&quot;: &quot;spk204&quot;,
+   &quot;from&quot;: &quot;body.speaker&quot;,
+   &quot;face_gap&quot;: 0.1
+  },
+  &quot;switch&quot;: {
+   &quot;part&quot;: &quot;ss12d06g5&quot;,
+   &quot;from&quot;: &quot;body.switch&quot;
+  },
+  &quot;lcd&quot;: {
+   &quot;part&quot;: &quot;lcd_154&quot;,
+   &quot;tail_dir&quot;: &quot;-y&quot;
+  },
+  &quot;camera&quot;: {
+   &quot;part&quot;: &quot;ov2640_75mm&quot;,
+   &quot;y&quot;: -22.6,
+   &quot;fpc_stub&quot;: 3.0,
+   &quot;front_x&quot;: 41.7
+  },
+  &quot;tof&quot;: {
+   &quot;part&quot;: &quot;vl53l0x_gy530&quot;,
+   &quot;y&quot;: 22.6
+  },
+  &quot;servo_head&quot;: {
+   &quot;part&quot;: &quot;sg90&quot;,
+   &quot;in&quot;: &quot;head&quot;
+  },
+  &quot;servo_lift&quot;: {
+   &quot;part&quot;: &quot;sg90&quot;,
+   &quot;in&quot;: &quot;body&quot;
+  }
+ },
+ &quot;head&quot;: {
+  &quot;W&quot;: 62.0,
+  &quot;H&quot;: 40.0,
+  &quot;wall&quot;: 2.2,
+  &quot;front_t&quot;: 2.6,
+  &quot;x_face&quot;: 42.0,
+  &quot;z_bottom&quot;: 36.0,
+  &quot;back_r&quot;: 17.0,
+  &quot;front_view_r&quot;: 8.0,
+  &quot;plan&quot;: {
+   &quot;back_half_w&quot;: 26.0,
+   &quot;taper_from_x&quot;: 24.0,
+   &quot;front_r&quot;: 4.0
+  },
+  &quot;visor&quot;: {
+   &quot;W&quot;: 54.0,
+   &quot;H&quot;: 32.0,
+   &quot;r&quot;: 8.0,
+   &quot;recess&quot;: 1.0,
+   &quot;bulge&quot;: 2.0,
+   &quot;R&quot;: 245.0,
+   &quot;fit&quot;: 0.3
+  },
+  &quot;window&quot;: {
+   &quot;W&quot;: 29.0,
+   &quot;H&quot;: 25.0,
+   &quot;r&quot;: 4.0
+  },
+  &quot;camera_lens_hole_d&quot;: 7.4,
+  &quot;camera_flare_half_angle_deg&quot;: 33,
+  &quot;tof_window&quot;: {
+   &quot;W&quot;: 4.6,
+   &quot;H&quot;: 2.6,
+   &quot;r&quot;: 0.5,
+   &quot;note&quot;: &quot;om sat chip VL53L0X 4.4x2.4 -&gt; khong lo PCB tim&quot;
+  },
+  &quot;servo_shaft&quot;: &quot;+y&quot;,
+  &quot;servo_case_y_top&quot;: 10.7,
+  &quot;tilt_deg&quot;: {
+   &quot;min&quot;: -22.0,
+   &quot;max&quot;: 35.0
+  },
+  &quot;servo_ears&quot;: {
+   &quot;t&quot;: 3.0,
+   &quot;w&quot;: 8.0
+  },
+  &quot;pivot_boss_d&quot;: 6.0,
+  &quot;side_access_d&quot;: 4.0,
+  &quot;camera_frame&quot;: {
+   &quot;t&quot;: 1.0
+  },
+  &quot;tof_ledge&quot;: {
+   &quot;t&quot;: 1.0
+  },
+  &quot;cap_screws&quot;: [
+   [
+    24.5,
+    62.0
+   ],
+   [
+    -24.5,
+    62.0
+   ]
+  ],
+  &quot;cap_screws_note&quot;: &quot;[y, dz tu truc gat]; vit M2 doc X tu nap lung vao khoi trong vo truoc&quot;,
+  &quot;cap_boss_d&quot;: 5.0,
+  &quot;cap_boss_len&quot;: 5.0,
+  &quot;cap_cbore_depth&quot;: 1.2,
+  &quot;wire_hole&quot;: {
+   &quot;x&quot;: [
+    19.0,
+    25.0
+   ],
+   &quot;y&quot;: [
+    -12.0,
+    3.4
+   ]
+  },
+  &quot;pivot&quot;: [
+   27.2,
+   50.0
+  ],
+  &quot;back_arc_top_deg&quot;: 160.0,
+  &quot;top_back_r&quot;: 8.0,
+  &quot;front_r&quot;: 4.5,
+  &quot;bottom_back_r&quot;: 3.0,
+  &quot;edge_fillet&quot;: 2.0,
+  &quot;split_x&quot;: 20.0,
+  &quot;lcd_center_z&quot;: 56.0,
+  &quot;lcd_front_gap&quot;: 0.3,
+  &quot;sensor_y&quot;: 22.6,
+  &quot;sensor_dz&quot;: -9.0,
+  &quot;lcd_clips&quot;: {
+   &quot;y&quot;: [
+    [
+     -24.0,
+     -18.0
+    ],
+    [
+     10.0,
+     15.0
+    ]
+   ],
+   &quot;t&quot;: 0.6,
+   &quot;overlap&quot;: 1.0
+  },
+  &quot;window_shell_extra&quot;: 1.5,
+  &quot;pivot_cap&quot;: {
+   &quot;d&quot;: 7.0,
+   &quot;t&quot;: 0.8,
+   &quot;recess&quot;: 1.0
+  }
+ },
+ &quot;lift&quot;: {
+  &quot;pivot_x&quot;: -15.5,
+  &quot;pivot_z&quot;: 49.0,
+  &quot;arm_y&quot;: [
+   34.2,
+   37.2
+  ],
+  &quot;angle_deg&quot;: {
+   &quot;min&quot;: 0.0,
+   &quot;max&quot;: 70.0
+  },
+  &quot;angle_note&quot;: &quot;0 = ha thap nhat (thanh ngang truoc mui), duong = nang len&quot;,
+  &quot;servo_case_y_top&quot;: 25.9,
+  &quot;center_hole_d&quot;: 4.0,
+  &quot;center_cbore_d&quot;: 6.0,
+  &quot;center_cbore_depth&quot;: 1.5,
+  &quot;horn_screw_r&quot;: [
+   5.5
+  ],
+  &quot;horn_screw_d&quot;: 1.8,
+  &quot;tip&quot;: [
+   49.0,
+   15.0
+  ],
+  &quot;knee&quot;: [
+   30.0,
+   40.0
+  ],
+  &quot;arm_h&quot;: 5.0,
+  &quot;arm_r&quot;: 1.2,
+  &quot;hub_d&quot;: 16.0,
+  &quot;hub_y_in&quot;: 30.1,
+  &quot;pin_d&quot;: 6.0,
+  &quot;cap_d&quot;: 12.0,
+  &quot;cap_t&quot;: 1.2,
+  &quot;cap_recess&quot;: 1.5,
+  &quot;cross&quot;: {
+   &quot;w&quot;: 5.0,
+   &quot;h&quot;: 5.0,
+   &quot;r&quot;: 1.5
+  },
+  &quot;shroud&quot;: {
+   &quot;r&quot;: 8.0,
+   &quot;len&quot;: 15.5,
+   &quot;half_w&quot;: 4.2
+  },
+  &quot;right_boss&quot;: {
+   &quot;d&quot;: 10.0,
+   &quot;len&quot;: 3.0
+  },
+  &quot;note&quot;: &quot;Sung servo nang nam NGOAI vach than, trong hoc kin cua bau vai (shroud) duoi tay nang; nap hub D12 che lo vit.&quot;,
+  &quot;skirt&quot;: {
+   &quot;od&quot;: 14.4,
+   &quot;id&quot;: 12.4,
+   &quot;depth&quot;: 1.0,
+   &quot;note&quot;: &quot;vay hub trai lun vao hoc vach than -&gt; che kin vom servo xanh&quot;
+  }
+ },
+ &quot;drivetrain&quot;: {
+  &quot;pitch&quot;: 6.1803,
+  &quot;pitch_note&quot;: &quot;buoc mat xich = day cung cua nhong 10 rang R10 (giu nguyen mat xich ban cu)&quot;,
+  &quot;front_teeth&quot;: 14,
+  &quot;rear_teeth&quot;: 10,
+  &quot;n_bottom&quot;: 9,
+  &quot;n_top&quot;: 9,
+  &quot;k_front&quot;: 7,
+  &quot;k_rear&quot;: 5,
+  &quot;closure_note&quot;: &quot;Giai dong vong xich: nhanh duoi n_bottom buoc, nhanh tren n_top buoc, om nhong truoc k_front buoc, nhong sau k_rear buoc -&gt; 30 mat/ben. Khoang truc va pha nhong sau giai so (common.drivetrain_geom).&quot;,
+  &quot;ground_pin_z&quot;: 1.8,
+  &quot;track_center_y&quot;: 28.0,
+  &quot;track_width&quot;: 12.0,
+  &quot;wall_gap&quot;: 0.6,
+  &quot;link&quot;: {
+   &quot;plate_t&quot;: 1.6,
+   &quot;knuckle_d&quot;: 3.4,
+   &quot;pin_hole_d&quot;: 1.85,
+   &quot;pin_note&quot;: &quot;chot = doan soi nhua 1.75mm&quot;,
+   &quot;grouser_h&quot;: 1.0,
+   &quot;grouser_len&quot;: 1.6,
+   &quot;center_half&quot;: 1.7,
+   &quot;center_notch&quot;: 1.3,
+   &quot;inner_band&quot;: [
+    1.9,
+    4.0
+   ],
+   &quot;outer_band&quot;: [
+    4.2,
+    6.0
+   ],
+   &quot;knuckle_clear&quot;: 0.3,
+   &quot;socket_half_len&quot;: 1.0,
+   &quot;center_end_gap&quot;: 0.6,
+   &quot;note&quot;: &quot;Tam mat xich nam doi xung quanh duong tam chot (z=0). Hoc rang = hoc mu sau 1.3 tu mat trong, dai 2*socket_half_len. Rang nhong (tip 9.7) an vao hoc.&quot;
+  },
+  &quot;sprocket&quot;: {
+   &quot;hub_inset&quot;: 2.4,
+   &quot;tooth_root_inset&quot;: 3.0,
+   &quot;tooth_tip_inset&quot;: 0.3,
+   &quot;tooth_half_w&quot;: 1.5,
+   &quot;tooth_w_root&quot;: 2.0,
+   &quot;tooth_w_tip&quot;: 1.2,
+   &quot;drive_bore_fit&quot;: 0.1,
+   &quot;idler_bore_d&quot;: 6.4,
+   &quot;idler_stub_d&quot;: 6.0,
+   &quot;idler_stub_end_y&quot;: 30.2,
+   &quot;idler_cbore_d&quot;: 10.6,
+   &quot;washer_d&quot;: 10.0,
+   &quot;washer_t&quot;: 1.2,
+   &quot;rim_inset&quot;: 1.2,
+   &quot;rim_t&quot;: 1.2
+  },
+  &quot;driven&quot;: {
+   &quot;left&quot;: &quot;rear&quot;,
+   &quot;right&quot;: &quot;front&quot;,
+   &quot;speed_note&quot;: &quot;Ben trai dan o nhong sau R10, ben phai o nhong truoc R13.89 -&gt; cung rpm thi xich phai nhanh hon 1.389 lan; firmware phai nhan he so PWM + bu huong bang gyro BMI160.&quot;
+  },
+  &quot;pin_d&quot;: 1.75
+ }
+}</pre></body></html>

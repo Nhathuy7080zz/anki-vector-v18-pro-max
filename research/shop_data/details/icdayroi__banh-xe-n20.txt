@@ -1,0 +1,15 @@
+URL: https://icdayroi.com/banh-xe-n20
+TITLE: None
+PRICE_VND: 8000
+STOCK: numstock: Còn hàng
+MM_TOKENS: []
+---
+Bánh xe động cơ N20 43mm là sản phẩm bánh xe robot thường được sử dụng để chế tạo xe điều khiển, xe robot, xe dò đường, robot tránh vật cản...vv. Được thiết kế phù hợp sử dụng cho động cơ giảm tốc mini N20.
+- Chất liệu: Nhựa
+- Màu sắc: Trắng
+- Chất liệu vỏ: Cao su
+- Lốp có răng cưa tăng độ bám
+- Đường kính ngoài 43mm.
+- Bề rộng bánh xe: 18mm.
+- Đường kính trục motor 3mm. (trục chữ D)
+- Trục bánh xe tương thích với trục động cơ N20

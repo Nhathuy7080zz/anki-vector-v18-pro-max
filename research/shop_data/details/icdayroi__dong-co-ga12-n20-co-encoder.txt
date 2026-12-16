@@ -1,0 +1,11 @@
+URL: https://icdayroi.com/dong-co-ga12-n20-co-encoder
+TITLE: None
+PRICE_VND: 160000
+STOCK: numstock: Còn hàng
+MM_TOKENS: []
+---
+Động cơ encoder GA12-N20
+Thống số kỹ thuật:
+- Điện áp 3V đến 12V khuyên dùng tại 6V
+- Tỉ lệ giảm tốc 1:100
+- Tốc độ khi sử dụng điện áp 6V: 150rpm

@@ -1,0 +1,22 @@
+URL: https://dientutuyetnga.com/products/esp32-cam-kit-phat-trien-esp32-s3-n16r8-ov2640-typec
+TITLE: ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 OV2640 TypeC
+PRICE_VND: 205000
+STOCK: {'available': True, 'inventory_quantity': -38}
+MM_TOKENS: []
+---
+Camera OV2640
+####
+ESP32 Cam Kit Phát Triển ESP32-S3 N16R8 OV2640 TypeC
+được thiết kế dựa trê ESP32S3-WROOM-1 , có thể được ghép nối với OV2640/OV5640.
+Thông số kỹ thuật :
+Bộ điều khiển: CPU LX7 lõi ​​kép 32 bit XtensaR, tần số lên đến 240 MHz
+ROM 384 KB
+SRAM 512 KB
+RTCSRAM 16 KB
+PSRAM 8 MB
+Điện áp hoạt động: 3V đến 3,6V.
+Tối đa 45 GPIO
+2*12-bit ADC (tối đa 20 kênh)
+Hỗ trợ giao thức IEEE 802.11 b/g/n
+Hỗ trợ băng thông 20 MHz và 40 MHz trong băng tần 2,4 GHz
+Tổng hợp khung (TX/RX A-MPDU, TX/RX A-MSDU)

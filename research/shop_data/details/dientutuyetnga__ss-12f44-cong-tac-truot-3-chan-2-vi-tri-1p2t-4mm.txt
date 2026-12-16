@@ -1,0 +1,9 @@
+URL: https://dientutuyetnga.com/products/ss-12f44-cong-tac-truot-3-chan-2-vi-tri-1p2t-4mm
+TITLE: SS-12F44 Công Tắc Trượt 3 Chân 2 Vị Trí 1P2T 4mm
+PRICE_VND: 3000
+STOCK: {'available': True, 'inventory_quantity': 48}
+MM_TOKENS: ['12.2x5.6mm']
+---
+Kích thước : 12.2x5.6mm
+####
+SS-12F44 Công Tắc Trượt 3 Chân 2 Vị Trí 1P2T

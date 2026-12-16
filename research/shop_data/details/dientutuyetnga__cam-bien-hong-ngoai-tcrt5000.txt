@@ -1,0 +1,16 @@
+URL: https://dientutuyetnga.com/products/cam-bien-hong-ngoai-tcrt5000
+TITLE: Cảm Biến Hồng Ngoại TCRT5000
+PRICE_VND: 3000
+STOCK: {'available': True, 'inventory_quantity': -360}
+MM_TOKENS: ['10.2x5.8x7mm']
+---
+DC:5V
+####
+Cảm biến hồng ngoại dò line TCRT5000
+giống như cảm biến hồng ngoại thông thường,để tăng khả năng chính xác cao hơn trong quá trình hoạt động TCRT cần kết hợp thêm bộ chuyển đổi ADC và opamp LM324.
+Thông số kỹ thuật
+TCRT5000
+:
+Điện áp hoạt động : 5VDC
+Dòng tiêu thụ thấp : <10mA
+Kích thước : 10.2x5.8x7mm

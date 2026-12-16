@@ -1,0 +1,15 @@
+URL: https://icdayroi.com/mach-nguon-tang-ap-dc-mt3608-2a
+TITLE: None
+PRICE_VND: 12000
+STOCK: numstock: Còn hàng
+MM_TOKENS: ['30 * 17 * 14 mm']
+---
+Module nâng áp MT3608 với điện áp đầu vào từ 2VDC đến 24VDC có thể điều chỉnh điện áp đầu ra từ 5VDC đến 28VDC và dòng tải tối đa là 2A. Mạch hoạt động với hiệu suất chuyển đổi lên đến 93% giúp cho điện áp đầu ra được ổn định
+Thông số kỹ thuật
+* Dòng điện đầu ra tối đa: 2A
+* Điện áp vào: 2V ~ 24V
+* Điện áp ra lớn nhất: 28V
+* Kích thước: xấp xỉ 30 * 17 * 14 mm / 1,18 * 0,66 * 0,54 inch (xấp xỉ)
+Chú thích:
+1. Điện áp vào không được vượt quá điện áp đầu vào tối đa.
+2. Sản lượng hiện tại đỉnh cao không nên quá 2A.

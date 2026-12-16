@@ -1,0 +1,19 @@
+URL: https://dientutuyetnga.com/products/mach-sac-tp4056-cong-typec
+TITLE: Mạch Sạc TP4056 Cổng TypeC
+PRICE_VND: 6000
+STOCK: {'available': True, 'inventory_quantity': -1212}
+MM_TOKENS: ['26x17mm']
+---
+Bảo vệ xả,quá dòng 3A
+####
+Mạch sạc TP4056
+phiên bản mới tích hợp cổng sạc type C hỗ trợ cho dòng máy mới và bảo vệ xả pin trong lúc sạc.Tp4056 được ứng dụng rất phổ biến hiện có giá thành thấp dễ sử dụng.
+Thông số kỹ thuật TP4056 :
+Đầu vào cổng Type C
+Có thể sử dụng trực tiếp bộ sạc điện thoại làm đầu vào để sạc pin lithium
+Điện áp đầu vào : 5VDC
+Điện áp đầu ra : 4.2VDC ± 1%
+Điên áp bảo vệ ngưỡng sạc : 2.5VDC
+Bảo vệ quá dòng : 3A
+Đèn đỏ đang sạc trong khi đèn xanh đầy.
+Kích thước : 26x17mm

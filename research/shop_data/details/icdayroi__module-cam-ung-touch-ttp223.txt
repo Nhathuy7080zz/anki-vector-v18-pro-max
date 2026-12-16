@@ -1,0 +1,17 @@
+URL: https://icdayroi.com/module-cam-ung-touch-ttp223
+TITLE: None
+PRICE_VND: 3000
+STOCK: numstock: Còn hàng
+MM_TOKENS: []
+---
+Module cảm ứng điện dung 1 kênh TTP223 có kích thước nhỏ gọn và giá thành rẻ, thường được sử dụng trong các ứng dụng cảm ứng điện dung: bàn phím, công tắc cảm ứng, báo động,…
+Thông số kĩ thuật:
+- IC chính: TTP223B
+- Điện áp làm việc: 3 – 5VDC
+- Dòng điện tiêu thụ: 0.025mA
+- Cảm ứng xuyên qua các phi kim như kính, nhựa, acrylic, …
+Cách sử dụng:
+- Cấp điện 3~5VDC vào chân VCC và GND.
+- Nếu có thao tác chạm cảm ứng chân OUT sẽ xuất tín hiệu và đèn Led sẽ sáng báo hiệu.
+- Có thể chon mức tích cực ngõ ra bằng Jumper A
+- Có thể chọn chạm giữ hay chạm nhả bằng Jumper B

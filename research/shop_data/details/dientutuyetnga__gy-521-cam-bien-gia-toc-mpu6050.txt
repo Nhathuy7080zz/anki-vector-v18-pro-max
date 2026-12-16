@@ -1,0 +1,49 @@
+URL: https://dientutuyetnga.com/products/gy-521-cam-bien-gia-toc-mpu6050
+TITLE: GY-521 Cảm Biến Gia Tốc MPU6050
+PRICE_VND: 58000
+STOCK: {'available': True, 'inventory_quantity': -623}
+MM_TOKENS: []
+---
+DC:3~5V(giao tiếp I2C)
+####
+MPU6050 cảm biến gia tốc GY-521
+là loại cảm biến gia tốc rất phổ biến được sử dụng hiện nay trên thị trường,thường được sử dụng cho các mô hình con lắc , xe cân bằng,máy bay.
+Thông số kỹ thuật:
+Sử dụng chip: MPU6050
+Điện áp hoạt động: 3~5VDC
+Sử dụng giao tiếp I2C
+Bộ chuyển đổi AD 16 bit tích hợp
+Phạm vi : ± 250 500 1000 2000 ° / s
+CODE MẪU
+#include "Wire.h"
+#include "I2Cdev.h"
+#include "MPU6050.h"
+default for InvenSense evaluation board)
+// AD0 high = 0x69
+MPU6050 accelgyro;
+int16_t ax, ay, az;
+int16_t gx, gy, gz;
+#define LED_PIN 13
+bool blinkState = false;
+void setup() {
+Wire.begin();
+Serial.begin(38400);
+Serial.println("Initializing I2C devices...");
+accelgyro.initialize();
+// verify connection
+Serial.println("Testing device connections...");
+Serial.println(accelgyro.testConnection() ? "MPU6050 connection successful" : "MPU6050 connection failed");
+pinMode(LED_PIN, OUTPUT);
+}
+void loop() {
+accelgyro.getMotion6(&ax, &ay, &az, &gx, &gy, &gz);
+Serial.print("a/g:\t");
+Serial.print(ax); Serial.print("\t");
+Serial.print(ay); Serial.print("\t");
+Serial.print(az); Serial.print("\t");
+Serial.print(gx); Serial.print("\t");
+Serial.print(gy); Serial.print("\t");
+Serial.println(gz);
+blinkState = !blinkState;
+digitalWrite(LED_PIN, blinkState);
+}

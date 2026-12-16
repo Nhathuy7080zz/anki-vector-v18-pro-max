@@ -1,0 +1,17 @@
+URL: https://dientutuyetnga.com/products/mach-tang-ap-mt3608-2a-1
+TITLE: Mạch Tăng Áp MT3608 2A
+PRICE_VND: 12000
+STOCK: {'available': True, 'inventory_quantity': -268}
+MM_TOKENS: ['36x17x14mm']
+---
+DC: 12vsang 5~28V(2A)
+####
+Mạch Tăng Áp MT3608 2A
+với kích thước nhỏ gọn kèm theo biến trở để quý khách có thể dễ dàng điều chỉnh điện áp.
+Thông số kỹ thuật MT3608 :
+Dòng điện đầu ra tối đa : 2A
+Điện áp vào : 5V
+Điện áp ra : 5~28V
+Hiệu suất : >93%
+Kích thức : 36x17x14mm
+Sơ đồ kích thước :

@@ -1,0 +1,46 @@
+URL: https://dientutuyetnga.com/products/2014-loa-8r-1w-88db
+TITLE: 2014 Loa 8R 1W 88dB
+PRICE_VND: 9000
+STOCK: {'available': True, 'inventory_quantity': 0}
+MM_TOKENS: ['20 × 14 mm', '20x14mm']
+---
+Kích thước 20x14mm
+####
+Loa mini XHXZD-2014 là dòng loa điện tử dạng oval, có thiết kế mỏng và nhỏ gọn, thuận tiện tích hợp vào nhiều thiết bị điện tử khác nhau. Sản phẩm sở hữu trở kháng 8Ω, công suất 1W, đáp ứng nhu cầu phát âm thanh thông báo, cảnh báo và âm thanh cơ bản.
+Với kích thước 20 × 14 mm cùng dây kết nối đỏ và đen được tích hợp sẵn, loa dễ dàng lắp đặt và kết nối với các mạch khuếch đại âm thanh tương thích. Đây là lựa chọn phù hợp cho các dự án robot, đồ chơi điện tử, thiết bị di động và ứng dụng DIY.
+2. Đặc điểm nổi bật
+Thiết kế nhỏ gọn:
+Kích thước 20 × 14 mm, độ dày chỉ khoảng 3,5 mm.
+Công suất 1W:
+Phù hợp cho các ứng dụng phát âm thanh công suất nhỏ.
+Trở kháng 8Ω:
+Dễ dàng kết hợp với các mạch khuếch đại tương thích.
+Độ nhạy 88 ± 3 dB:
+Hỗ trợ tái tạo âm thanh rõ ràng.
+Dễ dàng kết nối:
+Có sẵn hai dây đỏ và đen, thuận tiện khi lắp đặt.
+3. Thông số kỹ thuật
+Thông số
+Giá trị
+Model
+XHXZD-2014
+Loại sản phẩm
+Loa mini dạng oval
+Trở kháng
+8Ω ± 20%
+Công suất
+1W
+Dải tần
+0–20 kHz
+Độ nhạy âm thanh (SPL)
+88 ± 3 dB
+Kích thước
+20 × 14 mm
+Độ dày
+3,5 mm
+Chiều dài dây
+60 ± 3 mm
+Nhiệt độ hoạt động
+-25°C đến +50°C
+Dây kết nối
+Đỏ (+), Đen (-)

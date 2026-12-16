@@ -1,0 +1,21 @@
+URL: https://icdayroi.com/kit-esp32-s3-wroom-n16r8-cam-development
+TITLE: None
+PRICE_VND: 380000
+STOCK: numstock: Hết hàng
+MM_TOKENS: []
+---
+Goouuu ESP32-S3 là bảng phát triển IoT dựa trên Espressif Systems ESP32-S3-WROOM-1 N16R8. WIFI chính là Wi-Fi 2,4 GHz (802.11 b/g/n) + mô-đun Bluetooth® 5 (LE) được tích hợp sẵn. trong chip dòng ESP32- S3, bộ xử lý LX7 lõi ​​kép 32 bit Xtensa®, Flash 16 MB, PSRAM lên đến 8 MB tùy chọn, 36 GPIO, ăng-ten PCB trên bo mạch ngoại vi phong phú.
+Thông số kỹ thuật
+– Lõi: Xtensa dual-core 32-bit LX7 CPU, tần số lên đến 240MHz
+– Bộ nhớ: 384 KB ROM, 512 KB SRAM, 16 KB RTCSRAM, 16 MB Flash, 8 MB PSRAM
+– Tích hợp Wi-Fi 2.4 GHz chuẩn 802.11 b/g/n
+– Bluetooth (LE) 5.0
+– Điện áp làm việc: Từ 3V đến 3.6V DC
+– Chân I/O: 45 GPIO
+– 2X12-bit ADC (lên đến 20 kênh)
+– Giao diện giao tiếp: 2 giao diện I2C, 2 giao diện I2S, 4 giao diện SPI, 3 giao diện UART, 1 giao diện USB OTG
+– Bảo mật: 4096 bit OTP, AES, SHA, RSA, ECC, RNG
+– Khởi động an toàn, Mã hóa Flash, Chữ ký số, Mô-đun HMAC
+– Nhiệt độ hoạt động: -40 ~ 65 °C
+Thông tin tham khảo:
+ESP32-S3 WROOM N16R8 CAM Development Board WiFi+Bluetooth Module OV2640 Camera – AliExpress 502

@@ -1,0 +1,49 @@
+STEP chassis_base          973 KB  C:\Users\nhath\Documents\Project\Anki Vector v18 Pro Max\cad\export\step\chassis_base.step
+STEP drive_train          1149 KB  C:\Users\nhath\Documents\Project\Anki Vector v18 Pro Max\cad\export\step\drive_train.step
+STEP body_shell           3427 KB  C:\Users\nhath\Documents\Project\Anki Vector v18 Pro Max\cad\export\step\body_shell.step
+STEP head_housing         3083 KB  C:\Users\nhath\Documents\Project\Anki Vector v18 Pro Max\cad\export\step\head_housing.step
+STEP lift_arm              512 KB  C:\Users\nhath\Documents\Project\Anki Vector v18 Pro Max\cad\export\step\lift_arm.step
+STEP dummy_electronics     797 KB  C:\Users\nhath\Documents\Project\Anki Vector v18 Pro Max\cad\export\step\dummy_electronics.step
+STEP full_assembly       10194 KB  C:\Users\nhath\Documents\Project\Anki Vector v18 Pro Max\cad\export\step\full_assembly.step
+[1] geometry: parts 169 bad 0
+[1b] envelope: body volume outside outer profile (excl. neck fins) 0.0
+[2] static: pairs 547 clashes 0 []
+[3] tilt sweep: 0 clashes; min clearance 0.5
+[4] lift sweep: 0 clashes; min body/head/track 0.2 3.2 3.486
+[5] grid: 195 poses; clashes 0 min 3.115 at (45.0, -22.0)
+[6] {'file': 'chassis_base.step', 'size_kb': 973, 'solids': 2, 'expected_solids': 2, 'all_valid': True, 'volume_mm3': 22201.3, 'expected_volume_mm3': 22201.3}
+[6] {'file': 'drive_train.step', 'size_kb': 1149, 'solids': 126, 'expected_solids': 126, 'all_valid': True, 'volume_mm3': 22578.2, 'expected_volume_mm3': 22578.2}
+[6] {'file': 'body_shell.step', 'size_kb': 3427, 'solids': 3, 'expected_solids': 3, 'all_valid': True, 'volume_mm3': 31077.6, 'expected_volume_mm3': 31077.6}
+[6] {'file': 'head_housing.step', 'size_kb': 3083, 'solids': 5, 'expected_solids': 5, 'all_valid': True, 'volume_mm3': 18682.4, 'expected_volume_mm3': 18682.4}
+[6] {'file': 'lift_arm.step', 'size_kb': 512, 'solids': 3, 'expected_solids': 3, 'all_valid': True, 'volume_mm3': 6678.8, 'expected_volume_mm3': 6678.8}
+[6] {'file': 'dummy_electronics.step', 'size_kb': 797, 'solids': 31, 'expected_solids': 31, 'all_valid': True, 'volume_mm3': 66799.0, 'expected_volume_mm3': 66799.0}
+[6] {'file': 'full_assembly.step', 'size_kb': 10194, 'solids': 170, 'expected_solids': 170, 'all_valid': True, 'volume_mm3': 168017.3, 'expected_volume_mm3': 168017.3}
+PASS elapsed 2226.5 s
+Xong trong 2346 s - kiem tra: PASS
+build_all exit=0
+C:\Users\nhath\Documents\Project\Anki Vector v18 Pro Max\cad\src\render.py:36: DeprecationWarning: Call to deprecated method SetCells. (Use ImportLegacyFormat or SetData instead.) -- Deprecated since version 9.6.0.
+  ca.SetCells(len(t), numpy_to_vtkIdTypeArray(cells, deep=True))
+render iso_front_left.png
+render iso_rear_right.png
+render front.png
+render side_left.png
+render top.png
+render rear.png
+render views exit=0
+C:\Users\nhath\Documents\Project\Anki Vector v18 Pro Max\cad\src\render.py:36: DeprecationWarning: Call to deprecated method SetCells. (Use ImportLegacyFormat or SetData instead.) -- Deprecated since version 9.6.0.
+  ca.SetCells(len(t), numpy_to_vtkIdTypeArray(cells, deep=True))
+render section_y0.png
+render section_x_headpivot.png
+render sections exit=0
+C:\Users\nhath\Documents\Project\Anki Vector v18 Pro Max\cad\src\render.py:36: DeprecationWarning: Call to deprecated method SetCells. (Use ImportLegacyFormat or SetData instead.) -- Deprecated since version 9.6.0.
+  ca.SetCells(len(t), numpy_to_vtkIdTypeArray(cells, deep=True))
+render exploded.png
+render exploded exit=0
+C:\Users\nhath\Documents\Project\Anki Vector v18 Pro Max\cad\src\render.py:36: DeprecationWarning: Call to deprecated method SetCells. (Use ImportLegacyFormat or SetData instead.) -- Deprecated since version 9.6.0.
+  ca.SetCells(len(t), numpy_to_vtkIdTypeArray(cells, deep=True))
+render pose_head_up.png
+render pose_head_down.png
+render pose_lift_up.png
+render pose_lift_down.png
+render poses exit=0
+ALLDONE

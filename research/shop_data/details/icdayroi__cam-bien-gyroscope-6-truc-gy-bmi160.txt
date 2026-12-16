@@ -1,0 +1,24 @@
+URL: https://icdayroi.com/cam-bien-gyroscope-6-truc-gy-bmi160
+TITLE: None
+PRICE_VND: 45000
+STOCK: numstock: Còn hàng
+MM_TOKENS: ['13 x 18 mm']
+---
+Module Cảm Biến Gyroscope 6 Trục GY-BMI160 là thiết bị đo lường quán tính 16 bit nhỏ, công suất thấp được thiết kế để sử dụng trong các ứng dụng di động yêu cầu dữ liệu cảm biến thời gian thực chính xác cao.
+Ở chế độ hoạt động đầy đủ, cả gia tốc và con quay được kích hoạt, mức tiêu thụ dòng là 950 μA, cho phép ứng dụng luôn luôn bật trong các thiết bị chạy bằng pin.
+Thông Số Kĩ Thuật
+- Chip BMI160
+- Điện áp cung cấp: 3 ~ 5 VDC
+- Chuẩn giao tiếp hỗ trợ: I2C/SPI
+- Tích hợp bộ chuyển đổi AD 16bit, ngõ ra dữ liệu 16bit
+- Phạm vi quay: ± 125 ± 250 ± 500 ± 1000 ± 2000 độ/giây
+- Gia tốc: ± 2 ± 4 ± 8 ± 16g
+- Kich thước: 13 x 18 mm
+Hướng Dẫn Kết Nối (chuẩn I2C)
+Vin: Ngõ vào điện áp dương 3 ~ 5VDC
+GND: Ngõ vào điện áp âm 0VDC
+SCL: Chân xung I2C
+SDA: Chân dữ liệu I2C
+Tài Liệu Tham Khảo:
+Datasheet
+Sample code, library Arduino

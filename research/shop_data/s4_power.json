@@ -1,0 +1,4507 @@
+{
+ "pin lipo 3.7v": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 602050 600mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-602050-600mah-3-7v",
+    "price_vnd": 20520,
+    "stock": 0,
+    "desc": "Size: 50x20x6mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 803040 900mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-803040-900mah-3-7v",
+    "price_vnd": 21660,
+    "stock": 0,
+    "desc": "Size: 40x30x8mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 102530 800mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-102530-800mah-3-7v",
+    "price_vnd": 19380,
+    "stock": 0,
+    "desc": "Size: 30x25x10mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 502525 300mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-502525-300mah-3-7v",
+    "price_vnd": 14820,
+    "stock": 0,
+    "desc": "Size: 25x25x5mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 454261 1500mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-454261-1500mah-3-7v",
+    "price_vnd": 33060,
+    "stock": 0,
+    "desc": "Size: 61x42x4.5mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 1260110 10000mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-1260110-10000mah-3-7v",
+    "price_vnd": 90060,
+    "stock": 0,
+    "desc": "Size: 110x60x12mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 901430 360mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-901430-360mah-3-7v",
+    "price_vnd": 18240,
+    "stock": 0,
+    "desc": "Size: 30x14x9mm, có mạch bảo vệ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 901538 500mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-901538-500mah-3-7v",
+    "price_vnd": 15960,
+    "stock": 0,
+    "desc": "Size: 38x15x9mm, có mạch bảo vệ"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Đồng hồ đo điện áp pin Lipo Bx100 1-8S",
+    "url": "https://icdayroi.com/do-ho-do-dien-ap-pin-lipo-bx100-1-8s",
+    "price_vnd": 25000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60H-M Đầu Jack Nối Điện XT60 Đực (vỏ đen)",
+    "url": "https://dientutuyetnga.com/products/xt60h-m-dau-jack-noi-dien-xt60-duc-vo-den",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60H-F Đầu Jack Nối Điện XT60 Cái (vỏ đen)",
+    "url": "https://dientutuyetnga.com/products/xt60h-f-dau-jack-noi-dien-xt60-cai-vo-den",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MT60-F Đầu Jack Nối Điện MT60 Cái",
+    "url": "https://dientutuyetnga.com/products/mt60-f-dau-jack-noi-dien-mt60-cai",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MT60-M Đầu Jack Nối Điện MT60 Đực",
+    "url": "https://dientutuyetnga.com/products/mt60-m-dau-jack-noi-dien-mt60-duc",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60E-M Đầu Jack Nối Điện XT60 Đực",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-xt60h-m-dau-jack-noi-dien-xt60-duc",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin AAAA Camelion 1.5V",
+    "url": "https://dientutuyetnga.com/products/pin-aaaa-camelion-1-5v",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Kiểm Tra Pin Lipo 1-8S Có Vỏ",
+    "url": "https://dientutuyetnga.com/products/mach-kiem-tra-pin-lipo-1-8s-co-vo",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 2200mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-2200mah-40c",
+    "price_vnd": 345000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 0.5V 100mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-0-5v-100ma",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-180ma",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 120mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-120ma",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 60mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-60ma",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 1S 6Mos 3.2V Lifepo4 12A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-1s-6mos-3-2v-lifepo4-12a",
+    "price_vnd": 17000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 1500mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-1500mah-40c",
+    "price_vnd": 255000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 1100mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-1100mah-30c",
+    "price_vnd": 155000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 3S 11.1V 1100mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-3s-11-1v-1100mah-30c",
+    "price_vnd": 300000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 2200mAh 30C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-2200mah-30c",
+    "price_vnd": 200000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 2S 7.4V 1500mAh 40C",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-2s-7-4v-1500mah-40c",
+    "price_vnd": 225000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 500mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-500ma",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ 4S 20A V2",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-4s-20a-v2",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Cân Bằng Bảo Vệ Pin 6S 24V 40A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-can-bang-bao-ve-pin-6s-24v-40a",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TP5000 Mạch Sạc Pin Lithium 1A",
+    "url": "https://dientutuyetnga.com/products/tp5000-mach-sac-pin-lithium-1a",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60PW-M Đầu Jack Nối Điện XT60 Đực",
+    "url": "https://dientutuyetnga.com/products/xt60pw-m-dau-jack-noi-dien-xt60-duc",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XT60PW-F Đầu Jack Nối Điện XT60 Cái",
+    "url": "https://dientutuyetnga.com/products/xt60pw-f-dau-jack-noi-dien-xt60-cai",
+    "price_vnd": 8000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "pin 3.7V 1S": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Bảo Vệ Sạc Pin Lithium 18650 1S 3.7V 2A, 1MOS",
+    "url": "https://www.thegioiic.com/mach-bao-ve-sac-pin-lithium-18650-1s-3-7v-2a-1mos",
+    "price_vnd": 7980,
+    "stock": 286,
+    "desc": "Mạch dùng 1 MOSFET"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Bảo Vệ Sạc Pin Lithium 18650 1S 3.7V 3A, 2MOS",
+    "url": "https://www.thegioiic.com/mach-bao-ve-sac-pin-lithium-18650-1s-3-7v-3a-2mos",
+    "price_vnd": 10260,
+    "stock": 253,
+    "desc": "Mạch dùng 2 MOSFET"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Bảo Vệ Sạc Pin Lithium 18650 1S 3.7V 4.5A, 3MOS",
+    "url": "https://www.thegioiic.com/mach-bao-ve-sac-pin-lithium-18650-1s-3-7v-4-5a-3mos",
+    "price_vnd": 12540,
+    "stock": 151,
+    "desc": "Mạch dùng 3 MOSFET"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Mạch sạc pin 18650 1S 3.7V 12A có ic bảo vệ",
+    "url": "https://icdayroi.com/mach-sac-pin-18650-1s-3-7v-12a-co-ic-bao-ve",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Đồng hồ đo điện áp pin Lipo Bx100 1-8S",
+    "url": "https://icdayroi.com/do-ho-do-dien-ap-pin-lipo-bx100-1-8s",
+    "price_vnd": 25000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin AAAA Camelion 1.5V",
+    "url": "https://dientutuyetnga.com/products/pin-aaaa-camelion-1-5v",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Kiểm Tra Pin Lipo 1-8S Có Vỏ",
+    "url": "https://dientutuyetnga.com/products/mach-kiem-tra-pin-lipo-1-8s-co-vo",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 0.5V 100mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-0-5v-100ma",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-180ma",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 120mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-120ma",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 60mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-60ma",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Cấp Nguồn Pin 18650 Sạc Nhanh 3.7V 1S",
+    "url": "https://dientutuyetnga.com/products/mach-cap-nguon-pin-18650-sac-nhanh-3-7v-1s",
+    "price_vnd": 87000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 1S 6Mos 3.2V Lifepo4 12A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-1s-6mos-3-2v-lifepo4-12a",
+    "price_vnd": 17000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 500mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-500ma",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ 4S 20A V2",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-4s-20a-v2",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Cân Bằng Bảo Vệ Pin 6S 24V 40A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-can-bang-bao-ve-pin-6s-24v-40a",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TP5000 Mạch Sạc Pin Lithium 1A",
+    "url": "https://dientutuyetnga.com/products/tp5000-mach-sac-pin-lithium-1a",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Kẽm Hàn Cell Pin 0.15x10mm",
+    "url": "https://dientutuyetnga.com/products/kem-han-cell-pin-0-15x10mm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Hiển Thị Dung Lượng Pin 1-8S",
+    "url": "https://dientutuyetnga.com/products/mach-hien-thi-dung-luong-pin-1-8s",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 5S 100A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-5s-100a",
+    "price_vnd": 138000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 4S 100A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-4s-100a",
+    "price_vnd": 138000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 550mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-550ma",
+    "price_vnd": 92000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-180ma",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 240mA (không dây)",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-240ma-khong-day",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 240mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-240ma",
+    "price_vnd": 62000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 230mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-230ma",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 150mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-150ma",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 50mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-50ma",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 380mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-380ma",
+    "price_vnd": 75000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "pin 102050": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 102050 1000mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-102050-1000mah-3-7v",
+    "price_vnd": 46740,
+    "stock": 0,
+    "desc": "Size: 50x20x10mm, có mạch bảo vệ"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin AAAA Camelion 1.5V",
+    "url": "https://dientutuyetnga.com/products/pin-aaaa-camelion-1-5v",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Kiểm Tra Pin Lipo 1-8S Có Vỏ",
+    "url": "https://dientutuyetnga.com/products/mach-kiem-tra-pin-lipo-1-8s-co-vo",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 0.5V 100mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-0-5v-100ma",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-180ma",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 120mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-120ma",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 60mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-60ma",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 1S 6Mos 3.2V Lifepo4 12A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-1s-6mos-3-2v-lifepo4-12a",
+    "price_vnd": 17000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 500mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-500ma",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ 4S 20A V2",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-4s-20a-v2",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Cân Bằng Bảo Vệ Pin 6S 24V 40A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-can-bang-bao-ve-pin-6s-24v-40a",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TP5000 Mạch Sạc Pin Lithium 1A",
+    "url": "https://dientutuyetnga.com/products/tp5000-mach-sac-pin-lithium-1a",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Kẽm Hàn Cell Pin 0.15x10mm",
+    "url": "https://dientutuyetnga.com/products/kem-han-cell-pin-0-15x10mm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Hiển Thị Dung Lượng Pin 1-8S",
+    "url": "https://dientutuyetnga.com/products/mach-hien-thi-dung-luong-pin-1-8s",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 5S 100A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-5s-100a",
+    "price_vnd": 138000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 4S 100A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-4s-100a",
+    "price_vnd": 138000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 550mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-550ma",
+    "price_vnd": 92000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-180ma",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 240mA (không dây)",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-240ma-khong-day",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 240mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-240ma",
+    "price_vnd": 62000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 230mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-230ma",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 150mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-150ma",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 50mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-50ma",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 380mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-380ma",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 3V 400mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-3v-400ma",
+    "price_vnd": 47000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "pin 803040": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 803040 900mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-803040-900mah-3-7v",
+    "price_vnd": 21660,
+    "stock": 0,
+    "desc": "Size: 40x30x8mm, có mạch bảo vệ"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin AAAA Camelion 1.5V",
+    "url": "https://dientutuyetnga.com/products/pin-aaaa-camelion-1-5v",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Kiểm Tra Pin Lipo 1-8S Có Vỏ",
+    "url": "https://dientutuyetnga.com/products/mach-kiem-tra-pin-lipo-1-8s-co-vo",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 0.5V 100mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-0-5v-100ma",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-180ma",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 120mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-120ma",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 60mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-60ma",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 1S 6Mos 3.2V Lifepo4 12A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-1s-6mos-3-2v-lifepo4-12a",
+    "price_vnd": 17000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 500mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-500ma",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ 4S 20A V2",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-4s-20a-v2",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Cân Bằng Bảo Vệ Pin 6S 24V 40A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-can-bang-bao-ve-pin-6s-24v-40a",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TP5000 Mạch Sạc Pin Lithium 1A",
+    "url": "https://dientutuyetnga.com/products/tp5000-mach-sac-pin-lithium-1a",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Kẽm Hàn Cell Pin 0.15x10mm",
+    "url": "https://dientutuyetnga.com/products/kem-han-cell-pin-0-15x10mm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Hiển Thị Dung Lượng Pin 1-8S",
+    "url": "https://dientutuyetnga.com/products/mach-hien-thi-dung-luong-pin-1-8s",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 5S 100A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-5s-100a",
+    "price_vnd": 138000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 4S 100A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-4s-100a",
+    "price_vnd": 138000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 550mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-550ma",
+    "price_vnd": 92000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-180ma",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 240mA (không dây)",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-240ma-khong-day",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 240mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-240ma",
+    "price_vnd": 62000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 230mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-230ma",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 150mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-150ma",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 50mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-50ma",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 380mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-380ma",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 3V 400mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-3v-400ma",
+    "price_vnd": 47000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "pin 603040": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Pin Sạc Lipo 603040 600mAh 3.7V",
+    "url": "https://www.thegioiic.com/pin-sac-lipo-603040-600mah-3-7v",
+    "price_vnd": 15960,
+    "stock": 0,
+    "desc": "Size: 40x30x6mm, có mạch bảo vệ"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin AAAA Camelion 1.5V",
+    "url": "https://dientutuyetnga.com/products/pin-aaaa-camelion-1-5v",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Kiểm Tra Pin Lipo 1-8S Có Vỏ",
+    "url": "https://dientutuyetnga.com/products/mach-kiem-tra-pin-lipo-1-8s-co-vo",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 0.5V 100mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-0-5v-100ma",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-180ma",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 120mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-120ma",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Lipo 800mAh 603040",
+    "url": "https://dientutuyetnga.com/products/pin-lipo-800mah-603041",
+    "price_vnd": 72000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 60mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-60ma",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 1S 6Mos 3.2V Lifepo4 12A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-1s-6mos-3-2v-lifepo4-12a",
+    "price_vnd": 17000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 500mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-500ma",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ 4S 20A V2",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-4s-20a-v2",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Cân Bằng Bảo Vệ Pin 6S 24V 40A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-can-bang-bao-ve-pin-6s-24v-40a",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TP5000 Mạch Sạc Pin Lithium 1A",
+    "url": "https://dientutuyetnga.com/products/tp5000-mach-sac-pin-lithium-1a",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Kẽm Hàn Cell Pin 0.15x10mm",
+    "url": "https://dientutuyetnga.com/products/kem-han-cell-pin-0-15x10mm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Hiển Thị Dung Lượng Pin 1-8S",
+    "url": "https://dientutuyetnga.com/products/mach-hien-thi-dung-luong-pin-1-8s",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 5S 100A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-5s-100a",
+    "price_vnd": 138000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ Pin 4S 100A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-pin-4s-100a",
+    "price_vnd": 138000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 550mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-550ma",
+    "price_vnd": 92000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 6V 180mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-6v-180ma",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 240mA (không dây)",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-240ma-khong-day",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 240mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-240ma",
+    "price_vnd": 62000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 230mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-230ma",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 150mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-150ma",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5.5V 50mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5-5v-50ma",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Pin Năng Lượng Mặt Trời 5V 380mA",
+    "url": "https://dientutuyetnga.com/products/pin-nang-luong-mat-troi-5v-380ma",
+    "price_vnd": 75000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "TP4056 type-c": {
+  "tgic": [],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Module sạc pin lithium TP4056 Type-C",
+    "url": "https://icdayroi.com/module-sac-pin-lithium-tp4056-type-c",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch sạc bảo vệ pin lithium TP4056 1A cổng TYPE-C",
+    "url": "https://icdayroi.com/mach-sac-bao-ve-pin-lithium-tp4056-1a-cong-type-c",
+    "price_vnd": 10000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân USB 3.1 TypeC Cái Hàn Chân",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-usb-3-1-typec-cai-han-chan",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân Cổng TypeC Cái Bắt Hộp Trắng",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-cong-typec-cai-bat-hop-trang",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân Cổng TypeC Cái Bắt Hộp",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-cong-typec-cai-bat-hop",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân Cổng TypeC Cái",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-cong-typec-cai",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân Cổng TypeC Đực V2",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-cong-typec-duc-v2",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cổng USB 3.1 TypeC 16 Pin V2",
+    "url": "https://dientutuyetnga.com/products/cong-usb-3-1-typec-16-pin-v2",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cổng USB 3.1 TypeC 24 Pin SMD",
+    "url": "https://dientutuyetnga.com/products/cong-usb-3-1-typec-24-pin-smd-1",
+    "price_vnd": 5500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cổng USB 3.1 TypeC 24 Pin SMD",
+    "url": "https://dientutuyetnga.com/products/cong-usb-3-1-typec-24-pin-smd",
+    "price_vnd": 5500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc TP4056 Mini USB",
+    "url": "https://dientutuyetnga.com/products/mach-sac-tp4056-mini-usb",
+    "price_vnd": 3500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cổng USB 3.1 TypeC 16 Pin",
+    "url": "https://dientutuyetnga.com/products/cong-usb-3-1-typec-16-pin-smd",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân Cổng TypeC Cái V2",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-cong-typec-cai-v2",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đế Ra Chân Cổng TypeC Đực",
+    "url": "https://dientutuyetnga.com/products/de-ra-chan-cong-typec-duc",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc TP4056 Cổng TypeC",
+    "url": "https://dientutuyetnga.com/products/mach-sac-tp4056-cong-typec",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Bảo Vệ TP4056",
+    "url": "https://dientutuyetnga.com/products/mach-sac-bao-ve-tp4056",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc TP4056",
+    "url": "https://dientutuyetnga.com/products/mach-sac-tp4056",
+    "price_vnd": 4000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "IP5306": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "IP5306 IC Battery Management, 2.1A, 8-ESOP",
+    "url": "https://www.thegioiic.com/ip5306-ic-battery-management-2-1a-8-esop",
+    "price_vnd": 6840,
+    "stock": 0,
+    "desc": "Điện áp cấp: 5VDC"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "IP5306",
+    "url": "https://icdayroi.com/ip5306",
+    "price_vnd": 6000,
+    "stock": null
+   }
+  ],
+  "dttn": [],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "IC Quản Lý Sạc Xả Pin IP5306 ESOP-8",
+    "url": "https://linhkienthuduc.com/san-pham/ic-quan-ly-sac-xa-pin-ip5306-esop-8/",
+    "price_vnd": 17000,
+    "stock": 1001
+   }
+  ]
+ },
+ "MT3608": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "MT3608 IC Điều Chỉnh Tăng Áp 2A SOT-23-6",
+    "url": "https://www.thegioiic.com/mt3608-ic-dieu-chinh-tang-ap-2a-sot-23-6",
+    "price_vnd": 3990,
+    "stock": 2870,
+    "desc": "Điện áp vào: 2-24VDC, điện áp ra: 28VDC(Max), 1 ngõ ra"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "MT3608 Mạch Tăng Áp Mini 2A",
+    "url": "https://www.thegioiic.com/mt3608-mach-tang-ap-mini-2a",
+    "price_vnd": 11400,
+    "stock": 111,
+    "desc": "Vào: 2~24VDC, ra: 5~27VDC, dòng tải 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "MT3608 Mạch Tăng Áp Mini 2A Type C",
+    "url": "https://www.thegioiic.com/mt3608-mach-tang-ap-mini-2a-type-c",
+    "price_vnd": 13680,
+    "stock": 48,
+    "desc": "Vào: 2-24VDC, ra: 5-28VDC, dòng tải 2A"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "MT3608",
+    "url": "https://icdayroi.com/mt3608",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch tăng áp Boost DC-DC MT3608 2A",
+    "url": "https://icdayroi.com/mach-nguon-tang-ap-dc-mt3608-2a",
+    "price_vnd": 12000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Tăng Áp TypeC 2A MT3608",
+    "url": "https://dientutuyetnga.com/products/mach-tang-ap-typec-2a-mt3608",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MT3608 IC Điều Chỉnh Tăng Áp 2A SOT-23-6",
+    "url": "https://dientutuyetnga.com/products/mt3608-ic-dieu-chinh-tang-ap-2a-sot-23-6",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Tăng Áp MT3608 2A",
+    "url": "https://dientutuyetnga.com/products/mach-tang-ap-mt3608-2a-1",
+    "price_vnd": 12000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "IC Mạch Boost LED MT9201 SOT-23-6",
+    "url": "https://linhkienthuduc.com/san-pham/ic-mach-boost-led-mt9201-sot-23-6/",
+    "price_vnd": 6000,
+    "stock": 18
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "AP3032KTR-G1 IC tăng áp DC-DC 1.4A SOT-23-6",
+    "url": "https://linhkienthuduc.com/san-pham/ap3032ktr-g1-ic-tang-ap-dc-dc-1-4a-sot-23-6/",
+    "price_vnd": 9500,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "MT3608L IC boost 2.5A",
+    "url": "https://linhkienthuduc.com/san-pham/mt3608l-ic-boost-2-5a/",
+    "price_vnd": 5600,
+    "stock": 516
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "TPS63802DLAR Buck-Boost 2A 1.8-5.2V",
+    "url": "https://linhkienthuduc.com/san-pham/tps63802dlar/",
+    "price_vnd": 19000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mạch Boost 3.7V ra 5V USB",
+    "url": "https://linhkienthuduc.com/san-pham/mach-boost-3-7v-ra-5v-usb/",
+    "price_vnd": 11400,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "IC Buck/Boost XL6007E1",
+    "url": "https://linhkienthuduc.com/san-pham/ic-buck-boost-xl6007e1/",
+    "price_vnd": 15000,
+    "stock": 75
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "XL6009 Mạch Tăng Áp Boost 4A",
+    "url": "https://linhkienthuduc.com/san-pham/xl6009-mach-tang-ap-boost-4a/",
+    "price_vnd": 18000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "MC34063 IC nguồn Buck Boost Invert",
+    "url": "https://linhkienthuduc.com/san-pham/mc34063-ic-nguon-buck-boost-invert/",
+    "price_vnd": 3900,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module Nguồn Boost DC-DC 100W vào 10V-32V ra 60V-90V",
+    "url": "https://linhkienthuduc.com/san-pham/module-nguon-boost-dc-dc-100w-vao-10v-32v-ra-60v-90v/",
+    "price_vnd": 80000,
+    "stock": 8
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module Nguồn Boost DC-DC 1500W 30A vào 12-48V ra 24-72V",
+    "url": "https://linhkienthuduc.com/san-pham/module-nguon-boost-dc-dc-1500w-30a-vao-12-48v-ra-24-72v/",
+    "price_vnd": 364800,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "MT3608 IC boost 2A",
+    "url": "https://linhkienthuduc.com/san-pham/mt3608-ic-boost-2a/",
+    "price_vnd": 3200,
+    "stock": 1200
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mạch Ổn Áp DC-DC Buck Boost Conveter FP5139 60W",
+    "url": "https://linhkienthuduc.com/san-pham/mach-on-ap-dc-dc-buck-boost-conveter-fp5139-60w/",
+    "price_vnd": 65000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mạch Ổn Áp DC-DC Buck Boost Conveter 50W có LCD hiển thị",
+    "url": "https://linhkienthuduc.com/san-pham/mach-on-ap-dc-dc-buck-boost-conveter-50w-co-lcd-hien-thi/",
+    "price_vnd": 99000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "IC Current Boost LED Current Driver XL6005E1 – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/ic-current-boost-led-current-driver-xl6005e1-cai/",
+    "price_vnd": 16000,
+    "stock": 10
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "IC Boost XL6009E1 – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/ic-boost-xl6009e1-cai/",
+    "price_vnd": 15000,
+    "stock": 514
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "IC Boost XL6019E1 – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/ic-boost-xl6019e1-cai/",
+    "price_vnd": 8000,
+    "stock": 55
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mạch Ổn Áp DC-DC Buck Boost Conveter 5-40V ra 1.2-35V 150W – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/mach-on-ap-dc-dc-buck-boost-conveter-5-40v-ra-1-2-35v-150w-cai/",
+    "price_vnd": 115000,
+    "stock": 5
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "UCC28051DR IC boost PFC CRM Controller – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/ucc28051dr-ic-boost-pfc-crm-controller-cai/",
+    "price_vnd": 8000,
+    "stock": 0
+   }
+  ]
+ },
+ "mạch tăng áp 5V": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Tăng Áp DC-DC Mini Đầu Ra 5V 8V 9V 12V",
+    "url": "https://www.thegioiic.com/mach-tang-ap-dc-dc-mini-dau-ra-5v-8v-9v-12v",
+    "price_vnd": 5700,
+    "stock": 149,
+    "desc": "Điện áp vào: 2.5V-5VOUT"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Tăng Áp Sạc Pin Dự Phòng 5V1A",
+    "url": "https://www.thegioiic.com/mach-tang-ap-sac-pin-du-phong-5v1a",
+    "price_vnd": 7980,
+    "stock": 100,
+    "desc": "Nguồn: 3.7~5VDC, Ra: 5VDC, Dòng sạc: 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "134N3P Mạch Tăng Áp Sạc Pin Dự Phòng 5V 1A USB Type C",
+    "url": "https://www.thegioiic.com/134n3p-mach-tang-ap-sac-pin-du-phong-5v-1a-usb-type-c",
+    "price_vnd": 9120,
+    "stock": 86,
+    "desc": "Điện áp vào: 3.7 ~ 5.5VDC, Ra: 5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Thực Hành Tự Hàn DIY Tăng Áp Vào 5VDC Ra 12VDC",
+    "url": "https://www.thegioiic.com/mach-thuc-hanh-tu-han-diy-tang-ap-vao-5vdc-ra-12vdc",
+    "price_vnd": 18240,
+    "stock": 0,
+    "desc": "Vào: 5VDC, ra: 12VDC"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Mạch tăng áp 0.9V~5V lên 5V/600mA",
+    "url": "https://icdayroi.com/mach-tang-ap-0-9v-5v-len-5v-600ma",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch tăng áp Boost DC-DC 0.9-5V sang 5V USB",
+    "url": "https://icdayroi.com/mach-nguon-tang-ap-dc-0-9-5v-sang-5v-usb",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch tăng áp Boost DC-DC T64 5VDC",
+    "url": "https://icdayroi.com/mach-tang-ap-dc-dc-t64-5vdc",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch ổn áp Buck Boost DC-DC MP2482 5A 5V",
+    "url": "https://icdayroi.com/mach-on-ap-buck-boost-dc-dc-mp2482-5a-5v",
+    "price_vnd": 29000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch sạc pin 18650 tích hợp tăng áp 5V 9V 2A",
+    "url": "https://icdayroi.com/mach-sac-pin-18650-tich-hop-tang-ap-5v-9v-2a",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch sạc 18650 15W tăng áp cho nguồn dự phòng U...",
+    "url": "https://icdayroi.com/mach-sac-18650-15w-tang-ap-cho-nguon-du-phong-ups-5v3a",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch tăng áp Boost DC-DC XL6009 có hiển thị",
+    "url": "https://icdayroi.com/mach-nguon-tang-ap-dc-xl6009-co-hien-thi",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module tăng áp DC-DC USB 5V Sang 3.3V 9V 12V 24V",
+    "url": "https://icdayroi.com/module-tang-ap-dc-dc-usb-5v-sang-3-3v-9v-12v-24v",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module tăng áp 3.7V-12V DC lên 5V/8V/9V/12V",
+    "url": "https://icdayroi.com/module-tang-ap-3-7v-12v-dc-len-5v-8v-9v-12v",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch sạc 18650 15W tăng áp cho nguồn dự phòng U...",
+    "url": "https://icdayroi.com/mach-sac-18650-15w-tang-ap-cho-nguon-du-phong-ups-12v1-2a",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch sạc 18650 15W tăng áp cho nguồn dự phòng U...",
+    "url": "https://icdayroi.com/mach-sac-18650-15w-tang-ap-cho-nguon-du-phong-ups-9v1-6a",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch tăng áp Boost DC-DC LTC1871 100W có led hi...",
+    "url": "https://icdayroi.com/mach-tang-ap-dc-dc-ltc1871-100w-co-led-hien-thi",
+    "price_vnd": 89000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "TPS61088 Mạch Tăng Áp Boost 5V",
+    "url": "https://dientutuyetnga.com/products/tps61088-mach-tang-ap-boost-5v",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XL63020 Buck Boost Mạch Tăng Giảm Áp 5V",
+    "url": "https://dientutuyetnga.com/products/xl63020-buck-boost-mach-tang-giam-ap-5v",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module 4 Relay Kích Mức Cao Thấp 5V 30A",
+    "url": "https://dientutuyetnga.com/products/module-4-relay-kich-muc-cao-thap-5v-30a",
+    "price_vnd": 153000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module 2 Relay Kích Mức Cao Thấp 5V 30A",
+    "url": "https://dientutuyetnga.com/products/module-2-relay-kich-muc-cao-thap-5v-30a",
+    "price_vnd": 83000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TPS5430 Mạch Chuyển Nguồn Kép 5V 3A",
+    "url": "https://dientutuyetnga.com/products/tps5430-mach-chuyen-nguon-kep-5v-3a",
+    "price_vnd": 127000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module 1 Relay Kích Mức Cao Thấp 3.3V",
+    "url": "https://dientutuyetnga.com/products/module-1-relay-kich-muc-cao-thap-3-3v",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Nguồn Xung 5V Và 24V Hiecube Tích Hợp Thêm EMC",
+    "url": "https://dientutuyetnga.com/products/module-nguon-xung-5v-va-24v-hiecube-tich-hop-them-emc",
+    "price_vnd": 255000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Sạc Tích Hợp Tăng Áp 5V 9V 2A",
+    "url": "https://dientutuyetnga.com/products/mach-sac-tich-hop-tang-ap-5v-9v-2a",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Cấp Nguồn TestBoard 3.3V-5V MB-102",
+    "url": "https://dientutuyetnga.com/products/mach-cap-nguon-testboard-3-3v-5v-mb-102",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XH-M299 Mạch Nguồn AC-DC 5V 12V",
+    "url": "https://dientutuyetnga.com/products/xh-m299-mach-nguon-ac-dc-5v-12v",
+    "price_vnd": 50000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Tăng Áp Mini 5V 8V 9V 12V",
+    "url": "https://dientutuyetnga.com/products/mach-tang-ap-mini-5v-8v-9v-12v",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tấm Pin Năng Lượng Mặt Trời 5V 2W",
+    "url": "https://dientutuyetnga.com/products/tam-pin-nang-luong-mat-troi-5v-2w",
+    "price_vnd": 85000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module 1 Relay Kích Mức Cao Thấp 5V 30A",
+    "url": "https://dientutuyetnga.com/products/module-1-relay-kich-muc-cao-thap-5v-30a",
+    "price_vnd": 43000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp Chuyển Đổi Điện Áp DC Từ 5V Sang 9V Hoặc 12V",
+    "url": "https://dientutuyetnga.com/products/cap-chuyen-doi-dien-ap-dc-tu-5v-sang-9v-hoac-12v",
+    "price_vnd": 120000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cáp Chuyển Đổi Điện Áp Từ 5V Sang 12V",
+    "url": "https://dientutuyetnga.com/products/cap-chuyen-doi-dien-ap-tu-5v-sang-12v",
+    "price_vnd": 23000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Nguồn Xung 5V Và 12V Hiecube Tích Hợp Thêm EMC",
+    "url": "https://dientutuyetnga.com/products/module-nguon-xung-5v-va-12v-hiecube-tich-hop-them-emc",
+    "price_vnd": 255000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Giảm Áp 3A Cổng USB",
+    "url": "https://dientutuyetnga.com/products/mach-giam-ap-3a-cong-usb-red",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LM2596T-5V",
+    "url": "https://dientutuyetnga.com/products/lm2596t-5v",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LM2576T-5V",
+    "url": "https://dientutuyetnga.com/products/lm2576t-5v",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LM2575T-5V",
+    "url": "https://dientutuyetnga.com/products/lm2575t-5v",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 Mạch Giảm Áp 5V",
+    "url": "https://dientutuyetnga.com/products/ams1117-mach-giam-ap-5v",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module 1 Relay Kích Mức Cao Thấp 5V",
+    "url": "https://dientutuyetnga.com/products/module-1-relay-kich-muc-cao-thap-5v",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 Mạch Chuyển Đổi Điện Áp DC 3.3V 5V 12V",
+    "url": "https://dientutuyetnga.com/products/ams1117-mach-chuyen-doi-dien-ap-dc-3-3v-5v-12v",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Tăng Áp Cổng USB 5V",
+    "url": "https://dientutuyetnga.com/products/mach-tang-ap-cong-usb-5v",
+    "price_vnd": 8000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "TPS63802DLAR Buck-Boost 2A 1.8-5.2V",
+    "url": "https://linhkienthuduc.com/san-pham/tps63802dlar/",
+    "price_vnd": 19000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mạch Boost 3.7V ra 5V USB",
+    "url": "https://linhkienthuduc.com/san-pham/mach-boost-3-7v-ra-5v-usb/",
+    "price_vnd": 11400,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "IC Buck/Boost XL6007E1",
+    "url": "https://linhkienthuduc.com/san-pham/ic-buck-boost-xl6007e1/",
+    "price_vnd": 15000,
+    "stock": 75
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "XL6009 Mạch Tăng Áp Boost 4A",
+    "url": "https://linhkienthuduc.com/san-pham/xl6009-mach-tang-ap-boost-4a/",
+    "price_vnd": 18000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "MC34063 IC nguồn Buck Boost Invert",
+    "url": "https://linhkienthuduc.com/san-pham/mc34063-ic-nguon-buck-boost-invert/",
+    "price_vnd": 3900,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module Nguồn Boost DC-DC 100W vào 10V-32V ra 60V-90V",
+    "url": "https://linhkienthuduc.com/san-pham/module-nguon-boost-dc-dc-100w-vao-10v-32v-ra-60v-90v/",
+    "price_vnd": 80000,
+    "stock": 8
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module Nguồn Boost DC-DC 1500W 30A vào 12-48V ra 24-72V",
+    "url": "https://linhkienthuduc.com/san-pham/module-nguon-boost-dc-dc-1500w-30a-vao-12-48v-ra-24-72v/",
+    "price_vnd": 364800,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "MT3608 IC boost 2A",
+    "url": "https://linhkienthuduc.com/san-pham/mt3608-ic-boost-2a/",
+    "price_vnd": 3200,
+    "stock": 1200
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mạch Ổn Áp DC-DC Buck Boost Conveter FP5139 60W",
+    "url": "https://linhkienthuduc.com/san-pham/mach-on-ap-dc-dc-buck-boost-conveter-fp5139-60w/",
+    "price_vnd": 65000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mạch Ổn Áp DC-DC Buck Boost Conveter 50W có LCD hiển thị",
+    "url": "https://linhkienthuduc.com/san-pham/mach-on-ap-dc-dc-buck-boost-conveter-50w-co-lcd-hien-thi/",
+    "price_vnd": 99000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "IC Current Boost LED Current Driver XL6005E1 – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/ic-current-boost-led-current-driver-xl6005e1-cai/",
+    "price_vnd": 16000,
+    "stock": 10
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "IC Boost XL6009E1 – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/ic-boost-xl6009e1-cai/",
+    "price_vnd": 15000,
+    "stock": 514
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "IC Boost XL6019E1 – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/ic-boost-xl6019e1-cai/",
+    "price_vnd": 8000,
+    "stock": 55
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mạch Ổn Áp DC-DC Buck Boost Conveter 5-40V ra 1.2-35V 150W – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/mach-on-ap-dc-dc-buck-boost-conveter-5-40v-ra-1-2-35v-150w-cai/",
+    "price_vnd": 115000,
+    "stock": 5
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "UCC28051DR IC boost PFC CRM Controller – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/ucc28051dr-ic-boost-pfc-crm-controller-cai/",
+    "price_vnd": 8000,
+    "stock": 0
+   }
+  ]
+ },
+ "mạch hạ áp 3.3V": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Chuyển Đổi Tín Hiệu Điện Áp 0-3.3V Thành Dòng Điện 0-20mA",
+    "url": "https://www.thegioiic.com/mach-chuyen-doi-tin-hieu-dien-ap-0-3-3v-thanh-dong-dien-0-20ma",
+    "price_vnd": 40000,
+    "stock": 0,
+    "desc": "Điện áp nguồn: 7-30VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Chuyển Đổi Tín Hiệu Điện Áp 0-3.3V Thành Dòng Điện 4-20mA",
+    "url": "https://www.thegioiic.com/mach-chuyen-doi-tin-hieu-dien-ap-0-3-3v-thanh-dong-dien-4-20ma",
+    "price_vnd": 40000,
+    "stock": 0,
+    "desc": "Điện áp nguồn: 7-30VDC"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 Mạch Giảm Áp 3.3V Mini",
+    "url": "https://dientutuyetnga.com/products/ams1117-mach-giam-ap-3-3v-mini",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LM2596T-3.3V",
+    "url": "https://dientutuyetnga.com/products/lm2596t-3-3v",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 Mạch Chuyển Đổi Điện Áp DC 3.3V 5V 12V",
+    "url": "https://dientutuyetnga.com/products/ams1117-mach-chuyen-doi-dien-ap-dc-3-3v-5v-12v",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 Mạch Giảm Áp 3.3V",
+    "url": "https://dientutuyetnga.com/products/ams1117-mach-giam-ap-3-3v",
+    "price_vnd": 5000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "IC Mạch Boost LED MT9201 SOT-23-6",
+    "url": "https://linhkienthuduc.com/san-pham/ic-mach-boost-led-mt9201-sot-23-6/",
+    "price_vnd": 6000,
+    "stock": 18
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "MP1584EN Mạch Giảm Áp Buck 3A 3V3 (Không điều chỉnh áp được)",
+    "url": "https://linhkienthuduc.com/san-pham/mp1584en-mach-giam-ap-buck-3a-3v3-khong-dieu-chinh-ap-duoc/",
+    "price_vnd": 11500,
+    "stock": 29
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LM2596S-3V3 TO-263",
+    "url": "https://linhkienthuduc.com/san-pham/lm2596s-3v3-to-263/",
+    "price_vnd": 9120,
+    "stock": 14
+   }
+  ]
+ },
+ "AMS1117": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "AMS1117-5.0V IC Ổn Áp 5V 1A SOT-223",
+    "url": "https://www.thegioiic.com/ams1117-5-0v-ic-on-ap-5v-1a-sot-223",
+    "price_vnd": 3990,
+    "stock": 1405,
+    "desc": "Điện áp vào max: 15VDC, điện áp ra: 5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "AMS1117-2.5V IC Ổn Áp 2.5V 1A SOT-223",
+    "url": "https://www.thegioiic.com/ams1117-2-5v-ic-on-ap-2-5v-1a-sot-223",
+    "price_vnd": 3990,
+    "stock": 1062,
+    "desc": "Điện áp vào max: 15VDC, điện áp ra: 2.5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "XBLW AMS1117-5.0V IC Ổn Áp 5V 1A SOT-223",
+    "url": "https://www.thegioiic.com/xblw-ams1117-5-0v-ic-on-ap-5v-1a-sot-223",
+    "price_vnd": 1710,
+    "stock": 978,
+    "desc": "Điện áp vào max: 15VDC, điện áp ra: 5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "AMS1117-ADJ IC Điều Chỉnh Điện Áp 1A SOT-223",
+    "url": "https://www.thegioiic.com/ams1117-adj-ic-dieu-chinh-dien-ap-1a-sot-223",
+    "price_vnd": 4560,
+    "stock": 952,
+    "desc": "Điện áp vào max: 15VDC, điện áp ra: 1.2-5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "AMS1117-1.8V IC Ổn Áp 1.8V 1A SOT-223",
+    "url": "https://www.thegioiic.com/ams1117-1-8v-ic-on-ap-1-8v-1a-sot-223",
+    "price_vnd": 3990,
+    "stock": 827,
+    "desc": "Điện áp vào max: 15VDC, điện áp ra: 1.8VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "AMS1117-3.3V IC Ổn Áp 3.3V 1A SOT-223",
+    "url": "https://www.thegioiic.com/ams1117-3-3v-ic-on-ap-3-3v-1a-sot-223",
+    "price_vnd": 3990,
+    "stock": 673,
+    "desc": "Điện áp vào max: 15VDC, điện áp ra: 3.3VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "XBLW AMS1117-3.3 IC Ổn Áp 3.3V 1A SOT-223",
+    "url": "https://www.thegioiic.com/xblw-ams1117-3-3-ic-on-ap-3-3v-1a-sot-223",
+    "price_vnd": 1710,
+    "stock": 597,
+    "desc": "Điện áp vào max: 15VDC, điện áp ra: 3.3VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "AMS1117-1.5V IC Ổn Áp 1.5V 1A SOT-223",
+    "url": "https://www.thegioiic.com/ams1117-1-5v-ic-on-ap-1-5v-1a-sot-223",
+    "price_vnd": 3990,
+    "stock": 328,
+    "desc": "Điện áp vào max: 15VDC, điện áp ra: 1.5VDC"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "AMS1117-ADJ",
+    "url": "https://icdayroi.com/ams1117-adj",
+    "price_vnd": 1200,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "AMS1117-5.0V",
+    "url": "https://icdayroi.com/ams1117-5-0v",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "AMS1117-3.3V",
+    "url": "https://icdayroi.com/ams1117-3-3v",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "AMS1117-2.5V",
+    "url": "https://icdayroi.com/ams1117-2-5v",
+    "price_vnd": 1200,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "AMS1117-1.8V",
+    "url": "https://icdayroi.com/ams1117-1-8v",
+    "price_vnd": 1200,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "AMS1117-1.5V",
+    "url": "https://icdayroi.com/ams1117-1-5v",
+    "price_vnd": 1200,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "AMS1117-1.2V",
+    "url": "https://icdayroi.com/ams1117-1-2v",
+    "price_vnd": 1200,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module nguồn AMS1117 2.5V",
+    "url": "https://icdayroi.com/module-nguon-ams1117-2-5v",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module nguồn AMS1117 1.8V",
+    "url": "https://icdayroi.com/module-nguon-ams1117-1-8v",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module nguồn AMS1117 5.0V",
+    "url": "https://icdayroi.com/module-nguon-ams1117-5-0v",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module nguồn AMS1117 3.3V",
+    "url": "https://icdayroi.com/module-nguon-ams1117-3-3v",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module AMS1117-3.3 LDO 800MA",
+    "url": "https://icdayroi.com/module-ams1117-3-3-ldo-800ma",
+    "price_vnd": 5000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "LM1117S-3.3 IC Điều Chỉnh Điện Áp 1117 3.3V TO-263",
+    "url": "https://dientutuyetnga.com/products/lm1117s-3-3-ic-dieu-chinh-dien-ap-1117-3-3v-to-263",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LM1117S-5.0 IC Điều Chỉnh Điện Áp 1117 5V TO-263",
+    "url": "https://dientutuyetnga.com/products/lm1117s-5-0-ic-dieu-chinh-dien-ap-1117-5v-to-263",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 2.5V SMD SOT-223",
+    "url": "https://dientutuyetnga.com/products/ams1117-2-5v-smd-sot-223",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 1.5V SMD SOT-223",
+    "url": "https://dientutuyetnga.com/products/ams1117-1-5v-smd-sot-223",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 ADJ SMD SOT-223",
+    "url": "https://dientutuyetnga.com/products/ams1117-adj-smd-sot-223",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 3.3V SMD SOT-223",
+    "url": "https://dientutuyetnga.com/products/ams1117-3-3v-smd-sot-223",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 1.8V SMD SOT-223",
+    "url": "https://dientutuyetnga.com/products/ams1117-1-8v-smd-sot-223",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 5V SMD SOT-223",
+    "url": "https://dientutuyetnga.com/products/ams1117-5v-smd-sot-223",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 Mạch Giảm Áp 3.3V Mini",
+    "url": "https://dientutuyetnga.com/products/ams1117-mach-giam-ap-3-3v-mini",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 Mạch Giảm Áp 5V",
+    "url": "https://dientutuyetnga.com/products/ams1117-mach-giam-ap-5v",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 Mạch Chuyển Đổi Điện Áp DC 3.3V 5V 12V",
+    "url": "https://dientutuyetnga.com/products/ams1117-mach-chuyen-doi-dien-ap-dc-3-3v-5v-12v",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 Mạch Cấp Nguồn TestBoard 3.3V-5V",
+    "url": "https://dientutuyetnga.com/products/ams1117-mach-cap-nguon-testboard-3-3v-5v",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "AMS1117 Mạch Giảm Áp 3.3V",
+    "url": "https://dientutuyetnga.com/products/ams1117-mach-giam-ap-3-3v",
+    "price_vnd": 5000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "AMS1117 5V SOT223 – CÁI",
+    "url": "https://linhkienthuduc.com/san-pham/ams1117-5v-sot223-cai/",
+    "price_vnd": 3000,
+    "stock": 2767
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "AMS1117-3.3V SOT223 – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/ams1117-3-3v-sot223-cai/",
+    "price_vnd": 3000,
+    "stock": 1397
+   }
+  ]
+ },
+ "SS12D07": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [],
+  "lktd": []
+ },
+ "công tắc gạt mini": {
+  "tgic": [],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Nguồn cho TestBoard 5V 3.3V",
+    "url": "https://icdayroi.com/nguon-cho-testboard-5v-3-3v",
+    "price_vnd": 22000,
+    "stock": null
+   }
+  ],
+  "dttn": [],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Nút Nhấn Mini 3x6x5mm 2 Chân DIP",
+    "url": "https://linhkienthuduc.com/san-pham/nut-nhan-mini-3x6x5mm-2-chan-dip/",
+    "price_vnd": 456,
+    "stock": 1
+   }
+  ]
+ },
+ "ADS1115": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "ADS1115IDGSR IC ADC 16-Bit Sigma-Delta 10-VSSOP",
+    "url": "https://www.thegioiic.com/ads1115idgsr-ic-adc-16-bit-sigma-delta-10-vssop",
+    "price_vnd": 43320,
+    "stock": 565,
+    "desc": "Giao tiếp: I²C"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ADS1115 Mạch ADC 16Bit I2C 2~5.5VDC Màu Xanh Dương",
+    "url": "https://www.thegioiic.com/ads1115-mach-adc-16bit-i2c-2-5-5vdc-mau-xanh-duong",
+    "price_vnd": 64160,
+    "stock": 0,
+    "desc": "16Bit, nguồn: 2~5.5VDC, 150uA"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ADS1115 Mạch Chuyển Đổi ADC Raspberry Pi",
+    "url": "https://www.thegioiic.com/ads1115-mach-chuyen-doi-adc-raspberry-pi",
+    "price_vnd": 209760,
+    "stock": 0,
+    "desc": "Nguồn: 3.3VDC, giao tiếp: I2C"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ADS1115 Mạch ADC 16Bit I2C 2~5.5VDC Màu Tím",
+    "url": "https://www.thegioiic.com/ads1115-mach-adc-16bit-i2c-2-5-5vdc-mau-tim",
+    "price_vnd": 39900,
+    "stock": 0,
+    "desc": "Nguồn: 2~5.5VDC, 4 đầu vào ADC 16 bit"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ADS1115 Mạch ADC 16Bit I2C 2~5.5VDC Màu Đen",
+    "url": "https://www.thegioiic.com/ads1115-mach-adc-16bit-i2c-2-5-5vdc-mau-den",
+    "price_vnd": 102480,
+    "stock": 0,
+    "desc": "16Bit, nguồn: 2~5.5VDC, 150uA"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Module ADS1115 16Bit ADC 4 Channel",
+    "url": "https://icdayroi.com/module-ads1115-16bit-adc-4-channel",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "ADS1115 Analog digital converter 16-bit",
+    "url": "https://icdayroi.com/ads1115-analog-digital-converter-16-bit",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "ADS1115IDGSR",
+    "url": "https://icdayroi.com/ads1115idgsr",
+    "price_vnd": 40000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module ADC ADS1120 16-Bit ADC 4 Channel",
+    "url": "https://dientutuyetnga.com/products/module-adc-ads1120-16-bit-adc-4-channel",
+    "price_vnd": 105000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GY-ADS1015 Mạch Chuyển Đổi  Analog 12-Bit ADS1015",
+    "url": "https://dientutuyetnga.com/products/gy-ads1015-mach-chuyen-doi-analog-12-bit-ads1015",
+    "price_vnd": 78000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ADS1015 Mạch Chuyển Đổi 12-Bit ADC 4 Channel",
+    "url": "https://dientutuyetnga.com/products/ads1015-mach-chuyen-doi-12-bit-adc-4-channel",
+    "price_vnd": 79000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module ADS1115 16-Bit ADC 4 Channel",
+    "url": "https://dientutuyetnga.com/products/module-ads1115-16-bit-adc-4-channel",
+    "price_vnd": 70000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "ADS1115 Mạch Chuyển Đổi ADC",
+    "url": "https://dientutuyetnga.com/products/ads1115-mach-chuyen-doi-adc",
+    "price_vnd": 80000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "ADS1115 Mạch Chuyển Đổi ADC",
+    "url": "https://linhkienthuduc.com/san-pham/ads1115-mach-chuyen-doi-adc/",
+    "price_vnd": 70000,
+    "stock": 17
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ADS1115IDGST IC ADC 16-Bit Sigma-Delta 10-VSSOP",
+    "url": "https://linhkienthuduc.com/san-pham/ads1115idgst-ic-adc-16-bit-sigma-delta-10-vssop/",
+    "price_vnd": 45000,
+    "stock": 44
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mạch ADC I2C Cách ly ADS1115 4 kênh",
+    "url": "https://linhkienthuduc.com/san-pham/mach-adc-i2c-cach-ly-ads1115-4-kenh/",
+    "price_vnd": 160000,
+    "stock": 0
+   }
+  ]
+ },
+ "PCF8574": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "PCF8574 Module Mở Rộng IO Giao Tiếp I2C",
+    "url": "https://www.thegioiic.com/pcf8574-module-mo-rong-io-giao-tiep-i2c",
+    "price_vnd": 21546,
+    "stock": 112,
+    "desc": "Nguồn: 3.3-5VDC, mạch giao tiếp I2C cho LCD 1602 2004..."
+   },
+   {
+    "shop": "thegioiic",
+    "name": "PCF8574T Mạch Mở Rộng I/O Giao Tiếp I2C Màu Tím",
+    "url": "https://www.thegioiic.com/pcf8574t-mach-mo-rong-i-o-giao-tiep-i2c-mau-tim",
+    "price_vnd": 18060,
+    "stock": 50,
+    "desc": "Nguồn: 2.5 – 6VDC, 8 bit ngõ ra, kích thước: 23.4x21.1 mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "PCF8574AT IC I/O Expander 100kHz 16-SOIC",
+    "url": "https://www.thegioiic.com/pcf8574at-ic-i-o-expander-100khz-16-soic",
+    "price_vnd": 58988,
+    "stock": 33,
+    "desc": "Giao tiếp: I2C"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "PCF8574T IC I/O Expander 100kHz 16-SOIC",
+    "url": "https://www.thegioiic.com/pcf8574t-ic-i-o-expander-100khz-16-soic",
+    "price_vnd": 10260,
+    "stock": 8,
+    "desc": "Giao tiếp: I2C"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "PCF8574AP,112 IC I/O Expander 100kHz 16-DIP",
+    "url": "https://www.thegioiic.com/pcf8574ap-112-ic-i-o-expander-100khz-16-dip",
+    "price_vnd": 38760,
+    "stock": 0,
+    "desc": "Giao tiếp: I2C"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "PCF8574ADW IC I/O Expander 100 kHz, 16-SOIC",
+    "url": "https://www.thegioiic.com/pcf8574adw-ic-i-o-expander-100-khz-16-soic",
+    "price_vnd": 62700,
+    "stock": 0,
+    "desc": "Giao tiếp: I2C"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "PCF8574T/3,512 IC I/O Expander 100 kHz, 16-SOIC",
+    "url": "https://www.thegioiic.com/pcf8574t-3-512-ic-i-o-expander-100-khz-16-soic",
+    "price_vnd": 64980,
+    "stock": 0,
+    "desc": "Giao tiếp: I2C"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "PCF8574T/3,518 IC I/O Expander 100kHz, 16-SOIC",
+    "url": "https://www.thegioiic.com/pcf8574t-3-518-ic-i-o-expander-100khz-16-soic",
+    "price_vnd": 59280,
+    "stock": 0,
+    "desc": "Giao tiếp: I2C"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Module mở rộng IO PCF8574",
+    "url": "https://icdayroi.com/module-mo-rong-io-pcf8574",
+    "price_vnd": 28000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "PCF8574T",
+    "url": "https://icdayroi.com/pcf8574t",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module mở rộng chân PCF8574T giao tiếp I2C",
+    "url": "https://icdayroi.com/module-mo-rong-chan-pcf8574t-giao-tiep-i2c",
+    "price_vnd": 25000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "PCF8574 Mạch Mở Rộng IO I2C",
+    "url": "https://dientutuyetnga.com/products/pcf8574-mach-mo-rong-io-i2c",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PCF8575 Mạch Mở Rộng 16 Cổng IO Giao Tiếp I2C (loại tốt)",
+    "url": "https://dientutuyetnga.com/products/pcf8575-mach-mo-rong-16-cong-io-giao-tiep-i2c-loai-tot",
+    "price_vnd": 62000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PCF8574 Mạch Mở Rộng 16 Cổng IO Giao Tiếp I2C (loại tốt)",
+    "url": "https://dientutuyetnga.com/products/pcf8574-mach-mo-rong-16-cong-io-giao-tiep-i2c-loai-tot",
+    "price_vnd": 62000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PCF8574 Mạch Mở Rộng 8 Cổng IO Giao Tiếp I2C (dòng cao)",
+    "url": "https://dientutuyetnga.com/products/pcf8574-mach-mo-rong-8-cong-io-giao-tiep-i2c-dong-cao",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PCF8575 Mạch Mở Rộng 16 Cổng IO Giao Tiếp I2C",
+    "url": "https://dientutuyetnga.com/products/pcf8575-mach-mo-rong-16-cong-io-giao-tiep-i2c",
+    "price_vnd": 43000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Mở Rộng Chân PCF8574",
+    "url": "https://dientutuyetnga.com/products/mach-mo-rong-chan-pcf8574",
+    "price_vnd": 25000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "PCF8574TS",
+    "url": "https://linhkienthuduc.com/san-pham/pcf8574ts/",
+    "price_vnd": 18000,
+    "stock": 0
+   }
+  ]
+ },
+ "xích": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Xích Luồn Cáp 10x20mm Dài 1m",
+    "url": "https://www.thegioiic.com/xich-luon-cap-10x20mm-dai-1m",
+    "price_vnd": 98040,
+    "stock": 50,
+    "desc": "Kích thước bên trong: sâu x rộng: 10x20mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Xích Luồn Cáp 15x20mm Dài 1m",
+    "url": "https://www.thegioiic.com/xich-luon-cap-15x20mm-dai-1m",
+    "price_vnd": 155040,
+    "stock": 47,
+    "desc": "Kích thước bên trong: sâu x rộng: 15x20mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Xích Luồn Cáp 10x10mm Dài 1m",
+    "url": "https://www.thegioiic.com/xich-luon-cap-10x10mm-dai-1m",
+    "price_vnd": 78660,
+    "stock": 40,
+    "desc": "Kích thước bên trong: sâu x rộng: 10x10mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Xích Luồn Cáp 7x15mm Dài 1m",
+    "url": "https://www.thegioiic.com/xich-luon-cap-7x15mm-dai-1m",
+    "price_vnd": 87780,
+    "stock": 37,
+    "desc": "Kích thước bên trong: sâu x rộng: 7x15mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Xích Luồn Cáp 7x7mm Dài 1m",
+    "url": "https://www.thegioiic.com/xich-luon-cap-7x7mm-dai-1m",
+    "price_vnd": 86640,
+    "stock": 11,
+    "desc": "Kích thước bên trong: sâu x rộng: 7x7mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Khung Xe Bánh Xích 2 Động Cơ 241 x 212mm Cao 78mm",
+    "url": "https://www.thegioiic.com/khung-xe-banh-xich-2-dong-co-241-x-212mm-cao-78mm",
+    "price_vnd": 2358660,
+    "stock": 0,
+    "desc": "Điện áp: 6-12VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Xích Luồn Cáp 15x30mm Dài 1m",
+    "url": "https://www.thegioiic.com/xich-luon-cap-15x30mm-dai-1m",
+    "price_vnd": 121980,
+    "stock": 0,
+    "desc": "Sâu x rộng: 15x30mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Xích Luồn Cáp 22x77mm Dài 1m",
+    "url": "https://www.thegioiic.com/xich-luon-cap-22x77mm-dai-1m",
+    "price_vnd": 682860,
+    "stock": 0,
+    "desc": "Sâu x rộng: 22x77mm"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Xích xe địa hình 30x30mm",
+    "url": "https://icdayroi.com/xich-xe-dia-hinh-30x30mm",
+    "price_vnd": 80000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Xích xe địa hình 20x30mm",
+    "url": "https://icdayroi.com/xich-xe-dia-hinh-20x30mm",
+    "price_vnd": 70000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Dây xích nhựa luồn dây điện máy CNC 10X10",
+    "url": "https://icdayroi.com/day-xich-nhua-luon-day-dien-may-cnc-10x10",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Dây xích nhựa luồn dây điện máy CNC 7X7",
+    "url": "https://icdayroi.com/day-xich-nhua-luon-day-dien-may-cnc-7x7",
+    "price_vnd": 59000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Xích Luồn Cáp 10x20mm Dài 1m",
+    "url": "https://dientutuyetnga.com/products/xich-luon-cap-10x20mm-dai-1m",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Xích Luồn Cáp 7x15mm Dài 1m",
+    "url": "https://dientutuyetnga.com/products/xich-luon-cap-7x15mm-dai-1m",
+    "price_vnd": 60000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Xích Luồn Cáp 15x20mm Dài 1m",
+    "url": "https://dientutuyetnga.com/products/xich-luon-cap-15x20mm-dai-1m",
+    "price_vnd": 92000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "xe tăng": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Khung Xe 2 Động Cơ 3 Tầng Kèm Đế Pin",
+    "url": "https://www.thegioiic.com/khung-xe-2-dong-co-3-tang-kem-de-pin",
+    "price_vnd": 135660,
+    "stock": 3,
+    "desc": "Nguồn: 6VDC, dòng điện: 120mAH, RPM: 240"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "TP101 Bộ Khung Xe Tăng 2 Động Cơ",
+    "url": "https://www.thegioiic.com/tp101-bo-khung-xe-tang-2-dong-co",
+    "price_vnd": 474240,
+    "stock": 0,
+    "desc": "Nguồn: 6-12V, 170-350RPM"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe N20",
+    "url": "https://icdayroi.com/banh-xe-n20",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch tăng áp boost DC-DC 400W 15A",
+    "url": "https://icdayroi.com/mach-tang-ap-boost-dc-dc-400w-15a",
+    "price_vnd": 58000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Khung xe robot RC 4WD",
+    "url": "https://icdayroi.com/khung-xe-robot-rc-4wd",
+    "price_vnd": 990000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe ZJ327 miniQ N20 34MM",
+    "url": "https://icdayroi.com/banh-xe-zj327-miniq-34mm",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch giảm áp Buck DC-DC 5A có hiển thị LCD",
+    "url": "https://icdayroi.com/mach-giam-ap-dc-dc-5a-co-hien-thi-lcd",
+    "price_vnd": 190000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Jack cắm XT30U (đực+cái)",
+    "url": "https://icdayroi.com/jack-cam-xt30u-duc-cai",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Antenna GPS 1575.42Mhz",
+    "url": "https://icdayroi.com/antenna-gps-1575-42mhz",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module GPS BDS ATGM336H",
+    "url": "https://icdayroi.com/module-gps-bds-atgm336h",
+    "price_vnd": 250000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bộ lục giác gập 8 chi tiết",
+    "url": "https://icdayroi.com/bo-luc-giac-gap-8-chi-tiet",
+    "price_vnd": 89000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Khung Xe 1 Tầng 4 Bánh Robot 4WD",
+    "url": "https://dientutuyetnga.com/products/khung-xe-1-tang-4-banh-robot-4wd",
+    "price_vnd": 145000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mô Hình DIY STEM Bộ Lắp Ráp Xe Tăng ZTZ Gỗ",
+    "url": "https://dientutuyetnga.com/products/mo-hinh-diy-stem-bo-lap-rap-xe-tang-ztz-go",
+    "price_vnd": 63000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Khung Xe 2 Tầng 4 Bánh Mecanum 60mm",
+    "url": "https://dientutuyetnga.com/products/khung-xe-2-tang-4-banh-mecanum-60mm",
+    "price_vnd": 410000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Khung Xe Tròn 2 Tầng 2 Bánh Robot",
+    "url": "https://dientutuyetnga.com/products/khung-xe-tron-2-tang-2-banh-robot",
+    "price_vnd": 120000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Khung Xe 2 Tầng 4 Bánh Robot 4WD (màu đen)",
+    "url": "https://dientutuyetnga.com/products/khung-xe-2-tang-4-banh-robot-4wd-mau-den",
+    "price_vnd": 185000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Khung Xe 2 Tầng 4 Bánh Robot 4WD",
+    "url": "https://dientutuyetnga.com/products/khung-xe-2-tang-4-banh-robot-4wd",
+    "price_vnd": 168000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "AP3032KTR-G1 IC tăng áp DC-DC 1.4A SOT-23-6",
+    "url": "https://linhkienthuduc.com/san-pham/ap3032ktr-g1-ic-tang-ap-dc-dc-1-4a-sot-23-6/",
+    "price_vnd": 9500,
+    "stock": 0
+   }
+  ]
+ },
+ "track": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [],
+  "lktd": []
+ },
+ "bánh xe cao su": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Bánh Xe Encoder 200mm Cao Su",
+    "url": "https://www.thegioiic.com/banh-xe-encoder-200mm-cao-su",
+    "price_vnd": 226860,
+    "stock": 40,
+    "desc": "Chu vi: 200mm, D=64mm, lỗ trục 6mm"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe lốp cao su 130mm",
+    "url": "https://icdayroi.com/banh-xe-lop-cao-su-130mm",
+    "price_vnd": 140000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe lốp cao su 42MM",
+    "url": "https://icdayroi.com/banh-xe-lop-cao-su-42mm",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe lốp cao su 45mm",
+    "url": "https://icdayroi.com/banh-xe-lop-cao-su-45mm",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe lốp cao su 48MM",
+    "url": "https://icdayroi.com/banh-xe-lop-cao-su-48mm",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe lốp cao su 40MM",
+    "url": "https://icdayroi.com/banh-xe-lop-cao-su-40mm",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe robot lốp cao su",
+    "url": "https://icdayroi.com/banh-xe-robot-lop-cao-su",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh Xe 65MM",
+    "url": "https://icdayroi.com/banh-xe-65mm",
+    "price_vnd": 32000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe N20",
+    "url": "https://icdayroi.com/banh-xe-n20",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe RC servo 80mm",
+    "url": "https://icdayroi.com/banh-xe-rc-servo-80mm",
+    "price_vnd": 29000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Khung xe robot 4 bánh",
+    "url": "https://icdayroi.com/khung-xe-robot-4-banh",
+    "price_vnd": 199000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe robot V1 màu vàng",
+    "url": "https://icdayroi.com/banh-xe-robot-v1-mau-vang",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe ZJ327 miniQ N20 34MM",
+    "url": "https://icdayroi.com/banh-xe-zj327-miniq-34mm",
+    "price_vnd": 9000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "302A Bánh Xe Cao Su Trục 3mm",
+    "url": "https://dientutuyetnga.com/products/302a-banh-xe-cao-su-truc-3mm",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "182A Bánh Xe Cao Su Trục 2mm",
+    "url": "https://dientutuyetnga.com/products/182a-banh-xe-cao-su-truc-2mm",
+    "price_vnd": 2500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "17.52A Bánh Xe Cao Su Trục 2mm",
+    "url": "https://dientutuyetnga.com/products/17-52a-banh-xe-cao-su-truc-2mm",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Bánh Xe Cao Su Trục 3mm",
+    "url": "https://dientutuyetnga.com/products/banh-xe-cao-su-truc-3mm",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Bánh Xe Cao Su 28mm",
+    "url": "https://dientutuyetnga.com/products/banh-xe-cao-su-28mm",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "523A Bánh Xe Cao Su Trục 3mm",
+    "url": "https://dientutuyetnga.com/products/523a-banh-xe-cao-su-truc-3mm",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "483A Bánh Xe Cao Su Trục 3mm",
+    "url": "https://dientutuyetnga.com/products/483a-banh-xe-cao-su-truc-3mm",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "472A Bánh Xe Cao Su Trục 2.5mm",
+    "url": "https://dientutuyetnga.com/products/472a-banh-xe-cao-su-truc-2-5mm",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "383A Bánh Xe Cao Su Trục 3mm",
+    "url": "https://dientutuyetnga.com/products/383a-banh-xe-cao-su-truc-3mm",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "382A Bánh Xe Cao Su Trục 2mm",
+    "url": "https://dientutuyetnga.com/products/382a-banh-xe-cao-su-truc-2mm",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "262A Bánh Xe Cao Su Trục 2mm",
+    "url": "https://dientutuyetnga.com/products/262a-banh-xe-cao-su-truc-2mm",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "242A Bánh Xe Cao Su Trục 2mm",
+    "url": "https://dientutuyetnga.com/products/242a-banh-xe-cao-su-truc-2mm",
+    "price_vnd": 3800,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "222A Bánh Xe Cao Su Trục 2mm",
+    "url": "https://dientutuyetnga.com/products/222a-banh-xe-cao-su-truc-2mm",
+    "price_vnd": 3500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "202A Bánh Xe Cao Su Trục 2mm",
+    "url": "https://dientutuyetnga.com/products/202a-banh-xe-cao-su-truc-2mm",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "182A Bánh Xe Cao Su Trục 2mm",
+    "url": "https://dientutuyetnga.com/products/182a-banh-xe-cao-su-truc-2mm-1",
+    "price_vnd": 3500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "162A Bánh Xe Cao Su Trục 2mm",
+    "url": "https://dientutuyetnga.com/products/162a-banh-xe-cao-su-truc-2mm",
+    "price_vnd": 3000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "ốc M2": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Đai Ốc M2 Inox 304",
+    "url": "https://www.thegioiic.com/dai-oc-m2-inox-304",
+    "price_vnd": 422,
+    "stock": 7576,
+    "desc": "Dùng cho ốc M2"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đai Ốc Thép M2",
+    "url": "https://www.thegioiic.com/dai-oc-thep-m2",
+    "price_vnd": 388,
+    "stock": 6050,
+    "desc": "Dùng cho ốc M2"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Ốc Lục Giác M2.5 x 10mm DIN912 304",
+    "url": "https://www.thegioiic.com/oc-luc-giac-m2-5-x-10mm-din912-304",
+    "price_vnd": 627,
+    "stock": 4537,
+    "desc": "Ren: M2.5(2.5mm), dài 10mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đai Ốc Cấy, Trụ Đồng M2 Cái-Cái Dài 3mm V2",
+    "url": "https://www.thegioiic.com/dai-oc-cay-tru-dong-m2-cai-cai-dai-3mm-v2",
+    "price_vnd": 467,
+    "stock": 2973,
+    "desc": "Din: 2mm, Dout: 3.5mm, dài: 3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Ron Cao Su Chống Nước Dùng Cho Ốc Siết Cáp PG13.5 M20",
+    "url": "https://www.thegioiic.com/ron-cao-su-chong-nuoc-dung-cho-oc-siet-cap-pg13-5-m20",
+    "price_vnd": 513,
+    "stock": 2000,
+    "desc": "Đường kính trong: 19.2mm, đường kính ngoài: 27.3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Ốc Lục Giác HEX2 M2 x 10mm DIN912",
+    "url": "https://www.thegioiic.com/oc-luc-giac-hex2-m2-x-10mm-din912",
+    "price_vnd": 650,
+    "stock": 1977,
+    "desc": "Ốc M2(2mm) lục giác, dài 10mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Ốc Lục Giác M2 x 6mm DIN912 304",
+    "url": "https://www.thegioiic.com/oc-luc-giac-m2-x-6mm-din912-304",
+    "price_vnd": 410,
+    "stock": 1890,
+    "desc": "Ren: M2(2mm), dài 6mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Ốc Lục Giác HEX2 M2 x 8mm DIN912",
+    "url": "https://www.thegioiic.com/oc-luc-giac-hex2-m2-x-8mm-din912",
+    "price_vnd": 650,
+    "stock": 1880,
+    "desc": "Ốc M2(2mm) lục giác, dài 8mm"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Ốc M2 dài 20MM (gói 10 cái)",
+    "url": "https://icdayroi.com/oc-m2-dai-20mm-goi-10-cai",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Ốc M2 dài 15MM (gói 10 cái)",
+    "url": "https://icdayroi.com/oc-m2-dai-15mm-goi-10-cai",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Ốc M2 dài 12MM (gói 10 cái)",
+    "url": "https://icdayroi.com/oc-m2-dai-12mm-goi-10-cai",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Ốc M2 dài 10MM (gói 10 cái)",
+    "url": "https://icdayroi.com/oc-m2-dai-10mm-goi-10-cai",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Ốc M2 dài 8MM (gói 10 cái)",
+    "url": "https://icdayroi.com/oc-m2-dai-8mm-goi-10-cai",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Ốc M2 dài 5MM (gói 10 cái)",
+    "url": "https://icdayroi.com/oc-m2-dai-5mm-goi-10-cai",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Ốc M2.5 dài 20MM (gói 10 cái)",
+    "url": "https://icdayroi.com/oc-m2-5-dai-20mm-goi-10-cai",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Ốc M2.5 dài 12MM (gói 10 cái)",
+    "url": "https://icdayroi.com/oc-m2-dai-12mm-goi-10-cai-1",
+    "price_vnd": 2500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Ốc M2.5 dài 10MM (gói 10 cái)",
+    "url": "https://icdayroi.com/oc-m2-5-dai-10mm-goi-10-cai",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Ốc M2.5 dài 8MM (gói 10 cái)",
+    "url": "https://icdayroi.com/oc-m2-5-dai-8mm-goi-10-cai",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Ốc M2.5 dài 5MM (gói 10 cái)",
+    "url": "https://icdayroi.com/oc-m2-5-dai-5mm-goi-10-cai",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Tán M2.5 (gói 10 con)",
+    "url": "https://icdayroi.com/tan-m2-5-goi-10-con",
+    "price_vnd": 2000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2x14 Ốc Inox 304 M2 Dài 14mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-m2x16-oc-inox-304-m2-dai-16mm-10pcs",
+    "price_vnd": 3500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5x12 Ốc Inox 304 M2.5 Dài 12mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2-5x12-oc-inox-304-m2-5-dai-12mm-10pcs",
+    "price_vnd": 3300,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5x14 Ốc Inox 304 M2.5 Dài 14mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2-5x14-oc-inox-304-m2-5-dai-14mm-10pcs",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5x30 Ốc Inox 304 M2.5 Dài 30mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-m2-5x22-oc-inox-304-m2-5-dai-22mm-10pcs",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5x22 Ốc Inox 304 M2.5 Dài 22mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2-5x22-oc-inox-304-m2-5-dai-22mm-10pcs",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2x30 Ốc Inox 304 M2 Dài 30mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2x30-oc-inox-304-m2-dai-30mm-10pcs",
+    "price_vnd": 3500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2x16 Ốc Inox 304 M2 Dài 16mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2x16-oc-inox-304-m2-dai-16mm-10pcs",
+    "price_vnd": 3500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2x25 Ốc Inox 304 M2 Dài 25mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2x25-oc-inox-304-m2-dai-25mm-10pcs",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5x8 Ốc Đệm M2.5 Dài 8mm",
+    "url": "https://dientutuyetnga.com/products/m2-5x8-oc-dem-m2-5-dai-8mm",
+    "price_vnd": 650,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5x20 Ốc Inox 304 M2.5 Dài 20mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2-5x20-oc-inox-304-m2-5-dai-20mm-10pcs",
+    "price_vnd": 3700,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5x16 Ốc Inox 304 M2.5 Dài 16mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2-5x16-oc-inox-304-m2-5-dai-16mm-10pcs",
+    "price_vnd": 3500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5x10 Ốc Inox 304 M2.5 Dài 10mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2-5x10-oc-inox-304-m2-5-dai-10mm-10pcs",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5x8 Ốc Inox 304 M2.5 Dài 8mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2-5x8-oc-inox-304-m2-5-dai-8mm-10pcs",
+    "price_vnd": 2500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5x5 Ốc Inox 304 M2.5 Dài 5mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2-5x5-oc-inox-304-m2-5-dai-5mm-10pcs",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2x12 Ốc Inox 304 M2 Dài 12mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2x12-oc-inox-304-m2-dai-12mm-10pcs",
+    "price_vnd": 2700,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2x10 Ốc Inox 304 M2 Dài 10mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2x10-oc-inox-304-m2-dai-10mm-10pcs-1",
+    "price_vnd": 2200,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2x8 Ốc Inox 304 M2 Dài 8mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2x8-oc-inox-304-m2-dai-8mm-10pcs",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2x5 Ốc Inox 304 M2 Dài 5mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2x5-oc-inox-304-m2-dai-5mm-10pcs",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5x12 Ốc Đệm M2.5 Dài 12mm",
+    "url": "https://dientutuyetnga.com/products/m2-5x12-oc-dem-m2-5-dai-12mm",
+    "price_vnd": 850,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5x10 Ốc Đệm M2.5 Dài 10mm",
+    "url": "https://dientutuyetnga.com/products/m2-5x10-oc-dem-m2-5-dai-10mm",
+    "price_vnd": 750,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5x6 Ốc Đệm M2.5 Dài 6mm",
+    "url": "https://dientutuyetnga.com/products/m2-5x6-oc-dem-m2-5-dai-6mm",
+    "price_vnd": 600,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2x8 Ốc Đệm M2 Dài 10mm",
+    "url": "https://dientutuyetnga.com/products/m2x8-oc-dem-m2-dai-10mm",
+    "price_vnd": 800,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2x8 Ốc Đệm M2 Dài 8mm",
+    "url": "https://dientutuyetnga.com/products/m2x8-oc-dem-m2-dai-8mm",
+    "price_vnd": 600,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2x5 Ốc Đệm M2 Dài 5mm",
+    "url": "https://dientutuyetnga.com/products/m2x5-oc-dem-m2-dai-5mm",
+    "price_vnd": 550,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-C3 PocketView LCD 0.96 inch TDM26225",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-c3-pocketview-lcd-0-96-inch-tdm26225/",
+    "price_vnd": 125000,
+    "stock": 1
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đơn 2.54mm 22 Chân 1 Hàng Cao 11.2mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-don-2-54mm-22-chan-1-hang-cao-11-2mm-xuyen-lo/",
+    "price_vnd": 2000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Tụ hóa 220uF 35V D8xL12mm 2000hrs@105℃",
+    "url": "https://linhkienthuduc.com/san-pham/tu-hoa-220uf-35v-d8xl12mm-2000hrs105%e2%84%83/",
+    "price_vnd": 2000,
+    "stock": 373
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "MOSFET WPM2341A  20V 4.1A  SOT-23 dán kênh P",
+    "url": "https://linhkienthuduc.com/san-pham/mosfet-wpm2341a-20v-4-1a-sot-23-dan-kenh-p/",
+    "price_vnd": 6000,
+    "stock": 100
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Tụ Ceramic 22uF ±20% 25V  X5R 1206",
+    "url": "https://linhkienthuduc.com/san-pham/tu-ceramic-22uf-%c2%b120-25v-x5r-1206/",
+    "price_vnd": 3000,
+    "stock": 1976
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LM2596S Mạch Ổn Áp 5V 3A",
+    "url": "https://linhkienthuduc.com/san-pham/mach-on-ap-5v-3a-lm2596s/",
+    "price_vnd": 18000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cảm Biến Độ Ẩm, Nhiệt Độ DHT21 AM2301",
+    "url": "https://linhkienthuduc.com/san-pham/cam-bien-do-am-nhiet-do-dht21/",
+    "price_vnd": 75000,
+    "stock": 314
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-C3 PocketView LCD 1.44 inch TDM2517",
+    "url": "https://linhkienthuduc.com/san-pham/lcd_esp32c3-tdm2517/",
+    "price_vnd": 135000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "TPS62A02APDDCR IC Buck DC DC 5.5V 2A SOT236",
+    "url": "https://linhkienthuduc.com/san-pham/tps62a02apddcr-ic-buck-dc-dc-5-5v-2a-sot236/",
+    "price_vnd": 5000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Module đo công suất thay thế PZEM-004T",
+    "url": "https://linhkienthuduc.com/san-pham/module-do-cong-suat-thay-the-pzem-004t/",
+    "price_vnd": 153000,
+    "stock": 1
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "USB HUB 7 Cổng V2 TDM2603",
+    "url": "https://linhkienthuduc.com/san-pham/usb-hub-7-cong-v2-tdm2603/",
+    "price_vnd": 90000,
+    "stock": 17
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "USB HUB 4 cổng V2 TDM2602",
+    "url": "https://linhkienthuduc.com/san-pham/usb-hub-4-cong-v2-tdm2602/",
+    "price_vnd": 70000,
+    "stock": 14
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "USB HUB 16 Cổng V2 TDM2604",
+    "url": "https://linhkienthuduc.com/san-pham/tdm2604-usb-hub-16-cong-v2/",
+    "price_vnd": 180000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "MSPM0G3507SPTR Vi điều khiển MCU LQFP 48",
+    "url": "https://linhkienthuduc.com/san-pham/mspm0g3507sptr-vi-dieu-khien-mcu-lqfp-48/",
+    "price_vnd": 39000,
+    "stock": 17
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "MP1584EN Mạch Giảm Áp Buck 3A 3V3 (Không điều chỉnh áp được)",
+    "url": "https://linhkienthuduc.com/san-pham/mp1584en-mach-giam-ap-buck-3a-3v3-khong-dieu-chinh-ap-duoc/",
+    "price_vnd": 11500,
+    "stock": 29
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "2EDG-5.08-2P PCB TERMINAL BLOCK Plug in Cong 5.08mm 2P Đen",
+    "url": "https://linhkienthuduc.com/san-pham/2edgk-5-08-02p-pcb-terminal-block-cong-5-08mm-2p-duccai-den/",
+    "price_vnd": 2500,
+    "stock": 50
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Dây cắm đực cho 5557 MX3MM 2P thay molex 43650",
+    "url": "https://linhkienthuduc.com/san-pham/day-cam-duc-cho-5557-mx3mm-2p-thay-molex-43650/",
+    "price_vnd": 4000,
+    "stock": 98
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện trở cắm 22 Ohm 1/4W",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-cam-22-ohm-1-4w/",
+    "price_vnd": 400,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Loa 8 Ohm 2W 20×30 chống nước",
+    "url": "https://linhkienthuduc.com/san-pham/loa-8-ohm-2w-20x30-chong-nuoc/",
+    "price_vnd": 15000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "USB UART CH343 tốc độ cao 6Mbps thay thế CP2102",
+    "url": "https://linhkienthuduc.com/san-pham/usb-uart-ch343-toc-do-cao-6mbps/",
+    "price_vnd": 75000,
+    "stock": 1
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Ferrite Beads 250mΩ ±25% 120Ω-100MHz 0402 CBW100505U121T",
+    "url": "https://linhkienthuduc.com/san-pham/ferrite-beads-250m%cf%89-%c2%b125-120%cf%89-100mhz-0402-cbw100505u121t/",
+    "price_vnd": 200,
+    "stock": 850
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Camera OV2640 dài 2cm (20mm)",
+    "url": "https://linhkienthuduc.com/san-pham/camera-ov2640-dai-20cm-2/",
+    "price_vnd": 88000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "USB 4G USB DONGLE LTE CAT1 V2",
+    "url": "https://linhkienthuduc.com/san-pham/usb-dongle-4g-lte-cat1-v2/",
+    "price_vnd": 189000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cuộn Cảm 2nH 0402",
+    "url": "https://linhkienthuduc.com/san-pham/cuon-cam-2nh-0402/",
+    "price_vnd": 500,
+    "stock": 0
+   }
+  ]
+ },
+ "trụ đồng M2": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Trụ Đồng M2 Đực-Cái Dài 5mm",
+    "url": "https://www.thegioiic.com/tru-dong-m2-duc-cai-dai-5mm",
+    "price_vnd": 855,
+    "stock": 4323,
+    "desc": "Chiều dài tổng: 8mm, ren: M2 (2mm), ren dài: 3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đai Ốc Cấy, Trụ Đồng M2 Cái-Cái Dài 3mm V2",
+    "url": "https://www.thegioiic.com/dai-oc-cay-tru-dong-m2-cai-cai-dai-3mm-v2",
+    "price_vnd": 467,
+    "stock": 2973,
+    "desc": "Din: 2mm, Dout: 3.5mm, dài: 3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Trụ Đồng M2 Cái-Cái Dài 5mm",
+    "url": "https://www.thegioiic.com/tru-dong-m2-cai-cai-dai-5mm",
+    "price_vnd": 798,
+    "stock": 2460,
+    "desc": "Dài: 5mm, ren: 2mm, đường kính ngoài: 3.2mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Trụ Đồng M2 Cái-Cái Dài 8mm",
+    "url": "https://www.thegioiic.com/tru-dong-m2-cai-cai-dai-8mm",
+    "price_vnd": 855,
+    "stock": 1953,
+    "desc": "Dài: 8mm, ren: 2mm, đường kính ngoài: 3.2mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đai Ốc Cấy, Trụ Đồng M2 Cái-Cái Dài 8mm V1",
+    "url": "https://www.thegioiic.com/dai-oc-cay-tru-dong-m2-cai-cai-dai-8mm-v1",
+    "price_vnd": 2850,
+    "stock": 1570,
+    "desc": "Din: 2mm, Dout: 3.5mm, dài: 8mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đai Ốc Cấy, Trụ Đồng M2 Cái-Cái Dài 6mm V2",
+    "url": "https://www.thegioiic.com/dai-oc-cay-tru-dong-m2-cai-cai-dai-6mm-v2",
+    "price_vnd": 627,
+    "stock": 1411,
+    "desc": "Din: 2mm, Dout: 3.5mm, dài: 6mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Trụ Đồng M2 Đực-Cái Dài 6mm",
+    "url": "https://www.thegioiic.com/tru-dong-m2-duc-cai-dai-6mm",
+    "price_vnd": 855,
+    "stock": 1390,
+    "desc": "Chiều dài tổng: 9mm, ren: M2 (2mm), ren dài: 3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Trụ Đồng M2 Cái-Cái Dài 16mm",
+    "url": "https://www.thegioiic.com/tru-dong-m2-cai-cai-dai-16mm",
+    "price_vnd": 1482,
+    "stock": 1288,
+    "desc": "Dài: 16mm, ren: 2mm, đường kính ngoài: 3.2mm"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5 Trụ Đồng Cái Cái 8mm V2",
+    "url": "https://dientutuyetnga.com/products/m2-5-tru-dong-cai-cai-8mm-v2",
+    "price_vnd": 700,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2.5 Trụ Đồng Cái Cái 10mm V2",
+    "url": "https://dientutuyetnga.com/products/m2-5-tru-dong-cai-cai-10mm-v2",
+    "price_vnd": 750,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2 Trụ Đồng Cái Cái 8mm V2",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-m2-tru-dong-cai-cai-6mm-v2",
+    "price_vnd": 600,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2 Trụ Đồng Cái Cái 6mm V2",
+    "url": "https://dientutuyetnga.com/products/m2-tru-dong-cai-cai-6mm-v2",
+    "price_vnd": 600,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2 Trụ Đồng Cái Cái 12mm V2",
+    "url": "https://dientutuyetnga.com/products/m2-tru-dong-cai-cai-12mm-v2",
+    "price_vnd": 750,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2 Trụ Đồng Cái Cái 10mm V2",
+    "url": "https://dientutuyetnga.com/products/m2-tru-dong-cai-cai-10mm-v2",
+    "price_vnd": 650,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "đai ốc cấy nhiệt": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [],
+  "lktd": []
+ },
+ "loa 1W": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "SPK-204 Loa 8 Ohm 1W 20mm",
+    "url": "https://www.thegioiic.com/spk-204-loa-8-ohm-1w-20mm",
+    "price_vnd": 6840,
+    "stock": 354,
+    "desc": "Kích thước: 20x4mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 8 Ohm 1W 24x15mm",
+    "url": "https://www.thegioiic.com/loa-8-ohm-1w-24x15mm",
+    "price_vnd": 14700,
+    "stock": 86,
+    "desc": "Kích thước: 24x15mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "XHXDZ-3013 Loa Khóa Vân Tay 8 Ohm 1W",
+    "url": "https://www.thegioiic.com/xhxdz-3013-loa-khoa-van-tay-8-ohm-1w",
+    "price_vnd": 15000,
+    "stock": 0,
+    "desc": "Điện áp: 5VDC"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Mini 20mm 8R 1W Dây Nối 1.25mm",
+    "url": "https://dientutuyetnga.com/products/loa-mini-20mm-8r-1w-day-noi-1-25mm",
+    "price_vnd": 13000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Mini 18mm 8R 1W Dây Nối 1.25mm",
+    "url": "https://dientutuyetnga.com/products/loa-mini-18mm-8r-1w-day-noi-1-25mm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Mini 15mm 8R 1W Dây Nối 1.25mm",
+    "url": "https://dientutuyetnga.com/products/loa-mini-15mm-8r-1w-day-noi-1-25mm",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "2014 Loa 8R 1W 88dB",
+    "url": "https://dientutuyetnga.com/products/2014-loa-8r-1w-88db",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "2030 Loa 8R 1W 88dB",
+    "url": "https://dientutuyetnga.com/products/2030-loa-8r-1w-88db",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "1510 Loa 8R 1W 88dB",
+    "url": "https://dientutuyetnga.com/products/1510-loa-8r-1w-88db",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "1712 Loa 8R 1W 88dB",
+    "url": "https://dientutuyetnga.com/products/1712-loa-8r-1w-88db",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 8R 1W 20mm 94dB",
+    "url": "https://dientutuyetnga.com/products/loa-8r-1w-20mm-94db",
+    "price_vnd": 7500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 4R 1W 15mm",
+    "url": "https://dientutuyetnga.com/products/loa-4r-1w-15mm",
+    "price_vnd": 8500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 8R 1W 13mm 88dB",
+    "url": "https://dientutuyetnga.com/products/loa-8r-1w-13mm-88db",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Mini Oval 16×35mm 8R 2W",
+    "url": "https://dientutuyetnga.com/products/loa-mini-oval-16-35mm-8r-2w",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R (Đường kính 36mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-duong-kinh-36mm",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 2W 8R",
+    "url": "https://dientutuyetnga.com/products/loa-2w-8r",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 8R 84dB",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-loa-3w-4r-82db",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R 82dB",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-82db",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 8R 1W 15mm 88dB",
+    "url": "https://dientutuyetnga.com/products/loa-8r-1w-15mm-88db",
+    "price_vnd": 6500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 8R 1W 25mm 94dB",
+    "url": "https://dientutuyetnga.com/products/loa-8r-1w-25mm-94db",
+    "price_vnd": 8500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 8R 1W 16mm 88dB",
+    "url": "https://dientutuyetnga.com/products/loa-8r-1w-16mm-88db",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 8R 1W 18mm 94dB",
+    "url": "https://dientutuyetnga.com/products/loa-8r-1w-18mm-94db",
+    "price_vnd": 5500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Vuông Xanh (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-vuong-xanh-size-52mm",
+    "price_vnd": 38000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Vuông Đỏ (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-vuong-do-size-52mm",
+    "price_vnd": 38000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Tròn (size 52mm) V2",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-tron-size-52mm-v2",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 8R 1W 40mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-8r-1w-40mm",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Tròn (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-tron-size-52mm",
+    "price_vnd": 27000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Loa Oval 8 Ohm 1W",
+    "url": "https://linhkienthuduc.com/san-pham/loa-oval-8-ohm-1w/",
+    "price_vnd": 13000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LOA 8 Ohm 1W 16mm",
+    "url": "https://linhkienthuduc.com/san-pham/loa-8-ohm-1w-16mm/",
+    "price_vnd": 12000,
+    "stock": 0
+   }
+  ]
+ },
+ "loa 2W": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Loa 4 Ohm 2W 28mm Nối XH2.54 2 Chân Dài 12cm",
+    "url": "https://www.thegioiic.com/loa-4-ohm-2w-28mm-noi-xh2-54-2-chan-dai-12cm",
+    "price_vnd": 21546,
+    "stock": 88,
+    "desc": "Kích thước: 28x28x10mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 8 Ohm 2W 35x25mm Nối PH2.0mm 2 Chân Dài 15cm",
+    "url": "https://www.thegioiic.com/loa-8-ohm-2w-35x25mm-noi-ph2-0mm-2-chan-dai-15cm",
+    "price_vnd": 19152,
+    "stock": 66,
+    "desc": "Kích thước: 35x25x6.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 4 Ohm 2W 50mm",
+    "url": "https://www.thegioiic.com/loa-4-ohm-2w-50mm",
+    "price_vnd": 17670,
+    "stock": 0,
+    "desc": "Kích thước: 50x7.8mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 8 Ohm 2W 37x18mm Nối PH2.0mm 2 Chân Dài 50cm",
+    "url": "https://www.thegioiic.com/loa-8-ohm-2w-37x18mm-noi-ph2-0mm-2-chan-dai-50cm",
+    "price_vnd": 18000,
+    "stock": 0,
+    "desc": "PH2.0 2P, dây dài 500mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 8 Ohm 2W 53x18mm Nối PH2.0mm 2 Chân Dài 50cm",
+    "url": "https://www.thegioiic.com/loa-8-ohm-2w-53x18mm-noi-ph2-0mm-2-chan-dai-50cm",
+    "price_vnd": 24000,
+    "stock": 0,
+    "desc": "PH2.0 2P, dây dài 500mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 8 Ohm 2W 64x23mm Nối PH2.0mm 2 Chân Dài 50cm",
+    "url": "https://www.thegioiic.com/loa-8-ohm-2w-64x23mm-noi-ph2-0mm-2-chan-dai-50cm",
+    "price_vnd": 25000,
+    "stock": 0,
+    "desc": "PH2.0 2P, dây dài 500mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 4 Ohm 2W 28mm Nối PH1.25 2 Chân Dài 12cm ",
+    "url": "https://www.thegioiic.com/loa-4-ohm-2w-28mm-noi-ph1-25-2-chan-dai-12cm",
+    "price_vnd": 16000,
+    "stock": 0,
+    "desc": "Kích thước: 28x28x10mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 4 Ohm 2W 28mm Nối PH2.0 2 Chân Dài 12cm",
+    "url": "https://www.thegioiic.com/loa-4-ohm-2w-28mm-noi-ph2-0-2-chan-dai-12cm",
+    "price_vnd": 18000,
+    "stock": 0,
+    "desc": "Kích thước: 28x28x10mm"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Mạch phát âm thanh MP3 JQ6500",
+    "url": "https://icdayroi.com/mach-phat-am-thanh-mp3-jq6500",
+    "price_vnd": 79000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch phun sương siêu âm 108KHz 5V Type-C",
+    "url": "https://icdayroi.com/mach-phun-suong-sieu-am-108khz-5v-type-c",
+    "price_vnd": 29000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Mini Oval 16×35mm 8R 2W",
+    "url": "https://dientutuyetnga.com/products/loa-mini-oval-16-35mm-8r-2w",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R (Đường kính 36mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-duong-kinh-36mm",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 2W 8R",
+    "url": "https://dientutuyetnga.com/products/loa-2w-8r",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 8R 84dB",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-loa-3w-4r-82db",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R 82dB",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-82db",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 8R 2W 28mm 87dB",
+    "url": "https://dientutuyetnga.com/products/loa-8r-2w-28mm-87db",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Vuông Xanh (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-vuong-xanh-size-52mm",
+    "price_vnd": 38000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Vuông Đỏ (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-vuong-do-size-52mm",
+    "price_vnd": 38000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Tròn (size 52mm) V2",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-tron-size-52mm-v2",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Tròn (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-tron-size-52mm",
+    "price_vnd": 27000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Tròn (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-tron-size-52mm",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Vuông (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-vuong-size-52mm",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 2W 8R (loa trắng)",
+    "url": "https://dientutuyetnga.com/products/loa-2w-8r-loa-trang",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R (loa trắng)",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-loa-3w-4r-loa-den",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 62mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-cai-cuoi",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 78mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-2",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 2 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-70mm-1",
+    "price_vnd": 45000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-1",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 100mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm",
+    "price_vnd": 43000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 1 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-1-tang-xxmm",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 2 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-xxmm",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 2 Tầng 96mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-96mm",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 2 Tầng 100mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-100mm",
+    "price_vnd": 60000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-70mm",
+    "price_vnd": 50000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XH 2mm 4 Chân Thẳng Xuyên Lỗ A200E1L1-2W4P11 JXTCONN",
+    "url": "https://linhkienthuduc.com/san-pham/dau-hx-xh2-54-2pzz-chan-thang-xuyen-lo-hanxia/",
+    "price_vnd": 900,
+    "stock": 2999
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Loa 8 Ohm 2W 20×30 chống nước",
+    "url": "https://linhkienthuduc.com/san-pham/loa-8-ohm-2w-20x30-chong-nuoc/",
+    "price_vnd": 15000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LOA 8 Ohm 2W 40mm",
+    "url": "https://linhkienthuduc.com/san-pham/loa-8-ohm-2w-40mm/",
+    "price_vnd": 8900,
+    "stock": 0
+   }
+  ]
+ },
+ "loa 28mm": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "KF128-2-V Domino 2 Chân Thẳng 5mm 300V 10A Hàn PCB Loại Tốt",
+    "url": "https://www.thegioiic.com/kf128-2-v-domino-2-chan-thang-5mm-300v-10a-han-pcb-loai-tot",
+    "price_vnd": 2850,
+    "stock": 11648,
+    "desc": "300V 10A, Đồng thau"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "KF128-3-V Domino 3 Chân Thẳng 5mm 300V 10A Hàn PCB Loại Tốt",
+    "url": "https://www.thegioiic.com/kf128-3-v-domino-3-chan-thang-5mm-300v-10a-han-pcb-loai-tot",
+    "price_vnd": 3420,
+    "stock": 8257,
+    "desc": "300V 10A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 4 Ohm 3W 28x31mm Nối PH2.0 2 Chân Dài 10cm",
+    "url": "https://www.thegioiic.com/loa-4-ohm-3w-28x31mm-noi-ph2-0-2-chan-dai-10cm",
+    "price_vnd": 39000,
+    "stock": 93,
+    "desc": "Kích thước: 28x31x15mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 4 Ohm 2W 28mm Nối XH2.54 2 Chân Dài 12cm",
+    "url": "https://www.thegioiic.com/loa-4-ohm-2w-28mm-noi-xh2-54-2-chan-dai-12cm",
+    "price_vnd": 21546,
+    "stock": 88,
+    "desc": "Kích thước: 28x28x10mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa Điện Thoại Di Động 40x28mm",
+    "url": "https://www.thegioiic.com/loa-dien-thoai-di-dong-40x28mm",
+    "price_vnd": 21660,
+    "stock": 50,
+    "desc": "Dài: 40mm, rộng: 28mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Màng Cộng Hưởng, Loa Bass Thụ Động 28x45mm",
+    "url": "https://www.thegioiic.com/mang-cong-huong-loa-bass-thu-dong-28x45mm",
+    "price_vnd": 15960,
+    "stock": 0,
+    "desc": "Kích thước: 28x45mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 8 Ohm 3W 28x31mm Nối PH2.0 2 Chân Dài 10cm",
+    "url": "https://www.thegioiic.com/loa-8-ohm-3w-28x31mm-noi-ph2-0-2-chan-dai-10cm",
+    "price_vnd": 38000,
+    "stock": 0,
+    "desc": "Kích thước: 28x31x15mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 4 Ohm 3W 28x31mm Nối PH1.25 2 Chân Dài 10cm",
+    "url": "https://www.thegioiic.com/loa-4-ohm-3w-28x31mm-noi-ph1-25-2-chan-dai-10cm",
+    "price_vnd": 33000,
+    "stock": 0,
+    "desc": "Kích thước: 28x31x15mm"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "2828 Loa 4R 3W 28mm",
+    "url": "https://dientutuyetnga.com/products/2828-loa-4r-3w-28mm",
+    "price_vnd": 27000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "2831 Loa 4R 3W 28mm Dây Dupont Cái",
+    "url": "https://dientutuyetnga.com/products/2831-loa-4r-3w-28mm-day-dupont-cai",
+    "price_vnd": 29000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Mini Oval 16×35mm 8R 2W",
+    "url": "https://dientutuyetnga.com/products/loa-mini-oval-16-35mm-8r-2w",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R (Đường kính 36mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-duong-kinh-36mm",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 2W 8R",
+    "url": "https://dientutuyetnga.com/products/loa-2w-8r",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 8R 84dB",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-loa-3w-4r-82db",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R 82dB",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-82db",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "2831 Loa 8R 3W 28mm",
+    "url": "https://dientutuyetnga.com/products/2831-loa-8r-3w-28mm",
+    "price_vnd": 28500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "2831 Loa 4R 3W 28mm",
+    "url": "https://dientutuyetnga.com/products/2831-loa-4r-3w-28mm",
+    "price_vnd": 28500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 8R 2W 28mm 87dB",
+    "url": "https://dientutuyetnga.com/products/loa-8r-2w-28mm-87db",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Vuông Xanh (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-vuong-xanh-size-52mm",
+    "price_vnd": 38000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Vuông Đỏ (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-vuong-do-size-52mm",
+    "price_vnd": 38000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Tròn (size 52mm) V2",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-tron-size-52mm-v2",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Tròn (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-tron-size-52mm",
+    "price_vnd": 27000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Tròn (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-tron-size-52mm",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Vuông (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-vuong-size-52mm",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 2W 8R (loa trắng)",
+    "url": "https://dientutuyetnga.com/products/loa-2w-8r-loa-trang",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R (loa trắng)",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-loa-3w-4r-loa-den",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 62mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-cai-cuoi",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 78mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-2",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 2 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-70mm-1",
+    "price_vnd": 45000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-1",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 100mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm",
+    "price_vnd": 43000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 1 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-1-tang-xxmm",
+    "price_vnd": 40000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "loa 20mm": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Loa Gốm, Loa Thạch Anh 20mm",
+    "url": "https://www.thegioiic.com/loa-gom-loa-thach-anh-20mm",
+    "price_vnd": 1710,
+    "stock": 545,
+    "desc": "Tần số: 4KHz, 300Ω Max, 15,000pF ±30%"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "SPK-204 Loa 8 Ohm 1W 20mm",
+    "url": "https://www.thegioiic.com/spk-204-loa-8-ohm-1w-20mm",
+    "price_vnd": 6840,
+    "stock": 354,
+    "desc": "Kích thước: 20x4mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "XD8-1 LED Đỏ Vỏ Kim Loại 8mm 220VAC",
+    "url": "https://www.thegioiic.com/xd8-1-led-do-vo-kim-loai-8mm-220vac",
+    "price_vnd": 9690,
+    "stock": 207,
+    "desc": "P/N: R-8-220V, nguồn: 220VAC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa Gốm, Loa Thạch Anh 20mm Nối Dây",
+    "url": "https://www.thegioiic.com/loa-gom-loa-thach-anh-20mm-noi-day",
+    "price_vnd": 2280,
+    "stock": 173,
+    "desc": "Tần số: 4KHz, 300Ω Max, 15,000pF ±30%"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Động Cơ Giảm Tốc TT 3-6VDC Trục Kim Loại 200 rpm, Trục 5.4mm",
+    "url": "https://www.thegioiic.com/dong-co-giam-toc-tt-3-6vdc-truc-kim-loai-200-rpm-truc-5-4mm",
+    "price_vnd": 51300,
+    "stock": 99,
+    "desc": "Kích thước: 63x22x19mm, Tỉ số truyền 1:90"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "XD8-1 LED Trắng Vỏ Kim Loại 8mm 220VAC",
+    "url": "https://www.thegioiic.com/xd8-1-led-trang-vo-kim-loai-8mm-220vac",
+    "price_vnd": 9690,
+    "stock": 94,
+    "desc": "P/N: R-8-220V, nguồn: 220VAC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "XD8-1 LED Xanh Dương Vỏ Kim Loại 8mm 220VAC",
+    "url": "https://www.thegioiic.com/xd8-1-led-xanh-duong-vo-kim-loai-8mm-220vac",
+    "price_vnd": 9690,
+    "stock": 89,
+    "desc": "P/N: R-8-220V, nguồn: 220VAC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa Điện Thoại Di Động 30x20mm",
+    "url": "https://www.thegioiic.com/loa-dien-thoai-di-dong-30x20mm",
+    "price_vnd": 11400,
+    "stock": 63,
+    "desc": "Dài: 30mm, rộng: 20mm"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Loa gốm 20mm",
+    "url": "https://icdayroi.com/loa-gom-20mm",
+    "price_vnd": 2500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch phun sương siêu âm 108KHz 5V Type-C",
+    "url": "https://icdayroi.com/mach-phun-suong-sieu-am-108khz-5v-type-c",
+    "price_vnd": 29000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch khuếch đại âm thanh XH-M145 IC Yamaha",
+    "url": "https://icdayroi.com/ma-ch-khue-ch-da-i-am-thanh-xh-m145-ic-yamaha",
+    "price_vnd": 65000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Mini 20mm 8R 1W Dây Nối 1.25mm",
+    "url": "https://dientutuyetnga.com/products/loa-mini-20mm-8r-1w-day-noi-1-25mm",
+    "price_vnd": 13000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 8R 1W 20mm 94dB",
+    "url": "https://dientutuyetnga.com/products/loa-8r-1w-20mm-94db",
+    "price_vnd": 7500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Mini Oval 16×35mm 8R 2W",
+    "url": "https://dientutuyetnga.com/products/loa-mini-oval-16-35mm-8r-2w",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Bộ Lưỡi Cắt Kim Loại 20mm (10 Lưỡi + 2 Chuôi Gắn)",
+    "url": "https://dientutuyetnga.com/products/bo-luoi-cat-kim-loai-20mm-10-luoi-2-chuoi-gan",
+    "price_vnd": 60000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R (Đường kính 36mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-duong-kinh-36mm",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 2W 8R",
+    "url": "https://dientutuyetnga.com/products/loa-2w-8r",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 8R 84dB",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-loa-3w-4r-82db",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R 82dB",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-82db",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Thạch Anh 20mm Dây Dài 60mm",
+    "url": "https://dientutuyetnga.com/products/loa-thach-anh-20mm-day-dai-60mm",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Vuông Xanh (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-vuong-xanh-size-52mm",
+    "price_vnd": 38000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Vuông Đỏ (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-vuong-do-size-52mm",
+    "price_vnd": 38000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Tròn (size 52mm) V2",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-tron-size-52mm-v2",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Tròn (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-tron-size-52mm",
+    "price_vnd": 27000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Tròn (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-tron-size-52mm",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Vuông (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-vuong-size-52mm",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 2W 8R (loa trắng)",
+    "url": "https://dientutuyetnga.com/products/loa-2w-8r-loa-trang",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R (loa trắng)",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-loa-3w-4r-loa-den",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 62mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-cai-cuoi",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 78mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-2",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 2 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-70mm-1",
+    "price_vnd": 45000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-1",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 100mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm",
+    "price_vnd": 43000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 1 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-1-tang-xxmm",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 2 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-xxmm",
+    "price_vnd": 40000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Loa Thạch Anh 20mm",
+    "url": "https://linhkienthuduc.com/san-pham/loa-thach-anh-20mm/",
+    "price_vnd": 3300,
+    "stock": 30
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LOA 8 Ohm 0.5W 20mm",
+    "url": "https://linhkienthuduc.com/san-pham/loa-8-ohm-0-5w-20mm/",
+    "price_vnd": 9000,
+    "stock": 0
+   }
+  ]
+ }
+}

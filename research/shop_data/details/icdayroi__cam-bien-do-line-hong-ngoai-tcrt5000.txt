@@ -1,0 +1,13 @@
+URL: https://icdayroi.com/cam-bien-do-line-hong-ngoai-tcrt5000
+TITLE: None
+PRICE_VND: 4000
+STOCK: numstock: Còn hàng
+MM_TOKENS: []
+---
+Cảm biến dò line hồng ngoại TCRT5000 làm việc dựa trên nguyên lý cảm biến hồng ngoại. Khi ánh sáng hồng ngoại từ LED hồng ngoại phát ra nếu có vật phản xạ hồng ngoại thì LED thu hồng ngoại sẽ hoạt động.
+Để có độ chính xác hơn trong quá trình cảm biến hoạt động ta cần kết hợp với opamp hoặc bộ chuyển đổi ADC.
+Thông số kỹ thuật:
+TCRT5000 gồm LED phát và LED thu hồng ngoại
+• Nguồn cung cấp: 5V.
+• Dòng điện tiêu thụ: <10mA.
+• Dải nhiệt độ hoạt động: 0 ~ 50 độ C.

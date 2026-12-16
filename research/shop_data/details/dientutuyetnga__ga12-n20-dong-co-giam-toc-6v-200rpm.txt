@@ -1,0 +1,17 @@
+URL: https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-200rpm
+TITLE: GA12-N20 Động Cơ Giảm Tốc 6V 200rpm
+PRICE_VND: 65000
+STOCK: {'available': True, 'inventory_quantity': 1}
+MM_TOKENS: []
+---
+DC:6V trục 3mm
+####
+Động cơ giảm tốc GA12-N20 6V 200rmp
+có kích thước nhỏ gọn, bánh răng kim loại có độ bền cao, chạy êm.
+Ứng dụng
+: chế tạo các loại xe robot,robot thông minh , xe mô hình...
+Thông số kỹ thuật
+GA12-N20
+:
+Điện áp hoạt động : 6VDC
+Tốc độ không tải : 200rmp

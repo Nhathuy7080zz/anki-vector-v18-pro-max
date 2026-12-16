@@ -1,0 +1,24 @@
+URL: https://icdayroi.com/servo-sg90
+TITLE: None
+PRICE_VND: 35000
+STOCK: numstock: Còn hàng
+MM_TOKENS: ['22.2 \xa0x \xa011.8 \xa0x \xa032 \xa0mm']
+---
+MÔ TẢ SẢN PHẨM
+- Động cơ servo SG90 có thể xoay 180o
+- Chủng loại : Động cơ servo SG90
+- Kích thước : 22.2  x  11.8  x  32  mm
+- Điện áp hoạt động : 5V
+ỨNG DỤNG
+- Công dụng chính của động cơ servo là đạt được góc quay chính xác trong khoảng từ 90o – 180o. Việc điều khiển này có thể ứng dụng để lái robot, di chuyển các tay máy lên xuống, quay một cảm biến để quét khắp phòng…
+THÔNG SỐ KỸ THUẬT
+- Khối lượng : 9g
+- Kích thước: 22.2x11.8.32 mm
+- Momen xoắn: 1.8kg/cm
+- Tốc độ hoạt động: 60 độ trong 0.1 giây
+- Điện áp hoạt động: 4.8V(~5V)
+- Nhiệt độ hoạt động: 0 ºC – 55 ºC
+- Kết nối dây màu đỏ với 5V, dây màu nâu với mass, dây màu cam với chân phát xung của vi điều khiển. Ở chân xung cấp một xung từ 1ms-2ms theo để điều khiển góc quay theo ý muốn.
+VIDEO HƯỚNG DẪN
+DOWNLOAD
+Datasheet Servo SG90

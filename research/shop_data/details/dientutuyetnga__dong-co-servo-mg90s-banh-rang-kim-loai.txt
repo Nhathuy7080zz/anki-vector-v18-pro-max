@@ -1,0 +1,22 @@
+URL: https://dientutuyetnga.com/products/dong-co-servo-mg90s-banh-rang-kim-loai
+TITLE: Động Cơ Servo MG90S Bánh Răng Kim Loại
+PRICE_VND: 58000
+STOCK: {'available': True, 'inventory_quantity': -656}
+MM_TOKENS: ['22.8x12.2x28.5mm']
+---
+Trục và bánh răng kim loại
+####
+Động cơ servo MG90S
+là phiên bản nâng cấp của SG90 có bánh răng làm từ kim loại cho lực kéo và độ mạnh được cải thiện.MG90s tích hợp sẵn driver dễ dàng điều khiển góc quay bằng phương pháp độ rung xung PWM.Ứng dụng máy bay mô hình,điều khiển từ xa.
+Thông số kỹ thuật MG90S:
+Điện áp hoạt động : 4.8~6.6VDC
+Lực kéo : 2kg/cm cho 4.8VDC
+Tốc độ : 0.11s cho 4.8VDC
+Góc quay :0~180 độ
+Nhiệt độ : 0~55 độ
+Kích thước :22.8x12.2x28.5mm
+Trọng lượng : 13.5g
+Cách nối dây:
+Đỏ : dương +
+Nâu : âm -
+Vàng : tín hiệu

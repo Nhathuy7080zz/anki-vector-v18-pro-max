@@ -1,0 +1,474 @@
+{
+ "tolerance_mm3": 0.001,
+ "geometry": {
+  "n_parts": 169,
+  "bad": []
+ },
+ "envelope": {
+  "body_volume_outside_envelope_mm3": 0.0
+ },
+ "static": {
+  "pose": {
+   "tilt_deg": 0.0,
+   "lift_deg": 0.0
+  },
+  "pairs_tested": 547,
+  "clashes": []
+ },
+ "head_tilt_sweep": [
+  {
+   "tilt_deg": -22.0,
+   "clashes": [],
+   "pairs": 14,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": -19.522,
+   "clashes": [],
+   "pairs": 14,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": -17.043,
+   "clashes": [],
+   "pairs": 14,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": -14.565,
+   "clashes": [],
+   "pairs": 13,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": -12.087,
+   "clashes": [],
+   "pairs": 13,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": -9.609,
+   "clashes": [],
+   "pairs": 13,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": -7.13,
+   "clashes": [],
+   "pairs": 13,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": -4.652,
+   "clashes": [],
+   "pairs": 13,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": -2.174,
+   "clashes": [],
+   "pairs": 13,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 0.304,
+   "clashes": [],
+   "pairs": 13,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 2.783,
+   "clashes": [],
+   "pairs": 13,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 5.261,
+   "clashes": [],
+   "pairs": 13,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 7.739,
+   "clashes": [],
+   "pairs": 13,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 10.217,
+   "clashes": [],
+   "pairs": 14,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 12.696,
+   "clashes": [],
+   "pairs": 15,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 15.174,
+   "clashes": [],
+   "pairs": 15,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 17.652,
+   "clashes": [],
+   "pairs": 15,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 20.13,
+   "clashes": [],
+   "pairs": 15,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 22.609,
+   "clashes": [],
+   "pairs": 15,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 25.087,
+   "clashes": [],
+   "pairs": 16,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 27.565,
+   "clashes": [],
+   "pairs": 16,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 30.043,
+   "clashes": [],
+   "pairs": 16,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 32.522,
+   "clashes": [],
+   "pairs": 16,
+   "head_to_body_min_mm": 0.5
+  },
+  {
+   "tilt_deg": 35.0,
+   "clashes": [],
+   "pairs": 16,
+   "head_to_body_min_mm": 0.5
+  }
+ ],
+ "lift_sweep": [
+  {
+   "lift_deg": 0.0,
+   "clashes": [],
+   "pairs": 92,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.339,
+   "to_track_min_mm": 3.486
+  },
+  {
+   "lift_deg": 2.5,
+   "clashes": [],
+   "pairs": 86,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.203,
+   "to_track_min_mm": 4.96
+  },
+  {
+   "lift_deg": 5.0,
+   "clashes": [],
+   "pairs": 84,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.2,
+   "to_track_min_mm": 6.436
+  },
+  {
+   "lift_deg": 7.5,
+   "clashes": [],
+   "pairs": 75,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.2,
+   "to_track_min_mm": 8.264
+  },
+  {
+   "lift_deg": 10.0,
+   "clashes": [],
+   "pairs": 70,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.2,
+   "to_track_min_mm": 10.439
+  },
+  {
+   "lift_deg": 12.5,
+   "clashes": [],
+   "pairs": 49,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.2,
+   "to_track_min_mm": 12.534
+  },
+  {
+   "lift_deg": 15.0,
+   "clashes": [],
+   "pairs": 30,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.2,
+   "to_track_min_mm": 14.697
+  },
+  {
+   "lift_deg": 17.5,
+   "clashes": [],
+   "pairs": 22,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.2,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 20.0,
+   "clashes": [],
+   "pairs": 23,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.2,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 22.5,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.2,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 25.0,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.2,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 27.5,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.2,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 30.0,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.2,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 32.5,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.2,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 35.0,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.2,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 37.5,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.216,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 40.0,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.365,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 42.5,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 3.655,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 45.0,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 4.067,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 47.5,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 4.586,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 50.0,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 5.225,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 52.5,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 6.17,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 55.0,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 7.366,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 57.5,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 8.726,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 60.0,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 10.183,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 62.5,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 11.699,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 65.0,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 13.256,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 67.5,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 14.836,
+   "to_track_min_mm": 15.472
+  },
+  {
+   "lift_deg": 70.0,
+   "clashes": [],
+   "pairs": 21,
+   "to_body_min_mm": 0.2,
+   "to_head_min_mm": 16.424,
+   "to_track_min_mm": 15.472
+  }
+ ],
+ "lift_x_tilt_grid": {
+  "n": 195,
+  "clashes": [],
+  "min_clearance_mm": 3.115,
+  "at": {
+   "lift_deg": 45.0,
+   "tilt_deg": -22.0
+  }
+ },
+ "step_reimport": [
+  {
+   "file": "chassis_base.step",
+   "size_kb": 973,
+   "solids": 2,
+   "expected_solids": 2,
+   "all_valid": true,
+   "volume_mm3": 22201.3,
+   "expected_volume_mm3": 22201.3
+  },
+  {
+   "file": "drive_train.step",
+   "size_kb": 1149,
+   "solids": 126,
+   "expected_solids": 126,
+   "all_valid": true,
+   "volume_mm3": 22578.2,
+   "expected_volume_mm3": 22578.2
+  },
+  {
+   "file": "body_shell.step",
+   "size_kb": 3427,
+   "solids": 3,
+   "expected_solids": 3,
+   "all_valid": true,
+   "volume_mm3": 31077.6,
+   "expected_volume_mm3": 31077.6
+  },
+  {
+   "file": "head_housing.step",
+   "size_kb": 3083,
+   "solids": 5,
+   "expected_solids": 5,
+   "all_valid": true,
+   "volume_mm3": 18682.4,
+   "expected_volume_mm3": 18682.4
+  },
+  {
+   "file": "lift_arm.step",
+   "size_kb": 512,
+   "solids": 3,
+   "expected_solids": 3,
+   "all_valid": true,
+   "volume_mm3": 6678.8,
+   "expected_volume_mm3": 6678.8
+  },
+  {
+   "file": "dummy_electronics.step",
+   "size_kb": 797,
+   "solids": 31,
+   "expected_solids": 31,
+   "all_valid": true,
+   "volume_mm3": 66799.0,
+   "expected_volume_mm3": 66799.0
+  },
+  {
+   "file": "full_assembly.step",
+   "size_kb": 10194,
+   "solids": 170,
+   "expected_solids": 170,
+   "all_valid": true,
+   "volume_mm3": 168017.3,
+   "expected_volume_mm3": 168017.3
+  }
+ ],
+ "elapsed_s": 2226.5,
+ "PASS": true
+}

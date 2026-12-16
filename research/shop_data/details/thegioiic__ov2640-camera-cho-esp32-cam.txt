@@ -1,0 +1,7 @@
+URL: https://www.thegioiic.com/ov2640-camera-cho-esp32-cam
+TITLE: None
+PRICE_VND: None
+STOCK: None
+MM_TOKENS: []
+---
+OV2640 Camera Cho ESP32-CAM

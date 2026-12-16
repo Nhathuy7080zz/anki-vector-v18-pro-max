@@ -1,0 +1,24 @@
+URL: https://dientutuyetnga.com/products/vl53l0x-cam-bien-khoang-cach-tof-laser-radar-gy-530
+TITLE: VL53L0X Cảm Biến Khoảng Cách TOF Laser Radar GY-530
+PRICE_VND: 35000
+STOCK: {'available': True, 'inventory_quantity': -193}
+MM_TOKENS: ['10.5 x 13.3 mm']
+---
+DC:
+2.8~5V(I2C)
+####
+Cảm biến khoảng cách ToF Laser Radar VL53L0X
+sử dụng tia Laser để đo khoảng cách đến vật thể với độ chính xác và độ ổn định cao.
+Ứng dụng:
+Robot tránh vật cản, đo khoảng cách, đặc biệt là các ứng dụng Radar bằng tia Laser (Lidar) trong các xe tự hành, Smart Car...
+Thông số kỹ thuật:
+Model: ToF Laser Radar VL53L0X
+Điện áp sử dụng: 2.8~5VDC
+Dòng sử dụng trung bình: lúc hoạt động 20mA, lúc nghỉ 6uA.
+Phương pháp đo khoảng cách: Tia Laser.
+Khoảng cách đo trung bình:
+Tối thiểu: 2cm.
+Trong nhà: Nền màu trắng: 200cm+, các màu khác: 80cm.
+Ngoài trời: Nền màu trắng: 80cm, các màu khác: 50cm.
+Dạng tín hiệu trả về: I2C mức TTL 3.3~5VDC.
+Kích thước: 10.5 x 13.3 mm

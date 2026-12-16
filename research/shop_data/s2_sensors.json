@@ -1,0 +1,1681 @@
+{
+ "MPU6050": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "GY-87 10DOF MPU6050 HMC5883L BMP180",
+    "url": "https://www.thegioiic.com/gy-87-10dof-mpu6050-hmc5883l-bmp180",
+    "price_vnd": 197064,
+    "stock": 17,
+    "desc": "Nguồn: 3-5VDC, giao tiếp I2C"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "GY-88 10DOF IMU MPU6050 HMC5883L BMP085",
+    "url": "https://www.thegioiic.com/gy-88-10dof-imu-mpu6050-hmc5883l-bmp085",
+    "price_vnd": 316920,
+    "stock": 0,
+    "desc": "Nguồn:3-5VDC, giao tiếp I2C"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "GY-86 10DOF MPU6050 HMC5883L MS5611",
+    "url": "https://www.thegioiic.com/gy-86-10dof-mpu6050-hmc5883l-ms5611",
+    "price_vnd": 393300,
+    "stock": 0,
+    "desc": "Nguồn:3-5VDC, giao tiếp I2C"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "WT61 MPU6050 Mạch Cảm Biến Gia Tốc Vận Tốc Góc 6 Trục Bluetooth Giao Tiếp TTL I2C",
+    "url": "https://www.thegioiic.com/wt61-mpu6050-mach-cam-bien-gia-toc-van-toc-goc-6-truc-bluetooth-giao-tiep-ttl-i2c",
+    "price_vnd": 367080,
+    "stock": 0,
+    "desc": "Nguồn: 3.3-5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "GY-25 MPU6050 Cảm Biến Góc Nghiêng",
+    "url": "https://www.thegioiic.com/gy-25-mpu6050-cam-bien-goc-nghieng",
+    "price_vnd": 202920,
+    "stock": 0,
+    "desc": "Nguồn: 3.3-5V, giao tiếp: I2C"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "HS-S48L Mạch Cảm Biến 6 Trục MPU6050",
+    "url": "https://www.thegioiic.com/hs-s48l-mach-cam-bien-6-truc-mpu6050",
+    "price_vnd": 181260,
+    "stock": 0,
+    "desc": "Nguồn: 3.3-5VDC, giao tiếp I2C"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến góc GY-521 MPU6050",
+    "url": "https://icdayroi.com/cam-bien-goc-gy-521-mpu6050",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến góc GY-25 MPU6050 to TTL UART",
+    "url": "https://icdayroi.com/cam-bien-goc-gy-25-mpu6050-to-ttl-uart",
+    "price_vnd": 180000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch xe cân bằng arduino điều khiển qua wifi",
+    "url": "https://icdayroi.com/mach-xe-can-bang-arduino-dieu-khien-qua-wifi",
+    "price_vnd": 350000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "GY-521 Cảm Biến Gia Tốc MPU6050 V2",
+    "url": "https://dientutuyetnga.com/products/gy-521-cam-bien-gia-toc-mpu6050-v2",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GY-87 Cảm Biến La Bàn 10 DOF MPU6050 HMC5883L BMP180",
+    "url": "https://dientutuyetnga.com/products/gy-87-cam-bien-la-ban-10-dof-mpu6050-hmc5883l-bmp180",
+    "price_vnd": 107000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GY-86 Cảm Biến La Bàn 10 DOF MPU6050 + HMC5883L",
+    "url": "https://dientutuyetnga.com/products/gy-86-cam-bien-la-ban-10-dof-mpu6050-hmc5883l",
+    "price_vnd": 350000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GY-521 Cảm Biến Gia Tốc MPU6050",
+    "url": "https://dientutuyetnga.com/products/gy-521-cam-bien-gia-toc-mpu6050",
+    "price_vnd": 58000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cảm Biến gia tốc GY-521 6DOF IMU MPU6050",
+    "url": "https://linhkienthuduc.com/san-pham/cam-bien-gia-toc-gy-521-6dof-imu-mpu6050/",
+    "price_vnd": 32000,
+    "stock": 0
+   }
+  ]
+ },
+ "QMI8658": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "QMI8658A Mạch Cảm Biến Con Quay Gia Tốc",
+    "url": "https://www.thegioiic.com/qmi8658a-mach-cam-bien-con-quay-gia-toc",
+    "price_vnd": 86640,
+    "stock": 0,
+    "desc": "Nguồn: 3.3-5VDC, giao tiếp: I2C"
+   }
+  ],
+  "icdr": [],
+  "dttn": [],
+  "lktd": []
+ },
+ "ICM-20948": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "ICM-20948 Mạch Cảm Biến Con Quay Hồi Chuyển Gia Tốc 9 Trục",
+    "url": "https://www.thegioiic.com/icm-20948-mach-cam-bien-con-quay-hoi-chuyen-gia-toc-9-truc",
+    "price_vnd": 454944,
+    "stock": 14,
+    "desc": "Chip: ICM-20948, nguồn: 1.71-3.6VDC, giao tiếp: I2C, SPI"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến gia tốc 9 trục ICM-20948",
+    "url": "https://icdayroi.com/cam-bien-gia-toc-9-truc-icm-20948",
+    "price_vnd": 380000,
+    "stock": null
+   }
+  ],
+  "dttn": [],
+  "lktd": []
+ },
+ "BMI160": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "GY-BMI160 Mạch Cảm Biến Con Quay Gia Tốc 6DOF",
+    "url": "https://www.thegioiic.com/gy-bmi160-mach-cam-bien-con-quay-gia-toc-6dof",
+    "price_vnd": 38760,
+    "stock": 0,
+    "desc": "Chip: BMI160, điện áp: 3-5VDC"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến Gyroscope 6 trục GY-BMI160",
+    "url": "https://icdayroi.com/cam-bien-gyroscope-6-truc-gy-bmi160",
+    "price_vnd": 45000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "GY-BMI160 Cảm Biến Gia Tốc 6 Trục BMI160 I2C SPI",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-gy-521-cam-bien-gia-toc-mpu6050",
+    "price_vnd": 43000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "TCRT5000": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "TCRT5000 Cảm Biến Dò Line Khoảng Cách 0-3cm Ngõ Ra TTL",
+    "url": "https://www.thegioiic.com/tcrt5000-cam-bien-do-line-khoang-cach-0-3cm-ngo-ra-ttl",
+    "price_vnd": 11592,
+    "stock": 566,
+    "desc": "Điện áp: 5VDC, Dùng để dò line trong xe tự lái"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "TCRT5000 Cảm Biến Hồng Ngoại Phản Xạ",
+    "url": "https://www.thegioiic.com/tcrt5000-cam-bien-hong-ngoai-phan-xa",
+    "price_vnd": 4560,
+    "stock": 401,
+    "desc": "Cảm biến OPTO TRANS 15mm REFL PCB"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "TCRT5000 Cảm Biến Dò Line Khoảng Cách 1-25mm Ngõ Ra TTL",
+    "url": "https://www.thegioiic.com/tcrt5000-cam-bien-do-line-khoang-cach-1-25mm-ngo-ra-ttl",
+    "price_vnd": 9690,
+    "stock": 79,
+    "desc": "Điện áp: 5VDC, bộ so sánh LM939"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "TCRT5000 Cảm Biến Dò Line 5 Kênh Khoảng Cách 10-15mm",
+    "url": "https://www.thegioiic.com/tcrt5000-cam-bien-do-line-5-kenh-khoang-cach-10-15mm",
+    "price_vnd": 42960,
+    "stock": 59,
+    "desc": "Điện áp: 3~5.5VDC, 5 cảm biến dò line TRCR5000"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "TCRT5000 Mạch Cảm Biến Dò Line 3 Kênh, Khoảng Dò 0.5-50mm",
+    "url": "https://www.thegioiic.com/tcrt5000-mach-cam-bien-do-line-3-kenh-khoang-do-0-5-50mm",
+    "price_vnd": 28800,
+    "stock": 31,
+    "desc": "Điện áp: 5VDC"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến dò line TCRT5000",
+    "url": "https://icdayroi.com/module-cam-bien-do-line-tcrt5000",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến dò line KY-033 TCRT5000",
+    "url": "https://icdayroi.com/cam-bien-do-line-ky-033-tcrt5000",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến dò line hồng ngoại TCRT5000",
+    "url": "https://icdayroi.com/cam-bien-do-line-hong-ngoai-tcrt5000",
+    "price_vnd": 4000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "KY-033 Cảm Biến Dò Line TCRT5000",
+    "url": "https://dientutuyetnga.com/products/ky-033-cam-bien-do-line-tcrt5000",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TRT5000 Cảm Biến Dò Line Đường 3 Led",
+    "url": "https://dientutuyetnga.com/products/trt5000-cam-bien-do-line-duong-3-led",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cảm Biến Dò Line Thanh 8 Led",
+    "url": "https://dientutuyetnga.com/products/cam-bien-do-line-thanh-8-led",
+    "price_vnd": 41000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TCRT5000 Cảm Biến Dò Line Thanh 5 Led",
+    "url": "https://dientutuyetnga.com/products/tcrt5000-cam-bien-do-line-thanh-5-led",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cảm Biến Hồng Ngoại TCRT5000",
+    "url": "https://dientutuyetnga.com/products/cam-bien-hong-ngoai-tcrt5000",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TCRT5000 Cảm Biến Hồng Ngoại Dò Line",
+    "url": "https://dientutuyetnga.com/products/tcrt5000-cam-bien-hong-ngoai-do-line",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TCRT5000 Cảm Biến Dò Line 3 Chân",
+    "url": "https://dientutuyetnga.com/products/tcrt5000-cam-bien-do-line-3-chan",
+    "price_vnd": 15000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cặp LED thu phát hồng ngoại TCRT5000",
+    "url": "https://linhkienthuduc.com/san-pham/cap-led-thu-phat-hong-ngoai-tcrt5000/",
+    "price_vnd": 2000,
+    "stock": 5
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "TCRT5000 Cảm Biến Dò Line 5 Kênh Khoảng Cách 10-15mm – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/tcrt5000-cam-bien-do-line-5-kenh-khoang-cach-10-15mm-cai/",
+    "price_vnd": 32000,
+    "stock": 0
+   }
+  ]
+ },
+ "ITR9909": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Everlight Dò Line Mắt Thu Hồng Ngoại ITR9909",
+    "url": "https://dientutuyetnga.com/products/everlight-do-line-mat-thu-hong-ngoai-itr9909",
+    "price_vnd": 7000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "cảm biến vật cản hồng ngoại": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Cảm Biến Vật Cản Hồng Ngoại Khoảng Cách 1-7cm Ngõ Ra TTL",
+    "url": "https://www.thegioiic.com/cam-bien-vat-can-hong-ngoai-khoang-cach-1-7cm-ngo-ra-ttl",
+    "price_vnd": 9120,
+    "stock": 478,
+    "desc": "Nguồn: 3.3-5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "QT30 Cặp Cảm Biến Vật Cản Hồng Ngoại Khoảng Cách 2-30cm Ngõ Ra NPN-NO",
+    "url": "https://www.thegioiic.com/qt30-cap-cam-bien-vat-can-hong-ngoai-khoang-cach-2-30cm-ngo-ra-npn-no",
+    "price_vnd": 35280,
+    "stock": 64,
+    "desc": "Nguồn: 4.5-5.5VDC, ngõ ra NPN-NO"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "IR-08H Cảm Biến Vật Cản Hồng Ngoại Khoảng Cách 2-40cm Ngõ Ra TTL",
+    "url": "https://www.thegioiic.com/ir-08h-cam-bien-vat-can-hong-ngoai-khoang-cach-2-40cm-ngo-ra-ttl",
+    "price_vnd": 19380,
+    "stock": 63,
+    "desc": "Nguồn: 3.3-5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Thực Hành Tự Hàn DIY Cảm Biến Vật Cản Hồng Ngoại Relay 12V",
+    "url": "https://www.thegioiic.com/mach-thuc-hanh-tu-han-diy-cam-bien-vat-can-hong-ngoai-relay-12v",
+    "price_vnd": 39900,
+    "stock": 9,
+    "desc": "Điện áp hoạt động: 12VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "YS-29 Module Cảm Biến Vật Cản Hồng Ngoại 38KHz 2-180cm Ngõ Ra TTL",
+    "url": "https://www.thegioiic.com/ys-29-module-cam-bien-vat-can-hong-ngoai-38khz-2-180cm-ngo-ra-ttl",
+    "price_vnd": 67260,
+    "stock": 0,
+    "desc": "Nguồn: 5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "YL-73 Cảm Biến Vật Cản Hồng Ngoại Khoảng Cách 0.12-10cm Ngõ Ra TTL",
+    "url": "https://www.thegioiic.com/yl-73-cam-bien-vat-can-hong-ngoai-khoang-cach-0-12-10cm-ngo-ra-ttl",
+    "price_vnd": 9690,
+    "stock": 0,
+    "desc": "Nguồn: 3.3-5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "KY-032 Cảm Biến Vật Cản Hồng Ngoại Khoảng Cách 2-30cm Ngõ Ra TTL",
+    "url": "https://www.thegioiic.com/ky-032-cam-bien-vat-can-hong-ngoai-khoang-cach-2-30cm-ngo-ra-ttl",
+    "price_vnd": 19380,
+    "stock": 0,
+    "desc": "Nguồn: 3.3-5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "XK-GK-4010A Cảm Biến Vật Cản Hồng Ngoại 30-80mm",
+    "url": "https://www.thegioiic.com/xk-gk-4010a-cam-bien-vat-can-hong-ngoai-30-80mm",
+    "price_vnd": 34200,
+    "stock": 0,
+    "desc": "Nguồn: 12VDC, dòng ngõ ra max: 3A"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến vật cản hồng ngoại",
+    "url": "https://icdayroi.com/cam-bien-vat-can-hong-ngoai",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến vật cản hồng ngoại E3F-DS30Y1",
+    "url": "https://icdayroi.com/cam-bien-vat-can-hong-ngoai-e3f-ds30y1",
+    "price_vnd": 89000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến vật cản hồng ngoại E3F-30F1 NPN",
+    "url": "https://icdayroi.com/cam-bien-vat-can-hong-ngoai-e3f-30f1-npn",
+    "price_vnd": 105000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến vật cản hồng ngoại Sharp GP2Y0A41SK0F ...",
+    "url": "https://icdayroi.com/cam-bien-vat-can-hong-ngoai-sharp-gp2y0a41sk0f-4-30cm",
+    "price_vnd": 148000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến vật cản hồng ngoại E3F-DS100C1",
+    "url": "https://icdayroi.com/cam-bien-vat-can-hong-ngoai-e3f-ds100c1",
+    "price_vnd": 130000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến vật cản hồng ngoại E3F-DS100C4",
+    "url": "https://icdayroi.com/cam-bien-vat-can-hong-ngoai-e3f-ds100c4",
+    "price_vnd": 105000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến vật cản hồng ngoại E3F-DS30C4",
+    "url": "https://icdayroi.com/cam-bien-vat-can-hong-ngoai-e3f-ds30c4",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến vật cản bằng hồng ngoại 0-30CM",
+    "url": "https://icdayroi.com/cam-bien-vat-can-bang-hong-ngoai-0-30cm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Gá cảm biến vật cản hồng ngoại E18-D80NK",
+    "url": "https://icdayroi.com/ga-cam-bien-vat-can-hong-ngoai-e18-d80nk",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến vật cản hồng ngoại E18-D80NK",
+    "url": "https://icdayroi.com/cam-bien-vat-can-hong-ngoai-e18-d80nk",
+    "price_vnd": 42000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm Biến Vật Cản Hồng Ngoại Sharp GP2Y0A21YK0F",
+    "url": "https://icdayroi.com/cam-bien-vat-can-hong-ngoai-sharp-gp2y0a21yk0f",
+    "price_vnd": 130000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến vật cản hồng ngoại 4 kênh",
+    "url": "https://icdayroi.com/cam-bien-vat-can-hong-ngoai-4-kenh",
+    "price_vnd": 28000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cảm Biến Vật Cản Hồng Ngoại E3F-DS10C4",
+    "url": "https://dientutuyetnga.com/products/cam-bien-vat-can-hong-ngoai-e3f-ds10c4",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "BKF-DS300C1 Cảm Biến Vật Cản Hồng Ngoại PNP NO",
+    "url": "https://dientutuyetnga.com/products/bkf-ds300c1-cam-bien-vat-can-hong-ngoai-pnp-no",
+    "price_vnd": 132000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "BKF-DS300C4 Cảm Biến Vật Cản Hồng Ngoại NPN NO",
+    "url": "https://dientutuyetnga.com/products/bkf-ds300c1-cam-bien-vat-can-hong-ngoai-npn-no",
+    "price_vnd": 132000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cảm Biến Tiệm Cận Vật Cản Hồng Ngoại E3F-DS30Y2 AC NC",
+    "url": "https://dientutuyetnga.com/products/cam-bien-tiem-can-vat-can-hong-ngoai-e3f-ds30y2-ac-nc",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cảm Biến Tiệm Cận Vật Cản Hồng Ngoại E3F-DS30Y1 AC NO",
+    "url": "https://dientutuyetnga.com/products/cam-bien-tiem-can-vat-can-hong-ngoai-e3f-ds30y1-ac-no",
+    "price_vnd": 82000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XKC-KD200 Cảm Biến Vật Cản Hồng Ngoại 0-200cm NPN NC",
+    "url": "https://dientutuyetnga.com/products/xkc-kd200-cam-bien-vat-can-hong-ngoai-0-200cm-npn-nc",
+    "price_vnd": 195000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XKC-KD200 Cảm Biến Vật Cản Hồng Ngoại 0-200cm NPN NO",
+    "url": "https://dientutuyetnga.com/products/xkc-kd200-cam-bien-vat-can-hong-ngoai-0-200cm-npn-no",
+    "price_vnd": 195000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "XKC-KD200-V Cảm Biến Vật Cản Hồng Ngoại 0-200cm",
+    "url": "https://dientutuyetnga.com/products/xkc-kd200-v-cam-bien-vat-can-hong-ngoai-0-200cm",
+    "price_vnd": 192000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Gá Cảm Biến Vật Cản Hồng Ngoại E12",
+    "url": "https://dientutuyetnga.com/products/ga-cam-bien-vat-can-hong-ngoai-e12",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Gá Cảm Biến Vật Cản Hồng Ngoại E8",
+    "url": "https://dientutuyetnga.com/products/ga-cam-bien-vat-can-hong-ngoai-e8",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Gá Cảm Biến Vật Cản Hồng Ngoại E18",
+    "url": "https://dientutuyetnga.com/products/ga-cam-bien-vat-can-hong-ngoai-e18",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Gá Cảm Biến Vật Cản Hồng Ngoại E3Z Đứng",
+    "url": "https://dientutuyetnga.com/products/ga-cam-bien-vat-can-hong-ngoai-e3z-dung",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "E3F-R2P2 Cảm Biến Vật Cản Hồng Ngoại Gương Phản Xạ PNP",
+    "url": "https://dientutuyetnga.com/products/e3f-r2p2-cam-bien-vat-can-hong-ngoai-guong-phan-xa-pnp",
+    "price_vnd": 118000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "E3F-DS30F1 Cảm Biến Vật Cản Hồng Ngoại NPN 10-30cm",
+    "url": "https://dientutuyetnga.com/products/e3f-ds30f1-cam-bien-vat-can-hong-ngoai-npn-10-30cm",
+    "price_vnd": 92000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "E3F-DS5F1 Cảm Biến Vật Cản Hồng Ngoại NPN 1-5cm",
+    "url": "https://dientutuyetnga.com/products/e3f-ds5f1-cam-bien-vat-can-hong-ngoai-npn-1-5cm",
+    "price_vnd": 90000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Gá Cảm Biến Vật Cản Hồng Ngoại E3Z Nằm Ngang",
+    "url": "https://dientutuyetnga.com/products/ga-cam-bien-vat-can-hong-ngoai-e3z-nam-ngang",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Gá Cảm Biến Vật Cản Hồng Ngoại E8 Chữ L",
+    "url": "https://dientutuyetnga.com/products/ga-cam-bien-vat-can-hong-ngoai-e8-chu-l",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Gá Cảm Biến Vật Cản Hồng Ngoại E12 Chữ L",
+    "url": "https://dientutuyetnga.com/products/ga-cam-bien-vat-can-hong-ngoai-e12-chu-l",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "OMDHON Cảm Biến Vật Cản Hồng Ngoại E3F-DS10C4",
+    "url": "https://dientutuyetnga.com/products/omdhon-cam-bien-vat-can-hong-ngoai-e3f-ds10c4",
+    "price_vnd": 110000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "E3F-DS300P1 Cảm Biến Vật Cản Hồng Ngoại DS300P1 PNP",
+    "url": "https://dientutuyetnga.com/products/e3f-ds300c4-cam-bien-vat-can-hong-ngoai-ds300c4-pnp",
+    "price_vnd": 155000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "E3F-DS300C4  Cảm Biến Vật Cản Hồng Ngoại DS300C4 NPN",
+    "url": "https://dientutuyetnga.com/products/e3f-ds300c4-cam-bien-vat-can-hong-ngoai-ds300c4-npn",
+    "price_vnd": 155000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "IR-08H Cảm Biến Vật Cản Hồng Ngoại V3",
+    "url": "https://dientutuyetnga.com/products/ir-08h-cam-bien-vat-can-hong-ngoai-v3",
+    "price_vnd": 23000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "E3F-R2C1 Cảm Biến Vật Cản Hồng Ngoại Gương Phản Xạ NPN",
+    "url": "https://dientutuyetnga.com/products/e3f-r2c1-cam-bien-vat-can-hong-ngoai-guong-phan-xa-npn",
+    "price_vnd": 118000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cảm Biến Quang Điện E3F-DS30P1 PNP",
+    "url": "https://dientutuyetnga.com/products/cam-bien-quang-dien-e3f-ds30p1-pnp",
+    "price_vnd": 72000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cảm Biến Vật Cản Hồng Ngoại Khoảng Cách 1-7cm Ngõ Ra TTL",
+    "url": "https://linhkienthuduc.com/san-pham/cam-bien-vat-can-hong-ngoai-khoang-cach-1-7cm-ngo-ra-ttl/",
+    "price_vnd": 7980,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cảm biến vật cản hồng ngoại E18-D80NK 6-36V",
+    "url": "https://linhkienthuduc.com/san-pham/cam-bien-vat-can-hong-ngoai-e18-d80nk-npn-6-36v/",
+    "price_vnd": 59000,
+    "stock": 0
+   }
+  ]
+ },
+ "VL53L0X": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "GY-530 VL53L0X Cảm Biến Khoảng Cách Laser",
+    "url": "https://www.thegioiic.com/gy-530-vl53l0x-cam-bien-khoang-cach-laser",
+    "price_vnd": 44460,
+    "stock": 75,
+    "desc": "Nguồn: 2.8-5VDC, giao tiếp I2C, khoảng cách đo: \\u003c2m"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "CJ VL53L0X Cảm Biến Khoảng Cách ToF Laser V2",
+    "url": "https://www.thegioiic.com/cj-vl53l0x-cam-bien-khoang-cach-tof-laser-v2",
+    "price_vnd": 159600,
+    "stock": 0,
+    "desc": "Nguồn: 3-5VDC, giao tiếp I2C, khoảng cách đo: 2m"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "VL53L0X V2 cảm biến khoảng cách ToF laser radar",
+    "url": "https://icdayroi.com/vl53l0x-v2-cam-bien-khoang-cach-tof-laser-radar",
+    "price_vnd": 135000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến khoảng cách ToF laser radar VL53L0X",
+    "url": "https://icdayroi.com/cam-bien-khoang-cach-tof-laser-radar-vl53l0x",
+    "price_vnd": 45000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến đo khoảng cách bằng laser TOF200C 200cm",
+    "url": "https://icdayroi.com/cam-bien-do-khoang-cach-bang-laser-tof200c-200cm",
+    "price_vnd": 95000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "VL53L0X Cảm Biến Khoảng Cách TOF Laser Radar",
+    "url": "https://dientutuyetnga.com/products/vl53l0x-cam-bien-khoang-cach-tof-laser-radar",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "VL53L0X V2 Cảm Biến Khoảng Cách TOF Laser Radar",
+    "url": "https://dientutuyetnga.com/products/vl53l0x-v2-cam-bien-khoang-cach-tof-laser-radar",
+    "price_vnd": 135000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "VL53L0X Cảm Biến Khoảng Cách TOF Laser Radar GY-530",
+    "url": "https://dientutuyetnga.com/products/vl53l0x-cam-bien-khoang-cach-tof-laser-radar-gy-530",
+    "price_vnd": 40000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "VL53L1X": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "VL53L1X Mạch Cảm Biến Khoảng Cách 400cm",
+    "url": "https://www.thegioiic.com/vl53l1x-mach-cam-bien-khoang-cach-400cm",
+    "price_vnd": 113383,
+    "stock": 25,
+    "desc": "Khoảng cách đo: 4~400cm, nguồn 3.3~5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "GY-56 VL53L1X Cảm Biến Khoảng Cách Laser",
+    "url": "https://www.thegioiic.com/gy-56-vl53l1x-cam-bien-khoang-cach-laser",
+    "price_vnd": 364800,
+    "stock": 0,
+    "desc": "Nguồn: 3-5VDC, giao tiếp UART I2C, khoảng cách đo: \\u003c4m"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến khoảng cách VL53L1X",
+    "url": "https://icdayroi.com/cam-bien-khoang-cach-vl53l1x",
+    "price_vnd": 299000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cảm biến đo khoảng cách bằng laser TOF400C 400cm",
+    "url": "https://icdayroi.com/cam-bien-do-khoang-cach-bang-laser-tof400c-400cm",
+    "price_vnd": 169000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "GY-53-L1X Cảm BIến Khoảng Cách Laser TOF VL53L1X",
+    "url": "https://dientutuyetnga.com/products/gy-53-l1x-cam-bien-khoang-cach-laser-tof-vl53l1x",
+    "price_vnd": 195000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "TTP223": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "TTP223 Phím Cảm Ứng Điện Dung 1 Kênh V3",
+    "url": "https://www.thegioiic.com/ttp223-phim-cam-ung-dien-dung-1-kenh-v3",
+    "price_vnd": 2280,
+    "stock": 828,
+    "desc": "Nguồn: 2-5.5VDC, đòng: 3uA (Max), thời gian phản hồi: 60~220ms"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "TTP223-BA6",
+    "url": "https://www.thegioiic.com/ttp223-ba6",
+    "price_vnd": 3780,
+    "stock": 54,
+    "desc": "1 KEY TOUCH PAD DETECTOR IC, 2.0V~5.5V"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hocstem Mạch Cảm Biến Chạm Điện Dung TTP223",
+    "url": "https://www.thegioiic.com/hocstem-mach-cam-bien-cham-dien-dung-ttp223",
+    "price_vnd": 30508,
+    "stock": 5,
+    "desc": "Nguồn: 3.3VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "TTP223B Phím Cảm Ứng Điện Dung 1 Kênh V2",
+    "url": "https://www.thegioiic.com/ttp223b-phim-cam-ung-dien-dung-1-kenh-v2",
+    "price_vnd": 23940,
+    "stock": 0,
+    "desc": "IC TTP223B, giao tiếp Arduino, nguồn: 2~5.5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "TTP223B Phím Cảm Ứng Điện Dung 1 Kênh V1",
+    "url": "https://www.thegioiic.com/ttp223b-phim-cam-ung-dien-dung-1-kenh-v1",
+    "price_vnd": 6270,
+    "stock": 0,
+    "desc": "IC TTP223B, nguồn: 2 ~ 5.5VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "TTP223 Mạch Cảm Ứng Điện Dung 1 Kênh 12V",
+    "url": "https://www.thegioiic.com/ttp223-mach-cam-ung-dien-dung-1-kenh-12v",
+    "price_vnd": 20520,
+    "stock": 0,
+    "desc": "Nguồn: 12VDC, dòng ngõ ra max: 3A"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "TTP223",
+    "url": "https://icdayroi.com/ttp223",
+    "price_vnd": 3500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module cảm ứng touch TTP223",
+    "url": "https://icdayroi.com/module-cam-ung-touch-ttp223",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module bàn phím 1 nút cảm ứng TTP223",
+    "url": "https://icdayroi.com/module-ban-phim-1-nut-cam-ung-ttp223",
+    "price_vnd": 18000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module cảm ứng điện dung TTP223B",
+    "url": "https://icdayroi.com/module-cam-ung-dien-dung-ttp223b",
+    "price_vnd": 5000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "TTP223 IC 223 Touch Pad  SOT-23-6",
+    "url": "https://dientutuyetnga.com/products/ttp223-ic-223-touch-pad-sot-23-6",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cảm Biến 1 Chạm Điện Dung TTP223",
+    "url": "https://dientutuyetnga.com/products/cam-bien-1-cham-dien-dung-ttp223",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cảm Biến Chạm TTP223 Mini",
+    "url": "https://dientutuyetnga.com/products/cam-bien-cham-ttp223-mini",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TTP223 Cảm Ứng 1 Chạm Điện Dung",
+    "url": "https://dientutuyetnga.com/products/ttp223-cam-ung-1-cham-dien-dung",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cảm Ứng 1 Chạm Điện Dung TTP223B Mini",
+    "url": "https://dientutuyetnga.com/products/cam-ung-1-cham-dien-dung-ttp223b-mini",
+    "price_vnd": 12000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cảm ứng 1 Chạm điện dung TTP223B mini có Kích thước Nhỏ Gọn",
+    "url": "https://linhkienthuduc.com/san-pham/cam-ung-1-cham-dien-dung-ttp223b-mini-co-kich-thuoc-nho-gon/",
+    "price_vnd": 3500,
+    "stock": 0
+   }
+  ]
+ },
+ "MAX98357": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "MAX98357 Mạch Khuếch Đại Âm Thanh I2S Class D",
+    "url": "https://www.thegioiic.com/max98357-mach-khuech-dai-am-thanh-i2s-class-d",
+    "price_vnd": 49020,
+    "stock": 6,
+    "desc": "Điện áp: 2.5-5.5VDC"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Mạch khuếch đại âm thanh MAX98357 I2S Class D",
+    "url": "https://icdayroi.com/mach-khuech-dai-am-thanh-max98357-i2s-class-d",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Loa AI ESP32-S3 trò chuyện tiếng việt (Opensource)",
+    "url": "https://icdayroi.com/box-loa-ai-esp32-s3-n16r8-tro-chuyen-tieng-viet",
+    "price_vnd": 480000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "MAX98357A BGA Mạch Khuếch Đại Âm Thanh I2S Class D (hàn chân)",
+    "url": "https://dientutuyetnga.com/products/max98357a-bga-mach-khuech-dai-am-thanh-i2s-class-d-han-chan-1",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MAX98357A BGA Mạch Khuếch Đại Âm Thanh I2S Class D",
+    "url": "https://dientutuyetnga.com/products/max98357a-bga-mach-khuech-dai-am-thanh-i2s-class-d",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MAX98357 Mạch Khuếch Đại Âm Thanh I2S Class D (hàn chân)",
+    "url": "https://dientutuyetnga.com/products/max98357-mach-khuech-dai-am-thanh-i2s-class-d-han-chan",
+    "price_vnd": 77000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MAX98357 Mạch Khuếch Đại Âm Thanh I2S Class D",
+    "url": "https://dientutuyetnga.com/products/max98357-mach-khuech-dai-am-thanh-i2s-class-d",
+    "price_vnd": 75000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mạch Khuếch Đại Âm Thanh MAX98357A I2S Class D 3W",
+    "url": "https://linhkienthuduc.com/san-pham/mach-khuech-dai-am-thanh-max98357a-i2s-class-d-3w/",
+    "price_vnd": 80000,
+    "stock": 1
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "MAX98357AETE+T",
+    "url": "https://linhkienthuduc.com/san-pham/max98357aetet/",
+    "price_vnd": 54000,
+    "stock": 25
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "MAX98357AEWL+T Amplifier IC 1-Channel Class D 9-WLP",
+    "url": "https://linhkienthuduc.com/san-pham/max98357aewlt-amplifier-ic-1-channel-class-d-9-wlp/",
+    "price_vnd": 27000,
+    "stock": 6
+   }
+  ]
+ },
+ "loa 8 ohm": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Loa 8 Ohm 0.25W 29mm",
+    "url": "https://www.thegioiic.com/loa-8-ohm-0-25w-29mm",
+    "price_vnd": 1710,
+    "stock": 17566,
+    "desc": "Kích thước: 29x9mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "SPK-204 Loa 8 Ohm 1W 20mm",
+    "url": "https://www.thegioiic.com/spk-204-loa-8-ohm-1w-20mm",
+    "price_vnd": 6840,
+    "stock": 354,
+    "desc": "Kích thước: 20x4mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 8 Ohm 0.5W 57mm",
+    "url": "https://www.thegioiic.com/loa-8-ohm-0-5w-57mm",
+    "price_vnd": 11400,
+    "stock": 282,
+    "desc": "Kích thước: 57 x 16mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 4 Ohm 3W 28x31mm Nối PH2.0 2 Chân Dài 10cm",
+    "url": "https://www.thegioiic.com/loa-4-ohm-3w-28x31mm-noi-ph2-0-2-chan-dai-10cm",
+    "price_vnd": 39000,
+    "stock": 93,
+    "desc": "Kích thước: 28x31x15mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 4 Ohm 2W 28mm Nối XH2.54 2 Chân Dài 12cm",
+    "url": "https://www.thegioiic.com/loa-4-ohm-2w-28mm-noi-xh2-54-2-chan-dai-12cm",
+    "price_vnd": 21546,
+    "stock": 88,
+    "desc": "Kích thước: 28x28x10mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 8 Ohm 1W 24x15mm",
+    "url": "https://www.thegioiic.com/loa-8-ohm-1w-24x15mm",
+    "price_vnd": 14700,
+    "stock": 86,
+    "desc": "Kích thước: 24x15mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 8 Ohm 3W 70x30mm Nối PH2.0mm 2 Chân Dài 50cm",
+    "url": "https://www.thegioiic.com/loa-8-ohm-3w-70x30mm-noi-ph2-0mm-2-chan-dai-50cm",
+    "price_vnd": 23940,
+    "stock": 69,
+    "desc": ""
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Loa 8 Ohm 2W 35x25mm Nối PH2.0mm 2 Chân Dài 15cm",
+    "url": "https://www.thegioiic.com/loa-8-ohm-2w-35x25mm-noi-ph2-0mm-2-chan-dai-15cm",
+    "price_vnd": 19152,
+    "stock": 66,
+    "desc": "Kích thước: 35x25x6.5mm"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Loa 8 Ohm 0.5W",
+    "url": "https://icdayroi.com/loa-8ohm-0-5w",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Loa 8 Ohm 5W hình chữ nhật",
+    "url": "https://icdayroi.com/loa-8-ohm-5w-hinh-chu-nhat",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Loa 8Ohm 3W 3070",
+    "url": "https://icdayroi.com/loa-8ohm-3w-3070",
+    "price_vnd": 33000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Loa 8Ohm 10W",
+    "url": "https://icdayroi.com/loa-8ohm-10w",
+    "price_vnd": 39000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Loa 8Ohm 20W",
+    "url": "https://icdayroi.com/loa-8ohm-20w",
+    "price_vnd": 85000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch khuếch đại âm thanh TDA7293 100W",
+    "url": "https://icdayroi.com/mach-khuech-dai-am-thanh-tda7293-100w",
+    "price_vnd": 95000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch khuếch đại âm thanh bluetooth 5.0 PAM8403 ...",
+    "url": "https://icdayroi.com/mach-khuech-dai-am-thanh-bluetooth-5-0-pam8403-2x5w-xh-a158",
+    "price_vnd": 52000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch khuếch đại âm thanh công suất cao TDA2050 ...",
+    "url": "https://icdayroi.com/mach-khuech-dai-am-thanh-cong-suat-cao-tda2050-tda2030-2-1",
+    "price_vnd": 185000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch khuếch đại âm thanh XH-M189 TPA3116 2*50W",
+    "url": "https://icdayroi.com/mach-khuech-dai-am-thanh-xh-m189-tpa3116-2-50w",
+    "price_vnd": 130000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch khuếch đại âm thanh classD 2x100W TDA7498",
+    "url": "https://icdayroi.com/mach-khuech-dai-am-thanh-classd-2x100w-tda7498",
+    "price_vnd": 190000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch khuếch đại âm thanh XH-M145 IC Yamaha",
+    "url": "https://icdayroi.com/ma-ch-khue-ch-da-i-am-thanh-xh-m145-ic-yamaha",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch khuếch đại âm thanh bluetooth 2*15W XY-P15...",
+    "url": "https://icdayroi.com/mach-khuech-dai-am-thanh-bluetooth-2-15w-xy-p15w",
+    "price_vnd": 99000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Mini Oval 16×35mm 8R 2W",
+    "url": "https://dientutuyetnga.com/products/loa-mini-oval-16-35mm-8r-2w",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R (Đường kính 36mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-duong-kinh-36mm",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 2W 8R",
+    "url": "https://dientutuyetnga.com/products/loa-2w-8r",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 8R 84dB",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-loa-3w-4r-82db",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R 82dB",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-82db",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Vuông Xanh (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-vuong-xanh-size-52mm",
+    "price_vnd": 38000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Vuông Đỏ (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-vuong-do-size-52mm",
+    "price_vnd": 38000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Tròn (size 52mm) V2",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-tron-size-52mm-v2",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Tròn (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-tron-size-52mm",
+    "price_vnd": 27000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Tròn (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-tron-size-52mm",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Vuông (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-vuong-size-52mm",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 2W 8R (loa trắng)",
+    "url": "https://dientutuyetnga.com/products/loa-2w-8r-loa-trang",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R (loa trắng)",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-loa-3w-4r-loa-den",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 62mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-cai-cuoi",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 78mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-2",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 2 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-70mm-1",
+    "price_vnd": 45000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-1",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 100mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm",
+    "price_vnd": 43000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 1 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-1-tang-xxmm",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 2 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-xxmm",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 2 Tầng 96mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-96mm",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 2 Tầng 100mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-100mm",
+    "price_vnd": 60000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-70mm",
+    "price_vnd": 50000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-70mm",
+    "price_vnd": 40000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Loa khuếch đại 8Ohm 3W",
+    "url": "https://linhkienthuduc.com/san-pham/loa-khuech-dai-8ohm-3w/",
+    "price_vnd": 35000,
+    "stock": 57
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Loa 8 Ohm 2W 20×30 chống nước",
+    "url": "https://linhkienthuduc.com/san-pham/loa-8-ohm-2w-20x30-chong-nuoc/",
+    "price_vnd": 15000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Loa 4 Ohm 3W 20×30 chống nước",
+    "url": "https://linhkienthuduc.com/san-pham/loa-4-ohm-3w-20x30-chong-nuoc/",
+    "price_vnd": 16000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Loa 4Ohm 3W 40×28 chống nước IP67",
+    "url": "https://linhkienthuduc.com/san-pham/loa-4ohm-3w-40x28-chong-nuoc-ip67/",
+    "price_vnd": 19000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LOA 8 Ohm 0.5W 20mm",
+    "url": "https://linhkienthuduc.com/san-pham/loa-8-ohm-0-5w-20mm/",
+    "price_vnd": 9000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LOA 4 Ohm 3W 40mm",
+    "url": "https://linhkienthuduc.com/san-pham/loa-4-ohm-3w-40mm/",
+    "price_vnd": 9000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LOA 8 Ohm 2W 40mm",
+    "url": "https://linhkienthuduc.com/san-pham/loa-8-ohm-2w-40mm/",
+    "price_vnd": 8900,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LOA 8 Ohm 0.5W 40mm",
+    "url": "https://linhkienthuduc.com/san-pham/loa-8-ohm-0-5w-40mm/",
+    "price_vnd": 22000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LOA 8 Ohm 0.5W 30mm",
+    "url": "https://linhkienthuduc.com/san-pham/loa-8-ohm-0-5w-30mm/",
+    "price_vnd": 15000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LOA 8 Ohm 0.5W 50mm",
+    "url": "https://linhkienthuduc.com/san-pham/loa-8-ohm-0-5w-50mm/",
+    "price_vnd": 10000,
+    "stock": 1
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Loa Oval 8 Ohm 1W",
+    "url": "https://linhkienthuduc.com/san-pham/loa-oval-8-ohm-1w/",
+    "price_vnd": 13000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LOA 8 Ohm 1W 16mm",
+    "url": "https://linhkienthuduc.com/san-pham/loa-8-ohm-1w-16mm/",
+    "price_vnd": 12000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LOA 8 Ohm 0.5W 23mm",
+    "url": "https://linhkienthuduc.com/san-pham/loa-8-ohm-0-5w-23mm/",
+    "price_vnd": 11000,
+    "stock": 0
+   }
+  ]
+ },
+ "loa mini": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "WTV020 Phát Nhạc MP3 Mini Từ Thẻ Nhớ Loa 3W",
+    "url": "https://www.thegioiic.com/wtv020-phat-nhac-mp3-mini-tu-the-nho-loa-3w",
+    "price_vnd": 37620,
+    "stock": 0,
+    "desc": "Tương thích Arduino, AVR, ARM, PIC, nguồn: 3.3VDC, microSD 1GB"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Bộ khoan tay mini loại tốt",
+    "url": "https://icdayroi.com/bo-khoan-tay-mini",
+    "price_vnd": 219000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch Phát Âm Thanh MP3 Kết Hợp Amply DFPlayer Mini",
+    "url": "https://icdayroi.com/mach-phat-am-thanh-mp3-ket-hop-amply-dfplayer-mini",
+    "price_vnd": 29000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "LM4871T",
+    "url": "https://icdayroi.com/lm4871t",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "LM4871",
+    "url": "https://icdayroi.com/lm4871",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Dây chuyển USB sang đầu cắm nguồn 5.5mm * 2.1mm",
+    "url": "https://icdayroi.com/day-chuyen-usb-sang-dau-cam-nguon-5-5mm-2-1mm",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module giải mã âm thanh bluetooth 4.0 MP3 BM3",
+    "url": "https://icdayroi.com/module-giai-ma-am-thanh-bluetooth-4-0-mp3-bm3",
+    "price_vnd": 80000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Jack nguồn Type-C kiểu gài",
+    "url": "https://icdayroi.com/jack-nguon-type-c-kieu-gai",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Jack nguồn Type-C tròn 2 Pin có nắp",
+    "url": "https://icdayroi.com/jack-nguon-type-c-tron-2-pin-co-nap",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch giải mã âm thanh Bluetooth 4.0",
+    "url": "https://icdayroi.com/mach-giai-ma-am-thanh-bluetooth-4-0",
+    "price_vnd": 48000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch khuếch đại âm thanh Bluetooth 4.2 CT14 5Wx2",
+    "url": "https://icdayroi.com/mach-khuech-dai-am-thanh-bluetooth-4-2-ct14-5wx2",
+    "price_vnd": 38000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Module SIM900A",
+    "url": "https://icdayroi.com/module-sim900a",
+    "price_vnd": 180000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch ESP32-S3-N16R8 trò chuyện bằng giọng nói v...",
+    "url": "https://icdayroi.com/mach-esp32-s3-n16r8-tro-chuyen-bang-giong-noi-voi-ai-xiaozhi-co-phat-nhac-tieng-viet-open-source",
+    "price_vnd": 319000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Mini 20mm 8R 1W Dây Nối 1.25mm",
+    "url": "https://dientutuyetnga.com/products/loa-mini-20mm-8r-1w-day-noi-1-25mm",
+    "price_vnd": 13000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Mini 18mm 8R 1W Dây Nối 1.25mm",
+    "url": "https://dientutuyetnga.com/products/loa-mini-18mm-8r-1w-day-noi-1-25mm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Mini 15mm 8R 1W Dây Nối 1.25mm",
+    "url": "https://dientutuyetnga.com/products/loa-mini-15mm-8r-1w-day-noi-1-25mm",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Mini Oval 16×35mm 8R 2W",
+    "url": "https://dientutuyetnga.com/products/loa-mini-oval-16-35mm-8r-2w",
+    "price_vnd": 16000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Bộ 10 Cây Dũa Kim Cương Mini 2×100mm Loại Dẹt",
+    "url": "https://dientutuyetnga.com/products/bo-10-cay-dua-kim-cuong-mini-2-100mm-loai-det",
+    "price_vnd": 90000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R (Đường kính 36mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-duong-kinh-36mm",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 2W 8R",
+    "url": "https://dientutuyetnga.com/products/loa-2w-8r",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 8R 84dB",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-loa-3w-4r-82db",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R 82dB",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-82db",
+    "price_vnd": 22000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Vuông Xanh (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-vuong-xanh-size-52mm",
+    "price_vnd": 38000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Vuông Đỏ (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-vuong-do-size-52mm",
+    "price_vnd": 38000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Tròn (size 52mm) V2",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-tron-size-52mm-v2",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 5W 4R Tròn (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-5w-4r-tron-size-52mm",
+    "price_vnd": 27000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Tròn (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-tron-size-52mm",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R Vuông (size 52mm)",
+    "url": "https://dientutuyetnga.com/products/loa-3w-4r-vuong-size-52mm",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 2W 8R (loa trắng)",
+    "url": "https://dientutuyetnga.com/products/loa-2w-8r-loa-trang",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa 3W 4R (loa trắng)",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-loa-3w-4r-loa-den",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 62mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-cai-cuoi",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 78mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-2",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 2 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-70mm-1",
+    "price_vnd": 45000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm-1",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 100mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-xxmm",
+    "price_vnd": 43000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 1 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-1-tang-xxmm",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Loa Công Suất 2 Tầng 70mm",
+    "url": "https://dientutuyetnga.com/products/loa-cong-suat-2-tang-xxmm",
+    "price_vnd": 40000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ }
+}

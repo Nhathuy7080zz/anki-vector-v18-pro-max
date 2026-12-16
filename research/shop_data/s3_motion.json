@@ -1,0 +1,2033 @@
+{
+ "N20": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "ULN2003AD Transistor NPN 7 Ngõ Ra Darlington 50V 0.5A SOP-16",
+    "url": "https://www.thegioiic.com/uln2003ad-transistor-npn-7-ngo-ra-darlington-50v-0-5a-sop-16",
+    "price_vnd": 5700,
+    "stock": 955,
+    "desc": "Transistor NPN 7-Ouput Darlington 50V 0.5A SOP-16"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "RV24YN20S-103 Biến Trở, Chiết Áp Tocos 10 KOhm 2W 10% 1 Vòng",
+    "url": "https://www.thegioiic.com/rv24yn20s-103-bien-tro-chiet-ap-tocos-10-kohm-2w-10-1-vong",
+    "price_vnd": 29640,
+    "stock": 466,
+    "desc": "10%, núm vặn 6 x 20mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ULN2004AN Transistor NPN 7 Ngõ Ra Darlington 50V 0.5A 16-DIP",
+    "url": "https://www.thegioiic.com/uln2004an-transistor-npn-7-ngo-ra-darlington-50v-0-5a-16-dip",
+    "price_vnd": 10260,
+    "stock": 430,
+    "desc": "Điện áp Vce max: 50V, dòng Ic max: 0.5A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "UMW ULN2003A Transistor NPN 7 Ngõ Ra Darlington 50V 0.5A SOP-16",
+    "url": "https://www.thegioiic.com/umw-uln2003a-transistor-npn-7-ngo-ra-darlington-50v-0-5a-sop-16",
+    "price_vnd": 4560,
+    "stock": 378,
+    "desc": "Transistor NPN 7-Ouput Darlington 50V 0.5A SOP-16"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "3PI-N20 Bánh Xe Bi Đa Hướng 12mm",
+    "url": "https://www.thegioiic.com/3pi-n20-banh-xe-bi-da-huong-12mm",
+    "price_vnd": 13680,
+    "stock": 375,
+    "desc": "Bánh Mắt Trâu, dùng làm bánh xe robot, Đường kính: 12mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Gá Động Cơ GA12-N20 16x25mm Cao 11.5mm",
+    "url": "https://www.thegioiic.com/ga-dong-co-ga12-n20-16x25mm-cao-11-5mm",
+    "price_vnd": 3420,
+    "stock": 348,
+    "desc": "Vật liệu: nhựa ABS"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "RV24YN20S-202 Biến Trở, Chiết Áp Tocos 2 KOhm 2W 10% 1 Vòng",
+    "url": "https://www.thegioiic.com/rv24yn20s-202-bien-tro-chiet-ap-tocos-2-kohm-2w-10-1-vong",
+    "price_vnd": 29640,
+    "stock": 267,
+    "desc": "10%, núm vặn 6 x 20mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "RV24YN20S-502 Biến Trở, Chiết Áp Tocos 5 KOhm 2W 10% 1 Vòng",
+    "url": "https://www.thegioiic.com/rv24yn20s-502-bien-tro-chiet-ap-tocos-5-kohm-2w-10-1-vong",
+    "price_vnd": 29640,
+    "stock": 238,
+    "desc": "10%, núm vặn 6 x 20mm"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Gá động cơ N20",
+    "url": "https://icdayroi.com/ga-dong-co-n20",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe N20",
+    "url": "https://icdayroi.com/banh-xe-n20",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Động cơ GA12-N20",
+    "url": "https://icdayroi.com/dong-co-ga12-n20",
+    "price_vnd": 58000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe ZJ327 miniQ N20 34MM",
+    "url": "https://icdayroi.com/banh-xe-zj327-miniq-34mm",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh mắt trâu đa hướng N20",
+    "url": "https://icdayroi.com/banh-mat-trau-da-huong-n20",
+    "price_vnd": 7500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Động cơ GA12-N20 (1:30)",
+    "url": "https://icdayroi.com/dong-co-ga12-n20-1-30",
+    "price_vnd": 58000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Động cơ GA12-N20 có encoder",
+    "url": "https://icdayroi.com/dong-co-ga12-n20-co-encoder",
+    "price_vnd": 160000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe 5908-D3 sử dụng cho động cơ N20",
+    "url": "https://icdayroi.com/banh-xe-5908-d3-su-dung-cho-dong-co-n20",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh mắt trâu đa hướng N20 Mini 3PI",
+    "url": "https://icdayroi.com/banh-mat-trau-da-huong-n20-mini-3pi",
+    "price_vnd": 8500,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Ngang DC 12V 53RPM",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-ngang-dc-12v-53rpm",
+    "price_vnd": 90000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Ngang DC 6V 100RPM",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-ngang-dc-6v-100rpm",
+    "price_vnd": 90000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Bánh Xe Giảm Tốc DC 12V 100RPM",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-banh-xe-giam-toc-dc-12v-100rpm",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Bánh Xe Giảm Tốc DC 12V 100RPM",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-banh-xe-giam-toc-dc-12v-100rpm-1",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Bánh Xe Giảm Tốc DC 6V 100RPM",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-banh-xe-giam-toc-dc-6v-100rpm",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Bánh Xe Giảm Tốc DC 6V 60RPM – Bánh Xe Robot",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-banh-xe-giam-toc-dc-6v-60rpm-banh-xe-robot",
+    "price_vnd": 90000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "JGA-N20 Động Cơ Giảm Tốc Encoder 300RPM 12V",
+    "url": "https://dientutuyetnga.com/products/jga-n20-dong-co-giam-toc-encoder-300rpm-12v",
+    "price_vnd": 140000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "JGA-N20 Động Cơ Giảm Tốc Encoder 500RPM",
+    "url": "https://dientutuyetnga.com/products/jga-n20-dong-co-giam-toc-encoder-500rpm",
+    "price_vnd": 140000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "JGA-N20 Động Cơ Giảm Tốc Encoder 300RPM",
+    "url": "https://dientutuyetnga.com/products/jga-n20-dong-co-giam-toc-encoder-300rpm",
+    "price_vnd": 140000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "JGA-N20 Động Cơ Giảm Tốc Encoder 100RPM",
+    "url": "https://dientutuyetnga.com/products/jga-n20-dong-co-giam-toc-encoder-100rpm",
+    "price_vnd": 140000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Giảm Tốc GA12-N20 (cũ)",
+    "url": "https://dientutuyetnga.com/products/dong-co-giam-toc-ga12-n20-1",
+    "price_vnd": 48000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mắt Trâu Đa Hướng 15mm N20 W420",
+    "url": "https://dientutuyetnga.com/products/mat-trau-da-huong-15mm-n20-w420",
+    "price_vnd": 7500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mắt Trâu Đa Hướng N20 W420",
+    "url": "https://dientutuyetnga.com/products/mat-trau-da-huong-n20-w420",
+    "price_vnd": 7500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 60rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-60rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Bánh Xe 43mm N20",
+    "url": "https://dientutuyetnga.com/products/banh-xe-43mm-n20",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 500rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-500rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 300rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-300rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 30rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-30rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 200rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-200rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 1000rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-1000rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 200rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-200rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 60rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-60rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 30rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-30rpm",
+    "price_vnd": 90000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 100rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-100rpm",
+    "price_vnd": 65000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "ULN2003AN",
+    "url": "https://linhkienthuduc.com/san-pham/uln2003an/",
+    "price_vnd": 5000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Mosfet dán 20N06 TO252 Kênh N",
+    "url": "https://linhkienthuduc.com/san-pham/mosfet-20n06-n-channel-to252/",
+    "price_vnd": 2100,
+    "stock": 906
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "G01N20LE MOSFET N-Channel 200V 1.7A 1.5W SOT-23-3L",
+    "url": "https://linhkienthuduc.com/san-pham/g01n20le-mosfet-n-channel-200v-1-7a-1-5w-sot-23-3l/",
+    "price_vnd": 7200,
+    "stock": 2
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đơn 2.0mm 40 Chân 1 Hàng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-don-2-0mm-40-chan-1-hang-xuyen-lo/",
+    "price_vnd": 1026,
+    "stock": 12
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đơn 2.0mm 40 Chân Cong 1 Hàng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-don-2-0mm-40-chan-cong-1-hang-xuyen-lo/",
+    "price_vnd": 1254,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "AN2051-245 2.4G Ceramic Antenna Raisun – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/an2051-245-2-4g-ceramic-antenna-raisun-cai/",
+    "price_vnd": 22800,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Vi điều khiển CH32V003F4U6 QFN20 RISC-V MCU",
+    "url": "https://linhkienthuduc.com/san-pham/vi-dieu-khien-ch32v003f4u6-qfn20-risc-v-mcu/",
+    "price_vnd": 6000,
+    "stock": 23
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Túi ESD chống tĩnh điện 20x30cm",
+    "url": "https://linhkienthuduc.com/san-pham/tui-esd-chong-tinh-dien-20x30cm/",
+    "price_vnd": 1800,
+    "stock": 4198
+   }
+  ]
+ },
+ "động cơ N20": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Gá Động Cơ GA12-N20 16x25mm Cao 11.5mm",
+    "url": "https://www.thegioiic.com/ga-dong-co-ga12-n20-16x25mm-cao-11-5mm",
+    "price_vnd": 3420,
+    "stock": 348,
+    "desc": "Vật liệu: nhựa ABS"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Bánh Xe Dùng Cho Động Cơ N20 34x6.5mm Trục 3mm Màu Đen",
+    "url": "https://www.thegioiic.com/banh-xe-dung-cho-dong-co-n20-34x6-5mm-truc-3mm-mau-den",
+    "price_vnd": 7980,
+    "stock": 151,
+    "desc": "Đường kính: 34mm, rộng: 6.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "N20 Động Cơ Giảm Tốc 3-6VDC, 32-65 rpm, Trục 3mm, Dây Dài 10cm",
+    "url": "https://www.thegioiic.com/n20-dong-co-giam-toc-3-6vdc-32-65-rpm-truc-3mm-day-dai-10cm",
+    "price_vnd": 34500,
+    "stock": 117,
+    "desc": "Kích thước: 24x12x10mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6VDC, 100 rpm, Trục 3mm",
+    "url": "https://www.thegioiic.com/ga12-n20-dong-co-giam-toc-6vdc-100-rpm-truc-3mm",
+    "price_vnd": 67260,
+    "stock": 98,
+    "desc": "Kích thước: 24x12x10mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Có Encoder 6VDC, 100 rpm, Trục 3mm",
+    "url": "https://www.thegioiic.com/ga12-n20-dong-co-giam-toc-co-encoder-6vdc-100-rpm-truc-3mm",
+    "price_vnd": 150480,
+    "stock": 50,
+    "desc": "Kích thước: 30.5x12x10mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ULN2003 Mạch Điều Khiển Động Cơ Bước Xanh Lá",
+    "url": "https://www.thegioiic.com/uln2003-mach-dieu-khien-dong-co-buoc-xanh-la",
+    "price_vnd": 13680,
+    "stock": 45,
+    "desc": "Nguồn: 5~12VDC, tương thích Arduino"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "ULN2003 Bộ Điều Khiển Động Cơ Bước 28BYJ48-5V",
+    "url": "https://www.thegioiic.com/uln2003-bo-dieu-khien-dong-co-buoc-28byj48-5v",
+    "price_vnd": 39900,
+    "stock": 42,
+    "desc": "Nguồn: 5VDC, tương thích Arduino"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "N20 Động Cơ Giảm Tốc Trục Ngang 12VDC, 60 rpm, Trục 3mm",
+    "url": "https://www.thegioiic.com/n20-dong-co-giam-toc-truc-ngang-12vdc-60-rpm-truc-3mm",
+    "price_vnd": 128820,
+    "stock": 41,
+    "desc": "Kích thước: 33x12mm"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Gá động cơ N20",
+    "url": "https://icdayroi.com/ga-dong-co-n20",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Động cơ GA12-N20",
+    "url": "https://icdayroi.com/dong-co-ga12-n20",
+    "price_vnd": 58000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Động cơ GA12-N20 (1:30)",
+    "url": "https://icdayroi.com/dong-co-ga12-n20-1-30",
+    "price_vnd": 58000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Động cơ GA12-N20 có encoder",
+    "url": "https://icdayroi.com/dong-co-ga12-n20-co-encoder",
+    "price_vnd": 160000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe 5908-D3 sử dụng cho động cơ N20",
+    "url": "https://icdayroi.com/banh-xe-5908-d3-su-dung-cho-dong-co-n20",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe N20",
+    "url": "https://icdayroi.com/banh-xe-n20",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe ZJ327 miniQ N20 34MM",
+    "url": "https://icdayroi.com/banh-xe-zj327-miniq-34mm",
+    "price_vnd": 9000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Ngang DC 12V 53RPM",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-ngang-dc-12v-53rpm",
+    "price_vnd": 90000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Ngang DC 6V 100RPM",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-ngang-dc-6v-100rpm",
+    "price_vnd": 90000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Bánh Xe Giảm Tốc DC 12V 100RPM",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-banh-xe-giam-toc-dc-12v-100rpm",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Bánh Xe Giảm Tốc DC 12V 100RPM",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-banh-xe-giam-toc-dc-12v-100rpm-1",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Bánh Xe Giảm Tốc DC 6V 100RPM",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-banh-xe-giam-toc-dc-6v-100rpm",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Bánh Xe Giảm Tốc DC 6V 60RPM – Bánh Xe Robot",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-banh-xe-giam-toc-dc-6v-60rpm-banh-xe-robot",
+    "price_vnd": 90000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "JGA-N20 Động Cơ Giảm Tốc Encoder 300RPM 12V",
+    "url": "https://dientutuyetnga.com/products/jga-n20-dong-co-giam-toc-encoder-300rpm-12v",
+    "price_vnd": 140000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "JGA-N20 Động Cơ Giảm Tốc Encoder 500RPM",
+    "url": "https://dientutuyetnga.com/products/jga-n20-dong-co-giam-toc-encoder-500rpm",
+    "price_vnd": 140000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "JGA-N20 Động Cơ Giảm Tốc Encoder 300RPM",
+    "url": "https://dientutuyetnga.com/products/jga-n20-dong-co-giam-toc-encoder-300rpm",
+    "price_vnd": 140000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "JGA-N20 Động Cơ Giảm Tốc Encoder 100RPM",
+    "url": "https://dientutuyetnga.com/products/jga-n20-dong-co-giam-toc-encoder-100rpm",
+    "price_vnd": 140000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Giảm Tốc GA12-N20 (cũ)",
+    "url": "https://dientutuyetnga.com/products/dong-co-giam-toc-ga12-n20-1",
+    "price_vnd": 48000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 60rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-60rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 500rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-500rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 300rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-300rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 30rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-30rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 200rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-200rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 1000rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-1000rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 200rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-200rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 60rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-60rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 30rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-30rpm",
+    "price_vnd": 90000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 100rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-100rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 100rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-100rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Xoắn 12V 200rpm M3x55",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-xoan-12v-200rpm-m3x55",
+    "price_vnd": 130000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Xoắn 12V 300rpm M3x55",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-xoan-12v-300rpm-m3x55",
+    "price_vnd": 130000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "N20 encoder": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Có Encoder 6VDC, 100 rpm, Trục 3mm",
+    "url": "https://www.thegioiic.com/ga12-n20-dong-co-giam-toc-co-encoder-6vdc-100-rpm-truc-3mm",
+    "price_vnd": 150480,
+    "stock": 50,
+    "desc": "Kích thước: 30.5x12x10mm"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Động cơ GA12-N20 có encoder",
+    "url": "https://icdayroi.com/dong-co-ga12-n20-co-encoder",
+    "price_vnd": 160000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "JGA-N20 Động Cơ Giảm Tốc Encoder 300RPM 12V",
+    "url": "https://dientutuyetnga.com/products/jga-n20-dong-co-giam-toc-encoder-300rpm-12v",
+    "price_vnd": 140000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "JGA-N20 Động Cơ Giảm Tốc Encoder 500RPM",
+    "url": "https://dientutuyetnga.com/products/jga-n20-dong-co-giam-toc-encoder-500rpm",
+    "price_vnd": 140000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "JGA-N20 Động Cơ Giảm Tốc Encoder 300RPM",
+    "url": "https://dientutuyetnga.com/products/jga-n20-dong-co-giam-toc-encoder-300rpm",
+    "price_vnd": 140000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "JGA-N20 Động Cơ Giảm Tốc Encoder 100RPM",
+    "url": "https://dientutuyetnga.com/products/jga-n20-dong-co-giam-toc-encoder-100rpm",
+    "price_vnd": 140000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cảm Biến Tốc Độ Encoder HC-020K",
+    "url": "https://dientutuyetnga.com/products/cam-bien-toc-do-encoder-hc-020k",
+    "price_vnd": 26000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Giảm Tốc GA12-N20 (cũ)",
+    "url": "https://dientutuyetnga.com/products/dong-co-giam-toc-ga12-n20-1",
+    "price_vnd": 48000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Giảm Tốc Encoder 333rpm JGB37-520",
+    "url": "https://dientutuyetnga.com/products/dong-co-giam-toc-encoder-333rpm-jgb37-520",
+    "price_vnd": 211000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cảm Biến Tốc Độ Encoder V2",
+    "url": "https://dientutuyetnga.com/products/cam-bien-toc-do-encoder-v2",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cảm Biến Encoder",
+    "url": "https://dientutuyetnga.com/products/cam-bien-encoder",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 60rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-60rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 500rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-500rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 300rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-300rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 30rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-30rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 200rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-200rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 1000rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-1000rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 200rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-200rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 60rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-60rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 30rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-30rpm",
+    "price_vnd": 90000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 100rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-100rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 100rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-100rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Xoắn 12V 200rpm M3x55",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-xoan-12v-200rpm-m3x55",
+    "price_vnd": 130000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Xoắn 12V 300rpm M3x55",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-xoan-12v-300rpm-m3x55",
+    "price_vnd": 130000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Xoắn 6V 600rpm M3x55",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-xoan-6v-600rpm-m3x55",
+    "price_vnd": 130000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Xoắn 6V 200rpm M3x55",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-xoan-6v-200rpm-m3x55",
+    "price_vnd": 130000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "DRV8833": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "DRV8833 Mạch Điều Khiển Động Cơ DC 2 Kênh",
+    "url": "https://www.thegioiic.com/drv8833-mach-dieu-khien-dong-co-dc-2-kenh",
+    "price_vnd": 17100,
+    "stock": 37,
+    "desc": "Nguồn: 2.7-10.8V, dòng ra: 1.2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "DRV8833PWPR IC Điều Khiển Động Cơ Có Chổi Than, Động Cơ Bước 1.5A 16-HTSSOP",
+    "url": "https://www.thegioiic.com/drv8833pwpr-ic-dieu-khien-dong-co-co-choi-than-dong-co-buoc-1-5a-16-htssop",
+    "price_vnd": 15960,
+    "stock": 15,
+    "desc": "Half Bridge (4)"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "DRV8833 Mini Mạch Điều Khiển Động Cơ DC",
+    "url": "https://www.thegioiic.com/drv8833-mini-mach-dieu-khien-dong-co-dc",
+    "price_vnd": 13680,
+    "stock": 0,
+    "desc": "Nguồn cấp: 3~10VDC, dòng tải: 1.5A"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Mạch điều khiển động cơ DC DRV8833",
+    "url": "https://icdayroi.com/mach-dieu-khien-dong-co-dc-drv8833",
+    "price_vnd": 14000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "DRV8833 Mạch Điều Khiển Động Cơ 2 Kênh",
+    "url": "https://dientutuyetnga.com/products/drv8833-mach-dieu-khien-dong-co-2-kenh",
+    "price_vnd": 94000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Điều Khiển Động Cơ DRV8833 Thay Thế TB6612FNG",
+    "url": "https://dientutuyetnga.com/products/module-dieu-khien-dong-co-drv8833-thay-the-tb6612fng",
+    "price_vnd": 34000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Điều Khiển Động Cơ DRV8833",
+    "url": "https://dientutuyetnga.com/products/module-dieu-khien-dong-co-drv8833",
+    "price_vnd": 65000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "DRV8833 Mạch Điều Khiển Động Cơ DC 2 Kênh – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/drv8833-mach-dieu-khien-dong-co-dc-2-kenh-cai/",
+    "price_vnd": 17000,
+    "stock": 0
+   }
+  ]
+ },
+ "TB6612": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "TB6612 Mạch Điều Khiển Động Cơ DC 1.2A",
+    "url": "https://www.thegioiic.com/tb6612-mach-dieu-khien-dong-co-dc-1-2a",
+    "price_vnd": 42180,
+    "stock": 0,
+    "desc": "Nguồn: 2.7-5.5VDC, Vmotor = 15VDC (max), Iout = 1.2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "TB6612FNG ESP8266 NodeMCU LUA Điều Khiển Động Cơ",
+    "url": "https://www.thegioiic.com/tb6612fng-esp8266-nodemcu-lua-dieu-khien-dong-co",
+    "price_vnd": 67260,
+    "stock": 0,
+    "desc": "Nguồn(VM): 15VDC(max), dòng đỉnh: 3.2A, size: 27x25mm"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Mạch điều khiển động cơ DC TB6612",
+    "url": "https://icdayroi.com/mach-dieu-khien-dong-co-dc-tb6612",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "ESP8266 NodeMCU Lua D1 Mini TB6612 Motor Contro...",
+    "url": "https://icdayroi.com/esp8266-nodemcu-lua-d1-mini-tb6612-motor-control-shield",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "TB6612FNG",
+    "url": "https://icdayroi.com/tb6612fng",
+    "price_vnd": 26000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Điều Khiển Động Cơ TB6612FNG (hàn chân)",
+    "url": "https://dientutuyetnga.com/products/module-dieu-khien-dong-co-tb6612fng-han-chan",
+    "price_vnd": 42000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Điều Khiển Động Cơ Kênh Đôi TB6612",
+    "url": "https://dientutuyetnga.com/products/mach-dieu-khien-dong-co-kenh-doi-tb6612",
+    "price_vnd": 165000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điều Khiển Động Cơ Wemos D1 Mini TB6612FNG",
+    "url": "https://dientutuyetnga.com/products/dieu-khien-dong-co-wemos-d1-mini-tb6612fng",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Điều Khiển Động Cơ DRV8833 Thay Thế TB6612FNG",
+    "url": "https://dientutuyetnga.com/products/module-dieu-khien-dong-co-drv8833-thay-the-tb6612fng",
+    "price_vnd": 34000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Module Điều Khiển Động Cơ TB6612FNG",
+    "url": "https://dientutuyetnga.com/products/module-dieu-khien-dong-co-tb6612fng",
+    "price_vnd": 120000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "TB6612FNG Mạch Điều Khiển Động Cơ DC 1.2A – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/tb6612fng-mach-dieu-khien-dong-co-dc-1-2a-cai/",
+    "price_vnd": 35000,
+    "stock": 0
+   }
+  ]
+ },
+ "bánh xích": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Khung Xe Bánh Xích 2 Động Cơ 241 x 212mm Cao 78mm",
+    "url": "https://www.thegioiic.com/khung-xe-banh-xich-2-dong-co-241-x-212mm-cao-78mm",
+    "price_vnd": 2358660,
+    "stock": 0,
+    "desc": "Điện áp: 6-12VDC"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Xích xe địa hình 30x30mm",
+    "url": "https://icdayroi.com/xich-xe-dia-hinh-30x30mm",
+    "price_vnd": 80000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Xích xe địa hình 20x30mm",
+    "url": "https://icdayroi.com/xich-xe-dia-hinh-20x30mm",
+    "price_vnd": 70000,
+    "stock": null
+   }
+  ],
+  "dttn": [],
+  "lktd": []
+ },
+ "xích cao su": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [],
+  "lktd": []
+ },
+ "bánh xe N20": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "3PI-N20 Bánh Xe Bi Đa Hướng 12mm",
+    "url": "https://www.thegioiic.com/3pi-n20-banh-xe-bi-da-huong-12mm",
+    "price_vnd": 13680,
+    "stock": 375,
+    "desc": "Bánh Mắt Trâu, dùng làm bánh xe robot, Đường kính: 12mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "N20 Bánh Xe Bi Đa Hướng 15mm",
+    "url": "https://www.thegioiic.com/n20-banh-xe-bi-da-huong-15mm",
+    "price_vnd": 9690,
+    "stock": 212,
+    "desc": "Bánh Mắt Trâu, dùng làm bánh xe robot, Đường kính: 15mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Bánh Xe Dùng Cho Động Cơ N20 34x6.5mm Trục 3mm Màu Đen",
+    "url": "https://www.thegioiic.com/banh-xe-dung-cho-dong-co-n20-34x6-5mm-truc-3mm-mau-den",
+    "price_vnd": 7980,
+    "stock": 151,
+    "desc": "Đường kính: 34mm, rộng: 6.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "5908-D3 Bánh Xe 59x8mm Dùng Cho Động Cơ N20",
+    "url": "https://www.thegioiic.com/5908-d3-banh-xe-59x8mm-dung-cho-dong-co-n20",
+    "price_vnd": 37620,
+    "stock": 6,
+    "desc": "Đường kính: 59mm, rộng: 8mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Bánh Xe 43x19mm, Trục 3mm, Dùng Cho Động Cơ N20",
+    "url": "https://www.thegioiic.com/banh-xe-43x19mm-truc-3mm-dung-cho-dong-co-n20",
+    "price_vnd": 11400,
+    "stock": 0,
+    "desc": "Đường kính: 43mm, D-type"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Bánh Xe Dùng Cho Động Cơ N20 34x6.5mm Trục 3mm Màu Trắng",
+    "url": "https://www.thegioiic.com/banh-xe-dung-cho-dong-co-n20-34x6-5mm-truc-3mm-mau-trang",
+    "price_vnd": 1710,
+    "stock": 0,
+    "desc": "Đường kính: 34mm, rộng: 6.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Bánh Xe OMNI Đa Hướng 24mm Cho Động Cơ N20",
+    "url": "https://www.thegioiic.com/banh-xe-omni-da-huong-24mm-cho-dong-co-n20",
+    "price_vnd": 141000,
+    "stock": 0,
+    "desc": "D: 24mm, di chuyển 360°"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe N20",
+    "url": "https://icdayroi.com/banh-xe-n20",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe ZJ327 miniQ N20 34MM",
+    "url": "https://icdayroi.com/banh-xe-zj327-miniq-34mm",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe 5908-D3 sử dụng cho động cơ N20",
+    "url": "https://icdayroi.com/banh-xe-5908-d3-su-dung-cho-dong-co-n20",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh mắt trâu đa hướng N20",
+    "url": "https://icdayroi.com/banh-mat-trau-da-huong-n20",
+    "price_vnd": 7500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh mắt trâu đa hướng N20 Mini 3PI",
+    "url": "https://icdayroi.com/banh-mat-trau-da-huong-n20-mini-3pi",
+    "price_vnd": 8500,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Bánh Xe Giảm Tốc DC 12V 100RPM",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-banh-xe-giam-toc-dc-12v-100rpm",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Bánh Xe Giảm Tốc DC 12V 100RPM",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-banh-xe-giam-toc-dc-12v-100rpm-1",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Bánh Xe Giảm Tốc DC 6V 100RPM",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-banh-xe-giam-toc-dc-6v-100rpm",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Bánh Xe Giảm Tốc DC 6V 60RPM – Bánh Xe Robot",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-banh-xe-giam-toc-dc-6v-60rpm-banh-xe-robot",
+    "price_vnd": 90000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Giảm Tốc GA12-N20 (cũ)",
+    "url": "https://dientutuyetnga.com/products/dong-co-giam-toc-ga12-n20-1",
+    "price_vnd": 48000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 60rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-60rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Bánh Xe 43mm N20",
+    "url": "https://dientutuyetnga.com/products/banh-xe-43mm-n20",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 500rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-500rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 300rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-300rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 30rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-30rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 200rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-200rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 1000rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-1000rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 200rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-200rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 60rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-60rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 30rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-30rpm",
+    "price_vnd": 90000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 6V 100rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-6v-100rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc 12V 100rpm",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-12v-100rpm",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Xoắn 12V 200rpm M3x55",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-xoan-12v-200rpm-m3x55",
+    "price_vnd": 130000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Xoắn 12V 300rpm M3x55",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-xoan-12v-300rpm-m3x55",
+    "price_vnd": 130000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Xoắn 6V 600rpm M3x55",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-xoan-6v-600rpm-m3x55",
+    "price_vnd": 130000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Xoắn 6V 200rpm M3x55",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-xoan-6v-200rpm-m3x55",
+    "price_vnd": 130000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Xoắn 12V 600rpm M3x55",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-xoan-12v-600rpm-m3x55",
+    "price_vnd": 130000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Xoắn 12V 100rpm M3x55",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-xoan-12v-100rpm-m3x55",
+    "price_vnd": 130000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "GA12-N20 Động Cơ Giảm Tốc Trục Xoắn 6V 100rmp M3x55",
+    "url": "https://dientutuyetnga.com/products/ga12-n20-dong-co-giam-toc-truc-xoan-6v-100rmp-m3x55",
+    "price_vnd": 120000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "SG90": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "SG90 Động Cơ Servo 180 Độ, 1.2-2.4 Kg.cm, 4.8 → 6V",
+    "url": "https://www.thegioiic.com/sg90-dong-co-servo-180-do-1-2-2-4-kg-cm-4-8-6v",
+    "price_vnd": 29640,
+    "stock": 476,
+    "desc": "Kích thước: 21.5x11.8x22.7mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "SG90 Động Cơ Servo 360 Độ, 1.8 Kg.cm, 4.8 → 6 V",
+    "url": "https://www.thegioiic.com/sg90-dong-co-servo-360-do-1-8-kg-cm-4-8-6-v",
+    "price_vnd": 33046,
+    "stock": 178,
+    "desc": "Kích thước: 21.5x11.8x22.7mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Bộ Cánh Tay Servo SG90 Nhựa 6 Lỗ Màu Trắng",
+    "url": "https://www.thegioiic.com/bo-canh-tay-servo-sg90-nhua-6-lo-mau-trang",
+    "price_vnd": 9996,
+    "stock": 40,
+    "desc": "Vật liệu: nhựa, dùng cho SG90"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Gá Động Cơ Servo SG90",
+    "url": "https://www.thegioiic.com/ga-dong-co-servo-sg90",
+    "price_vnd": 5700,
+    "stock": 22,
+    "desc": "Vật liệu: acrylic, dày: 3mm "
+   },
+   {
+    "shop": "thegioiic",
+    "name": "5908-20T Bánh Xe 59x8mm Dùng Cho Động Cơ Servo SG90",
+    "url": "https://www.thegioiic.com/5908-20t-banh-xe-59x8mm-dung-cho-dong-co-servo-sg90",
+    "price_vnd": 37620,
+    "stock": 21,
+    "desc": "Đường kính: 59mm, rộng: 8mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Điều Khiển Động Cơ Servo SG90 MG995 MG996",
+    "url": "https://www.thegioiic.com/mach-dieu-khien-dong-co-servo-sg90-mg995-mg996",
+    "price_vnd": 120840,
+    "stock": 17,
+    "desc": "Nguồn: 5-9VDC, 2 kênh, độ rộng xung 0.5~2.5s"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Khung Tay Gắp Nhựa Acrylic Tự Lắp Dùng Cho Servo SG90",
+    "url": "https://www.thegioiic.com/khung-tay-gap-nhua-acrylic-tu-lap-dung-cho-servo-sg90",
+    "price_vnd": 78660,
+    "stock": 10,
+    "desc": "Vật liệu: mica"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Khung Cánh Tay Robot 4 Bậc Tự Do Servo SG90",
+    "url": "https://www.thegioiic.com/khung-canh-tay-robot-4-bac-tu-do-servo-sg90",
+    "price_vnd": 234840,
+    "stock": 0,
+    "desc": "Vật liệu: Gỗ"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Gá Servo SG90",
+    "url": "https://icdayroi.com/ga-servo-sg90",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Servo SG90 180 độ",
+    "url": "https://icdayroi.com/servo-sg90",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Động cơ servo 360 độ SG90",
+    "url": "https://icdayroi.com/dong-co-servo-360-do-sg90",
+    "price_vnd": 42000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe 5908-20T sử dụng cho servo SG90",
+    "url": "https://icdayroi.com/banh-xe-5908-20t-su-dung-cho-servo-sg90",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch điều khiển servo MG996 MG995 SG90 UART",
+    "url": "https://icdayroi.com/mach-dieu-khien-servo-mg996-mg995-sg90-uart",
+    "price_vnd": 85000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Khung cánh tay robot mini (chưa lắp ráp)",
+    "url": "https://icdayroi.com/khung-canh-tay-robot-mini-chua-lap-rap",
+    "price_vnd": 70000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch test động cơ RC Servo",
+    "url": "https://icdayroi.com/mach-test-dong-co-rc-servo",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Combo xe 3 bánh tránh vật cản (chưa lắp sẵn)",
+    "url": "https://icdayroi.com/combo-xe-3-banh-tranh-vat-can-chua-lap-san",
+    "price_vnd": 310000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "24158 Bánh Xe Omni Đa Hướng Tròn SG90",
+    "url": "https://dientutuyetnga.com/products/24158-banh-xe-omni-da-huong-tron-sg90",
+    "price_vnd": 125000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo SG90",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-sg90-1",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tay Kẹp Gắp Servo SG90 In 3D",
+    "url": "https://dientutuyetnga.com/products/tay-kep-gap-servo-sg90-in-3d",
+    "price_vnd": 47000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Khung Cánh Tay Robot Kèm Servo SG90 4 Bậc Và Joystick",
+    "url": "https://dientutuyetnga.com/products/khung-canh-tay-robot-kem-servo-sg90-4-bac-va-joystick",
+    "price_vnd": 335000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Khung Cánh Tay Robot Servo 4 Bậc (màu đen)",
+    "url": "https://dientutuyetnga.com/products/khung-canh-tay-robot-servo-4-bac-mau-den",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Gá Động Cơ SG90",
+    "url": "https://dientutuyetnga.com/products/ga-dong-co-sg90",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Điều Khiển Servo MG995 MG996 SG90 UART",
+    "url": "https://dientutuyetnga.com/products/mach-dieu-khien-servo-mg995-mg996-sg90-uart",
+    "price_vnd": 105000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SG90 Động Cơ Servo 360 Độ",
+    "url": "https://dientutuyetnga.com/products/sg90-dong-co-servo-360-do",
+    "price_vnd": 32000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Khung Cánh Tay Robot Servo 4 Bậc",
+    "url": "https://dientutuyetnga.com/products/khung-canh-tay-robot-servo-4-bac",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo SG90 (không khóa)",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-sg90",
+    "price_vnd": 30000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Động Cơ Servo SG90 180 độ gear nhựa",
+    "url": "https://linhkienthuduc.com/san-pham/dong-co-servo-sg90-180-do-gear-nhua/",
+    "price_vnd": 26000,
+    "stock": 0
+   }
+  ]
+ },
+ "MG90S": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "MG90S Động Cơ Servo 90 Độ, Răng Nhựa, 1.8 kg.cm, 4.8 → 6V",
+    "url": "https://www.thegioiic.com/mg90s-dong-co-servo-90-do-rang-nhua-1-8-kg-cm-4-8-6v",
+    "price_vnd": 42180,
+    "stock": 248,
+    "desc": "Kích thước: 22.8x12.2x28.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "MG90S Động Cơ Servo 360 Độ, Răng Kim Loại, 1.8 kg.cm, 4.8 → 6V",
+    "url": "https://www.thegioiic.com/mg90s-dong-co-servo-360-do-rang-kim-loai-1-8-kg-cm-4-8-6v",
+    "price_vnd": 52440,
+    "stock": 153,
+    "desc": "Kích thước: 22.8x12.2x28.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "MG90S Động Cơ Servo 180 Độ, Răng Nhựa, 1.8 kg.cm, 4.8 → 6V",
+    "url": "https://www.thegioiic.com/mg90s-dong-co-servo-180-do-rang-nhua-1-8-kg-cm-4-8-6v",
+    "price_vnd": 39900,
+    "stock": 140,
+    "desc": "Kích thước: 22.8x12.2x28.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Bộ Cánh Tay Servo MG90S Nhựa 5 Lỗ Màu Đen",
+    "url": "https://www.thegioiic.com/bo-canh-tay-servo-mg90s-nhua-5-lo-mau-den",
+    "price_vnd": 9996,
+    "stock": 46,
+    "desc": "Vật liệu: nhựa, dùng cho MG90S"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "MG90S Động Cơ Servo 360 Độ, Răng Nhựa, 1.8 kg.cm, 4.8 → 6V",
+    "url": "https://www.thegioiic.com/mg90s-dong-co-servo-360-do-rang-nhua-1-8-kg-cm-4-8-6v",
+    "price_vnd": 42180,
+    "stock": 18,
+    "desc": "Kích thước: 22.8x12.2x28.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Khung Cánh Tay Robot 4 Bậc Tự Do Servo MG90S",
+    "url": "https://www.thegioiic.com/khung-canh-tay-robot-4-bac-tu-do-servo-mg90s",
+    "price_vnd": 271320,
+    "stock": 0,
+    "desc": "Vật liệu: Gỗ"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Mạch Điều Khiển Động Cơ Servo SG90 MG90S SG5010 MG996R",
+    "url": "https://www.thegioiic.com/mach-dieu-khien-dong-co-servo-sg90-mg90s-sg5010-mg996r",
+    "price_vnd": 82080,
+    "stock": 0,
+    "desc": "Nguồn: 3-5VDC, 1 kênh"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Servo MG90S 360 độ (Bánh răng kim loại)",
+    "url": "https://icdayroi.com/servo-mg90s-360-do-banh-rang-kim-loai",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Servo MG90S 180 độ (Bánh răng kim loại)",
+    "url": "https://icdayroi.com/servo-mg90s-1",
+    "price_vnd": 69000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Bánh xe 5908-20T sử dụng cho servo SG90",
+    "url": "https://icdayroi.com/banh-xe-5908-20t-su-dung-cho-servo-sg90",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Gá FPV cho RC servo",
+    "url": "https://icdayroi.com/ga-fpv-cho-rc-servo",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Khung cánh tay robot mini (chưa lắp ráp)",
+    "url": "https://icdayroi.com/khung-canh-tay-robot-mini-chua-lap-rap",
+    "price_vnd": 70000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S Bánh Răng Bán Kim Loại",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s-banh-rang-ban-kim-loai",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S 360 độ",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s-360-do",
+    "price_vnd": 42000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S Bánh Răng Kim Loại (360 Độ)",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s-banh-rang-kim-loai-360-do",
+    "price_vnd": 70000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S Bánh Răng Kim Loại",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s-banh-rang-kim-loai",
+    "price_vnd": 65000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Động cơ servo MG90S 180 độ metal gear",
+    "url": "https://linhkienthuduc.com/san-pham/dong-co-servo-mg90s-180-do-metal-gear/",
+    "price_vnd": 31000,
+    "stock": 0
+   }
+  ]
+ },
+ "servo mini": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "MSD-E3 Mạch Điều Khiển Động Cơ Servo Mini 3A 30W",
+    "url": "https://www.thegioiic.com/msd-e3-mach-dieu-khien-dong-co-servo-mini-3a-30w",
+    "price_vnd": 604200,
+    "stock": 0,
+    "desc": "6-30VDC, 0-3A, 1-30W"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "MKS XDrive MINI ODrive V3.6 AS5047P Mạch Điều Khiển Động Cơ BLDC Servo Không Chổi Than 60A",
+    "url": "https://www.thegioiic.com/mks-xdrive-mini-odrive-v3-6-as5047p-mach-dieu-khien-dong-co-bldc-servo-khong-choi-than-60a",
+    "price_vnd": 934000,
+    "stock": 0,
+    "desc": "Nguồn: 5-12VDC, kích thước: 64x47mm"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Khung cánh tay robot mini (chưa lắp ráp)",
+    "url": "https://icdayroi.com/khung-canh-tay-robot-mini-chua-lap-rap",
+    "price_vnd": 70000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S Bánh Răng Bán Kim Loại",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s-banh-rang-ban-kim-loai",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo SG90",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-sg90-1",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cánh Tay Rocker Lái Servo Kim Loại 25T",
+    "url": "https://dientutuyetnga.com/products/canh-tay-rocker-lai-servo-kim-loai-25t",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cánh Tay Rocker Lái Servo Đôi Kim Loại 25T",
+    "url": "https://dientutuyetnga.com/products/canh-tay-rocker-lai-servo-doi-kim-loai-25t",
+    "price_vnd": 36000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đĩa Servo 25T MG995 MG996 (xanh)",
+    "url": "https://dientutuyetnga.com/products/dia-servo-25t-mg995-mg996-xanh",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S 360 độ",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s-360-do",
+    "price_vnd": 42000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S Bánh Răng Kim Loại (360 Độ)",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s-banh-rang-kim-loai-360-do",
+    "price_vnd": 70000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SG90 Động Cơ Servo 360 Độ",
+    "url": "https://dientutuyetnga.com/products/sg90-dong-co-servo-360-do",
+    "price_vnd": 32000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đĩa Servo 25T MG995 MG996",
+    "url": "https://dientutuyetnga.com/products/dia-servo-25t-mg995-mg996",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ RC Servo MG996R 360 độ (kim loại)",
+    "url": "https://dientutuyetnga.com/products/dong-co-rc-servo-mg996r-360-do",
+    "price_vnd": 83000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Phụ Kiện Servo",
+    "url": "https://dientutuyetnga.com/products/phu-kien-servo",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LX-16A Động Cơ RC Servo Bus",
+    "url": "https://dientutuyetnga.com/products/lx-16a-dong-co-rc-servo-bus",
+    "price_vnd": 360000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S Bánh Răng Kim Loại",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s-banh-rang-kim-loai",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cánh Tay Servo Kim Loại 25T",
+    "url": "https://dientutuyetnga.com/products/canh-tay-servo-kim-loai-25t",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SG92R Động Cơ RC Servo",
+    "url": "https://dientutuyetnga.com/products/sg92r-dong-co-rc-servo",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LD-20MG Động Cơ RC Servo 20Kg",
+    "url": "https://dientutuyetnga.com/products/ld-20mg-dong-co-rc-servo-20kg",
+    "price_vnd": 405000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ RC Servo MG996R (kim loại)",
+    "url": "https://dientutuyetnga.com/products/dong-co-rc-servo-mg996",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo SG90 (không khóa)",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-sg90",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Test Động Cơ RC Servo",
+    "url": "https://dientutuyetnga.com/products/mach-test-dong-co-rc-servo",
+    "price_vnd": 25000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "servo 9g": {
+  "tgic": [],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Servo SG92R",
+    "url": "https://icdayroi.com/servo-sg92r",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Servo SG90 180 độ",
+    "url": "https://icdayroi.com/servo-sg90",
+    "price_vnd": 35000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Gá FPV cho RC servo",
+    "url": "https://icdayroi.com/ga-fpv-cho-rc-servo",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Đĩa RC Servo kim loại MG995, MG996",
+    "url": "https://icdayroi.com/dia-rc-servo-kim-loai-mg995-mg996-1",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Động cơ servo 360 độ SG90",
+    "url": "https://icdayroi.com/dong-co-servo-360-do-sg90",
+    "price_vnd": 42000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Servo MG90S 360 độ (Bánh răng kim loại)",
+    "url": "https://icdayroi.com/servo-mg90s-360-do-banh-rang-kim-loai",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Combo Arduino Starter Kit V1",
+    "url": "https://icdayroi.com/combo-arduino-starter-kit-v1",
+    "price_vnd": 450000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Combo Arduino Starter Kit V2",
+    "url": "https://icdayroi.com/combo-arduino-starter-kit-v2",
+    "price_vnd": 550000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S Bánh Răng Bán Kim Loại",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s-banh-rang-ban-kim-loai",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo SG90",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-sg90-1",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cánh Tay Rocker Lái Servo Kim Loại 25T",
+    "url": "https://dientutuyetnga.com/products/canh-tay-rocker-lai-servo-kim-loai-25t",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cánh Tay Rocker Lái Servo Đôi Kim Loại 25T",
+    "url": "https://dientutuyetnga.com/products/canh-tay-rocker-lai-servo-doi-kim-loai-25t",
+    "price_vnd": 36000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đĩa Servo 25T MG995 MG996 (xanh)",
+    "url": "https://dientutuyetnga.com/products/dia-servo-25t-mg995-mg996-xanh",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S 360 độ",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s-360-do",
+    "price_vnd": 42000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S Bánh Răng Kim Loại (360 Độ)",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s-banh-rang-kim-loai-360-do",
+    "price_vnd": 70000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SG90 Động Cơ Servo 360 Độ",
+    "url": "https://dientutuyetnga.com/products/sg90-dong-co-servo-360-do",
+    "price_vnd": 32000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Đĩa Servo 25T MG995 MG996",
+    "url": "https://dientutuyetnga.com/products/dia-servo-25t-mg995-mg996",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ RC Servo MG996R 360 độ (kim loại)",
+    "url": "https://dientutuyetnga.com/products/dong-co-rc-servo-mg996r-360-do",
+    "price_vnd": 83000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Phụ Kiện Servo",
+    "url": "https://dientutuyetnga.com/products/phu-kien-servo",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s",
+    "price_vnd": 40000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LX-16A Động Cơ RC Servo Bus",
+    "url": "https://dientutuyetnga.com/products/lx-16a-dong-co-rc-servo-bus",
+    "price_vnd": 360000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo MG90S Bánh Răng Kim Loại",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-mg90s-banh-rang-kim-loai",
+    "price_vnd": 65000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Cánh Tay Servo Kim Loại 25T",
+    "url": "https://dientutuyetnga.com/products/canh-tay-servo-kim-loai-25t",
+    "price_vnd": 20000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SG92R Động Cơ RC Servo",
+    "url": "https://dientutuyetnga.com/products/sg92r-dong-co-rc-servo",
+    "price_vnd": 55000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "LD-20MG Động Cơ RC Servo 20Kg",
+    "url": "https://dientutuyetnga.com/products/ld-20mg-dong-co-rc-servo-20kg",
+    "price_vnd": 405000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ RC Servo MG996R (kim loại)",
+    "url": "https://dientutuyetnga.com/products/dong-co-rc-servo-mg996",
+    "price_vnd": 75000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Động Cơ Servo SG90 (không khóa)",
+    "url": "https://dientutuyetnga.com/products/dong-co-servo-sg90",
+    "price_vnd": 30000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mạch Test Động Cơ RC Servo",
+    "url": "https://dientutuyetnga.com/products/mach-test-dong-co-rc-servo",
+    "price_vnd": 25000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ }
+}

@@ -1,0 +1,17 @@
+URL: https://dientutuyetnga.com/products/module-ads1115-16-bit-adc-4-channel
+TITLE: Module ADS1115 16-Bit ADC 4 Channel
+PRICE_VND: 65000
+STOCK: {'available': True, 'inventory_quantity': -81}
+MM_TOKENS: ['18x28mm']
+---
+DC:2~5.5V(giao tiếp I2C)
+####
+Module ADS1115 16-Bit ADC 4 Channel
+cung cấp độ chính xác cao thông qua I2C.ADS1115 có thể  đo được nhiều tín hiệu và rất dễ sử dụng.
+Thông số kỹ thuật ADS1115 :
+Phạm vi cung cấp điện rộng: 2 ~ 5.5V
+Tốc độ dữ liệu lập trình: 8SPS đến 860SPS
+Độ phân giải : 16 bit
+Giao tiếp : I2C
+Tiêu thụ dòng thấp : 150uA
+Kích thước : 18x28mm
