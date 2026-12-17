@@ -159,7 +159,10 @@ def run():
     by_file = {}
     for n, v in P.items():
         by_file.setdefault(v["file"], []).append(n)
-    expect = {f: (sum(len(P[n]["shape"].Solids()) for n in ns), sum(P[n]["shape"].Volume() for n in ns)) for f, ns in by_file.items()}
+    # the tich ky vong = tong tung solid (giong cach tinh phia doc lai). Volume() cua ca compound co the lech khi cac
+    # solid dung chung mat (STEP carrier tu KiCad: compound 3516.96 vs tong solid 3530.38 mm3)
+    expect = {f: (sum(len(P[n]["shape"].Solids()) for n in ns), sum(s.Volume() for n in ns for s in P[n]["shape"].Solids()))
+              for f, ns in by_file.items()}
     expect["full_assembly"] = (sum(e[0] for e in expect.values()), sum(e[1] for e in expect.values()))
     for f in list(by_file) + ["full_assembly"]:
         p = EXPORT / f"{f}.step"

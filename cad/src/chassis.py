@@ -1,7 +1,7 @@
 """chassis_base v2: thung de (tub) giua 2 dai xich + khay module (module_tray) nam trong thung.
 
-Bo cuc trong thung (tu duoi len): san -> 2 MT3608 nam phang -> khay module (ADS1115, DRV8833, BMI160)
--> board ESP32-S3 (gac tren cot khay phia sau + cot san phia truoc, tren mep thung).
+Bo cuc trong thung (tu duoi len): san -> 2 MT3608 nam phang -> khay module (DRV8833, BMI160)
+-> carrier PCB (GD4, z 19.7-20.9; tru do H1..H3 tren khay + goi sau) -> board ESP32-S3 cam header 2x20 tren carrier.
 2 motor N20 so le: trai o truc sau, phai o truc truoc. Moi kich thuoc doc tu cad/dimensions.json.
 """
 from __future__ import annotations
@@ -38,20 +38,6 @@ def cliff_positions():
     return [(xf, cl["y"]), (xf, -cl["y"]), (xr, cl["y"]), (xr, -cl["y"])]
 
 
-def _board_post(x, z_base, add):
-    """Cot do mep board ESP32: de do + gai giu mep (2 ben)."""
-    e = C["esp32s3_cam_board"]
-    bp = MT["board_post"]
-    hwb = e["W"] / 2
-    zb = L["esp32_board"]["pcb_bottom_z"]
-    for s in (1, -1):
-        yp0 = s * (hwb + FIT)
-        add.append(box(x - bp["size"] / 2, yp0, z_base - 0.01, x + bp["size"] / 2, yp0 + s * bp["size"], zb + e["pcb_t"] + 0.2 + bp["lip_t"]))
-        add.append(box(x - bp["size"] / 2, s * (hwb - bp["pad_w"] + 0.3), z_base - 0.01, x + bp["size"] / 2, yp0 + s * 0.01, zb))
-        add.append(box(x - bp["size"] / 2, s * (hwb - bp["hook"]), zb + e["pcb_t"] + 0.2,
-                       x + bp["size"] / 2, yp0 + s * 0.01, zb + e["pcb_t"] + 0.2 + bp["lip_t"]))
-
-
 def tub() -> cq.Shape:
     x0, x1, hw = CH["x_min"], CH["x_max"], CH["half_w"]
     z0, z1 = CH["z_bottom"], CH["z_top"]
@@ -77,9 +63,11 @@ def tub() -> cq.Shape:
         wx, wy = (cl["window"][1], cl["window"][0]) if cl["long_axis"] == "y" else cl["window"]
         sub.append(cbox(x, y, (z0 + cl["face_z"]) / 2, wx, wy, cl["face_z"] - z0 + 0.2))
 
-    # --- tru vit goc (M2 tu duoi len than, dau vit chim)
+    # --- tru vit goc (M2 tu duoi len than, dau vit chim); GD4: tren z corner_step_z thu nho de lot hoc goc carrier
+    zst = CH["corner_step_z"]
     for (x, y) in CH["corner_screws"]:
-        add.append(cyl(CH["corner_screw_d"] / 2, z1 - z0 - 0.5, (x, y, z0 + 0.5)))
+        add.append(cyl(CH["corner_screw_d"] / 2, zst - z0 - 0.5, (x, y, z0 + 0.5)))
+        add.append(cyl(CH["corner_screw_d_top"] / 2, z1 - zst + 0.01, (x, y, zst - 0.01)))
         sub.append(cyl(M2["clear_d"] / 2, z1 - z0 + 2, (x, y, z0 - 1)))
         sub.append(cyl(M2["cbore_d"] / 2, CH["cbore_top_z"] - z0 + 1, (x, y, z0 - 1)))
 
@@ -115,14 +103,11 @@ def tub() -> cq.Shape:
     # --- gan do khay module tren vach doc
     tr = CH["tray_rib"]
     for s in (1, -1):
-        add.append(box(-tr["x_half"], s * tr["y_in"], MT["z"][0] - tr["h"], tr["x_half"], s * (yi + 0.5), MT["z"][0]))
-    # --- goi do mep sau board ESP32 (noi vao vach sau thung)
+        xe = min(tr["x_half"], MT["corner_notch"]["x_min"] - 0.3) if s > 0 else tr["x_half"]   # GD4: cho J7
+        add.append(box(-tr["x_half"], s * tr["y_in"], MT["z"][0] - tr["h"], xe, s * (yi + 0.5), MT["z"][0]))
+    # --- goi do mep sau CARRIER (noi vao vach sau thung); ESP32 cam header tren carrier
     lg_ = CH["esp_rear_ledge"]
-    zb_ = L["esp32_board"]["pcb_bottom_z"]
-    add.append(box(lg_["wall_x"], -lg_["y_half"], lg_["z_bottom"], lg_["x"][1], lg_["y_half"], z1))
-    add.append(box(lg_["x"][0], -lg_["y_half"], z1 - 0.01, lg_["x"][1], lg_["y_half"], zb_))
-    if CH["board_posts"]["x_front"] is not None:
-        _board_post(CH["board_posts"]["x_front"], zf, add)
+    add.append(box(lg_["wall_x"], -lg_["y_half"], lg_["z_bottom"], lg_["x"][1], lg_["y_half"], lg_["top_z"]))
 
     body = union_all([body] + add)
     body = body.intersect(_tub_outer(z0, z1 + 5))  # cot board duoc phep vuot mep tren
@@ -138,10 +123,17 @@ def module_tray() -> cq.Shape:
         sub.append(rrect_prism(x, y, lx, wy, min(wy, lx) / 2 - 0.01, z0 - 1, z1 + 1))
     for (x, y) in MT["screws"]:
         sub.append(cyl(M2["clear_d"] / 2, z1 - z0 + 2, (x, y, z0 - 1)))
-    _board_post(MT["board_post_x"], z1, add)
-    # chan dau -x cho tung module (khong vuot ra mep khay / ray motor)
+    # GD4: tru do carrier PCB tai lo H1..H3 (lo moi M2 tu tren xuong)
+    so = MT["carrier_standoffs"]
+    for (x, y) in so["xy"]:
+        add.append(cyl(so["d"] / 2, so["top_z"] - z1 + 0.01, (x, y, z1 - 0.01)))
+        sub.append(cyl(M2["pilot_d"] / 2, so["top_z"] - z1 + 1, (x, y, z1 + 0.5)))
+    # GD4: khoet goc +x+y cho than JST PH J7 (M_R) o mat duoi carrier
+    cn = MT["corner_notch"]
+    sub.append(box(cn["x_min"], cn["y_min"], z0 - 1, MT["x_half"] + 1, MT["y_half"] + 1, z1 + 1))
+    # chan dau -x cho module (khong vuot ra mep khay / ray motor); DRV8833 da cham dau -x khay nen bo qua
     mg = MT["module_guide"]
-    for key, comp in (("ads1115", "ads1115"), ("bmi160", "bmi160")):
+    for key, comp in (("bmi160", "bmi160"),):
         cc = C[comp]
         size = {"x": 0.0, "y": 0.0, "z": 0.0}
         for d_, a_ in zip((cc["L"], cc["W"], cc.get("T", 0)), L[key]["axes"]):

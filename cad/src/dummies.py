@@ -11,7 +11,7 @@ import math
 
 import cadquery as cq
 
-from common import (AXIS, C, COLORS, D, aabb, axes_box, box, cbox, compound, cyl, drivetrain_geom,
+from common import (AXIS, C, COLORS, D, ROOT, aabb, axes_box, box, cbox, compound, cyl, drivetrain_geom,
                     head_geom, lift_geom, place, union_all)
 
 L = D["layout"]
@@ -147,7 +147,7 @@ def build() -> dict:
     add("esp32_usb", union_all(usbs), "metal")
 
     # cac module hop
-    for key, comp, color in (("ads1115", "ads1115", "pcb_blue"), ("perfboard", "perfboard_cut", "pcb"),
+    for key, comp, color in (("ads1115", "ads1115", "pcb_blue"),
                              ("drv8833", "drv8833", "red"), ("bmi160", "bmi160", "pcb_purple"),
                              ("mt3608_act", "mt3608", "pcb_blue"), ("mt3608_logic", "mt3608", "pcb_blue"),
                              ("max98357", "max98357", "pcb_purple")):
@@ -155,6 +155,14 @@ def build() -> dict:
         cc = C[comp]
         dims = (cc["L"], cc["W"], cc.get("T", cc.get("H")))
         add(key, axes_box(lay["center"], dims, lay["axes"]), color)
+
+    # GD4: carrier PCB (STEP xuat tu KiCad, goc user 100,100 -> trung goc CAD), dat mat duoi tai z_bottom
+    cp = D["carrier_pcb"]
+    stp = ROOT / cp["step"]
+    if stp.exists():
+        shp = cq.importers.importStep(str(stp)).val()
+        # KiCad STEP: mat duoi board o z = step_board_bottom_z (kiem bang xuat --board-only)
+        add("carrier_pcb", shp.translate(cq.Vector(0, 0, cp["z_bottom"] - cp["step_board_bottom_z"])), "pcb")
 
     # TP4056 + cong USB-C nho ra phia -x
     lt = L["tp4056"]

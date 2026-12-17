@@ -2,7 +2,7 @@
 + mui thap phia truoc (deck) giua 2 dai xich. Mat truoc u lung la hoc cong (cradle) = bao quet cua dau tren toan
 hanh trinh gat + khe nest_gap, nen dau "long" sat vao lung o moi tu the.
 
-Chi tiet: body_outer_shell (vo, gom 2 cot co), upper_tray (khay tren: TP4056, MAX98357, perfboard, cong tac),
+Chi tiet: body_outer_shell (vo, gom 2 cot co), upper_tray (khay tren: TP4056, MAX98357, ADS1115, cong tac),
 back_strip (dai vuot ve tren dinh lung, lap phang mat vo, giau khe loa ben duoi).
 Mat sau: hoc cong lom (bay) vien vat, gom USB-C ESP32 (qua ong dan), USB-C TP4056 va can gat cong tac.
 """

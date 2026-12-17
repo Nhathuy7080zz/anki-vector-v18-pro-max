@@ -12,7 +12,7 @@
    "tilt_deg": 0.0,
    "lift_deg": 0.0
   },
-  "pairs_tested": 547,
+  "pairs_tested": 543,
   "clashes": []
  },
  "head_tilt_sweep": [
@@ -145,19 +145,19 @@
   {
    "tilt_deg": 30.043,
    "clashes": [],
-   "pairs": 16,
+   "pairs": 17,
    "head_to_body_min_mm": 0.5
   },
   {
    "tilt_deg": 32.522,
    "clashes": [],
-   "pairs": 16,
+   "pairs": 18,
    "head_to_body_min_mm": 0.5
   },
   {
    "tilt_deg": 35.0,
    "clashes": [],
-   "pairs": 16,
+   "pairs": 19,
    "head_to_body_min_mm": 0.5
   }
  ],
@@ -189,7 +189,7 @@
   {
    "lift_deg": 7.5,
    "clashes": [],
-   "pairs": 75,
+   "pairs": 74,
    "to_body_min_mm": 0.2,
    "to_head_min_mm": 3.2,
    "to_track_min_mm": 8.264
@@ -205,7 +205,7 @@
   {
    "lift_deg": 12.5,
    "clashes": [],
-   "pairs": 49,
+   "pairs": 50,
    "to_body_min_mm": 0.2,
    "to_head_min_mm": 3.2,
    "to_track_min_mm": 12.534
@@ -407,12 +407,12 @@
  "step_reimport": [
   {
    "file": "chassis_base.step",
-   "size_kb": 973,
+   "size_kb": 1001,
    "solids": 2,
    "expected_solids": 2,
    "all_valid": true,
-   "volume_mm3": 22201.3,
-   "expected_volume_mm3": 22201.3
+   "volume_mm3": 21999.1,
+   "expected_volume_mm3": 21999.1
   },
   {
    "file": "drive_train.step",
@@ -425,12 +425,12 @@
   },
   {
    "file": "body_shell.step",
-   "size_kb": 3427,
+   "size_kb": 3445,
    "solids": 3,
    "expected_solids": 3,
    "all_valid": true,
-   "volume_mm3": 31077.6,
-   "expected_volume_mm3": 31077.6
+   "volume_mm3": 31305.1,
+   "expected_volume_mm3": 31305.1
   },
   {
    "file": "head_housing.step",
@@ -452,23 +452,23 @@
   },
   {
    "file": "dummy_electronics.step",
-   "size_kb": 797,
-   "solids": 31,
-   "expected_solids": 31,
+   "size_kb": 8592,
+   "solids": 72,
+   "expected_solids": 72,
    "all_valid": true,
-   "volume_mm3": 66799.0,
-   "expected_volume_mm3": 66799.0
+   "volume_mm3": 68529.4,
+   "expected_volume_mm3": 68529.4
   },
   {
    "file": "full_assembly.step",
-   "size_kb": 10194,
-   "solids": 170,
-   "expected_solids": 170,
+   "size_kb": 18211,
+   "solids": 211,
+   "expected_solids": 211,
    "all_valid": true,
-   "volume_mm3": 168017.3,
-   "expected_volume_mm3": 168017.3
+   "volume_mm3": 169773.0,
+   "expected_volume_mm3": 169773.1
   }
  ],
- "elapsed_s": 2226.5,
+ "elapsed_s": 3258.6,
  "PASS": true
 }

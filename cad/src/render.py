@@ -144,7 +144,7 @@ AA_DARK = {"dummy_lcd_aa": (0.02, 0.03, 0.05)}
 EYE = (0.25, 0.95, 1.0)
 
 
-def run(groups=("views", "sections", "exploded", "poses")):
+def run(groups=("views", "sections", "exploded", "poses", "carrier")):
     P = build_parts()
     S = posed(P)
     if "views" in groups:
@@ -155,6 +155,8 @@ def run(groups=("views", "sections", "exploded", "poses")):
         _exploded(P, S)
     if "poses" in groups:
         _poses(P)
+    if "carrier" in groups:
+        _carrier(P, S)
 
 
 def _views(P, S):
@@ -216,6 +218,15 @@ def _exploded(P, S):
     scene(items, (1.0, 0.95, 0.55), "exploded.png", zoom=1.1)
 
 
+def _carrier(P, S):
+    """GD4: carrier PCB trong thung de: an vo than / dau / tay nang / xich / module tang tren."""
+    items = [(s, AA_DARK.get(n, P[n]["rgb"]), 0.3) for n, s in S.items()
+             if P[n]["file"] == "chassis_base"
+             or (P[n]["file"] == "dummy_electronics" and P[n]["group"] == "fixed" and s.BoundingBox().zmax < 38.0)]
+    scene(items, (0.9, 0.75, 1.0), "carrier_fit.png", zoom=1.35)
+    scene(items, (0, 0, 1), "carrier_fit_top.png", parallel=True, zoom=1.3, up=(1, 0, 0))
+
+
 def _poses(P):
     """4 tu the cuc dai: dau ngang len / cui xuong (nhin ngang tu ben trai), tay nang len / ha (iso)."""
     hd, ld = D["head"]["tilt_deg"], D["lift"]["angle_deg"]
@@ -230,4 +241,4 @@ def _poses(P):
 
 if __name__ == "__main__":
     import sys
-    run(tuple(sys.argv[1:]) or ("views", "sections", "exploded", "poses"))
+    run(tuple(sys.argv[1:]) or ("views", "sections", "exploded", "poses", "carrier"))

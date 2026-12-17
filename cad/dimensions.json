@@ -145,10 +145,11 @@
     "ads1115": {
       "L": 28.0,
       "W": 18.0,
-      "T": 4.0,
+      "T": 3.0,
       "src": "linhkienthuduc / dientutuyetnga: 18x28mm",
       "confidence": "shop_page",
-      "url": "https://linhkienthuduc.com/san-pham/ads1115-mach-chuyen-doi-adc/"
+      "url": "https://linhkienthuduc.com/san-pham/ads1115-mach-chuyen-doi-adc/",
+      "T_src": "GD4: PCB 1.6 + ADS1115 goi VSSOP-10 (DGS) cao toi da 1.1 mm (datasheet TI SBAS444) + du 0.3; ban 4.0 truoc la uoc luong khong nguon. Day cap han nam ngang tren hang lo 10 chan. Do lai khi nhan hang (docs/03 muc 8)"
     },
     "max98357": {
       "L": 19.4,
@@ -265,7 +266,8 @@
       "T": 4.5,
       "src": "Cat tu Board dong duc lo 5x7cm (dientutuyetnga); T = PCB 1.6 + linh kien nam",
       "confidence": "datasheet",
-      "url": "https://dientutuyetnga.com/products/board-dong-duc-lo-pcb-5x7cm"
+      "url": "https://dientutuyetnga.com/products/board-dong-duc-lo-pcb-5x7cm",
+      "note": "GD4: KHONG con dung - thay bang carrier PCB (pcb/vector_mainboard)"
     }
   },
   "drivetrain": {
@@ -396,10 +398,15 @@
         -40.5,
         -37.3
       ],
-      "y_half": 12.0,
-      "z_bottom": 19.0,
-      "wall_x": -42.5
-    }
+      "y_half": 11.5,
+      "z_bottom": 17.0,
+      "top_z": 19.7,
+      "wall_x": -42.5,
+      "note": "GD4: goi do mep sau CARRIER (mat duoi z 19.7), khong con do truc tiep board ESP32"
+    },
+    "corner_screw_d_top": 5.6,
+    "corner_step_z": 19.4,
+    "corner_step_note": "GD4: cot vit goc O6.4 den z 19.4, O5.6 phia tren de lot qua hoc r3.1 o goc sau carrier"
   },
   "body": {
     "ZB": 21.0,
@@ -503,7 +510,7 @@
     "upper_tray": {
       "x": [
         -40.5,
-        3.0
+        6.5
       ],
       "z": [
         38.1,
@@ -527,7 +534,8 @@
           -20.0,
           -26.3
         ]
-      ]
+      ],
+      "x_note": "GD4: mep truoc 6.5 (vo than o |y| 21.6, z 39.3 bat dau tai x 7.0) - ADS1115 nho ra 1.65 mm khoi mep khay"
     },
     "speaker": {
       "center_xy": [
@@ -871,38 +879,32 @@
     "ads1115": {
       "part": "ads1115",
       "center": [
-        5.0,
-        9.6,
-        17.3
-      ],
-      "axes": "xyz"
-    },
-    "perfboard": {
-      "part": "perfboard_cut",
-      "center": [
-        -3.2,
+        -0.85,
         0.0,
-        41.55
+        40.85
       ],
-      "axes": "yxz"
+      "axes": "yxz",
+      "note": "GD4: len khay tren (cho perfboard cu), x -9.85..8.15, z 39.35..42.35 (khe vo than ~0.33, MAX98357 0.45, servo nang 0.75 theo z), noi carrier qua cap SH8 J11"
     },
     "drv8833": {
       "part": "drv8833",
       "center": [
-        9.9,
-        -8.6,
+        -9.75,
+        0.0,
         17.3
       ],
-      "axes": "xyz"
+      "axes": "xyz",
+      "note": "GD4: tren khay module, duoi carrier (dai x -19..-0.5); day bay len pad J4/J5 mat duoi carrier"
     },
     "bmi160": {
       "part": "bmi160",
       "center": [
-        -6.5,
-        -9.5,
+        7.5,
+        0.0,
         16.8
       ],
-      "axes": "yxz"
+      "axes": "yxz",
+      "note": "GD4: tren khay module, duoi carrier (x 1..14); day bay len pad J12"
     },
     "tp4056": {
       "part": "tp4056_typec",
@@ -918,19 +920,21 @@
       "part": "mt3608",
       "center": [
         0.0,
-        9.0,
+        -9.0,
         10.3
       ],
-      "axes": "xyz"
+      "axes": "xyz",
+      "note": "GD4: doi ben -> -y, gan pad J2 BOOST_ACT (mat duoi carrier, y=-16.45)"
     },
     "mt3608_logic": {
       "part": "mt3608",
       "center": [
         0.0,
-        -9.0,
+        9.0,
         10.3
       ],
-      "axes": "xyz"
+      "axes": "xyz",
+      "note": "GD4: doi ben -> +y, gan pad J3 BOOST_LOGIC (y=+16.45)"
     },
     "max98357": {
       "part": "max98357",
@@ -984,14 +988,6 @@
     "x_half": 19.2,
     "y_half": 19.0,
     "corner_r": 2.0,
-    "board_post_x": -16.0,
-    "board_post": {
-      "size": 3.0,
-      "lip_t": 1.2,
-      "lip_h": 1.6,
-      "hook": 0.6,
-      "pad_w": 0.8
-    },
     "module_guide": {
       "t": 1.0,
       "h": 1.5,
@@ -999,16 +995,22 @@
     },
     "wire_slots": [
       [
-        -17.5,
-        0.0,
+        -17.0,
+        13.0,
         3.0,
-        10.0
+        8.0
       ],
       [
-        17.5,
-        0.0,
+        -17.0,
+        -13.0,
         3.0,
-        10.0
+        8.0
+      ],
+      [
+        17.0,
+        -13.0,
+        3.0,
+        8.0
       ]
     ],
     "screws": [
@@ -1020,6 +1022,71 @@
         0.0,
         -18.0
       ]
-    ]
+    ],
+    "carrier_standoffs": {
+      "xy": [
+        [
+          -1.35,
+          16.45
+        ],
+        [
+          5.1,
+          -16.45
+        ],
+        [
+          12.86,
+          -16.45
+        ]
+      ],
+      "d": 5.0,
+      "top_z": 19.7,
+      "note": "GD4: tru do carrier tai H1..H3 (vit M2 tu tren xuong, lo moi trong tru)"
+    },
+    "corner_notch": {
+      "x_min": 17.8,
+      "y_min": 13.5,
+      "note": "GD4: khoet goc +x+y cua khay + rut ngan gan do -> cho than JST PH J7 (M_R) mat duoi carrier"
+    }
+  },
+  "carrier_pcb": {
+    "kicad": "pcb/vector_mainboard/vector_mainboard.kicad_pcb",
+    "step": "pcb/export/mainboard.step",
+    "z_bottom": 19.7,
+    "t": 1.2,
+    "layers": 2,
+    "pcb_to_cad": "x_cad = X_pcb - 100, y_cad = 100 - Y_pcb (STEP xuat voi user-origin 100,100)",
+    "bbox_xy": [
+      -41.2,
+      33.5,
+      -18.9,
+      18.9
+    ],
+    "holes_m2": [
+      [
+        -1.35,
+        16.45
+      ],
+      [
+        5.1,
+        -16.45
+      ],
+      [
+        12.86,
+        -16.45
+      ]
+    ],
+    "rear_corner_notch": {
+      "center": [
+        -40.5,
+        17.0
+      ],
+      "r": 3.1,
+      "mirror_y": true
+    },
+    "esp_header": "2x20 P2.54, hang cach 25.4, tam (-15.18, 0); ESP32 day z 23.4",
+    "src": "GD4 thiet ke (gen_pcb.py)",
+    "confidence": "design",
+    "step_board_bottom_z": 0.0,
+    "step_note": "kicad-cli pcb export step --user-origin 100x100mm: XY trung CAD, mat duoi board z=0 (da do: bbox z 0..1.11 voi --board-only)"
   }
 }

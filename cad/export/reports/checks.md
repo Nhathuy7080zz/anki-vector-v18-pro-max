@@ -1,6 +1,6 @@
 # Bao cao kiem tra CAD (tu dong - checks.py)
 
-Ket qua tong: **PASS** - nguong the tich giao 0.001 mm^3, thoi gian 2226.5 s.
+Ket qua tong: **PASS** - nguong the tich giao 0.001 mm^3, thoi gian 3258.6 s.
 
 ## 1. Hinh hoc
 - So chi tiet: 169; loi (khong hop le / chi tiet in nhieu solid): 0
@@ -8,7 +8,7 @@ Ket qua tong: **PASS** - nguong the tich giao 0.001 mm^3, thoi gian 2226.5 s.
 
 ## 2. Dam xuyen tinh (tu the mac dinh)
 - Tu the: dau 0.0 deg, tay nang 0.0 deg
-- So cap kiem tra (sau loc hop bao): 547; so cap dam xuyen: 0
+- So cap kiem tra (sau loc hop bao): 543; so cap dam xuyen: 0
 
 ## 3. Hanh trinh gat dau
 | goc gat (deg) | dam xuyen | khe ho vo dau - vo than (mm) |
@@ -77,10 +77,10 @@ Ket qua tong: **PASS** - nguong the tich giao 0.001 mm^3, thoi gian 2226.5 s.
 ## 6. Doc lai file STEP
 | file | KB | solid | ky vong | hop le | the tich (mm^3) | ky vong |
 |---|---:|---:|---:|---|---:|---:|
-| chassis_base.step | 973 | 2 | 2 | True | 22201.3 | 22201.3 |
+| chassis_base.step | 1001 | 2 | 2 | True | 21999.1 | 21999.1 |
 | drive_train.step | 1149 | 126 | 126 | True | 22578.2 | 22578.2 |
-| body_shell.step | 3427 | 3 | 3 | True | 31077.6 | 31077.6 |
+| body_shell.step | 3445 | 3 | 3 | True | 31305.1 | 31305.1 |
 | head_housing.step | 3083 | 5 | 5 | True | 18682.4 | 18682.4 |
 | lift_arm.step | 512 | 3 | 3 | True | 6678.8 | 6678.8 |
-| dummy_electronics.step | 797 | 31 | 31 | True | 66799.0 | 66799.0 |
-| full_assembly.step | 10194 | 170 | 170 | True | 168017.3 | 168017.3 |
+| dummy_electronics.step | 8592 | 72 | 72 | True | 68529.4 | 68529.4 |
+| full_assembly.step | 18211 | 211 | 211 | True | 169773.0 | 169773.1 |

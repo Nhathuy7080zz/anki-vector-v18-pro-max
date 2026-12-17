@@ -1,0 +1,4463 @@
+{
+ "SH1.0 5P": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [],
+  "lktd": []
+ },
+ "SH1.0 6P": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [],
+  "lktd": []
+ },
+ "SH1.0 8P": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [],
+  "lktd": []
+ },
+ "SH1.0 10P": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [],
+  "lktd": []
+ },
+ "PH2.0 2P": {
+  "tgic": [],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-2P 20CM",
+    "url": "https://icdayroi.com/cable-ph2-0-2p-20cm",
+    "price_vnd": 1400,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-2P 30CM 2 đầu",
+    "url": "https://icdayroi.com/cable-ph2-0-2p-30cm-2-dau",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "PH2.0-2P-2.0mm cái (gói 10 con)",
+    "url": "https://icdayroi.com/ph2-0-2p-2-0mm-cai",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "PH2.0-2P-2.0mm đực cong (gói 10 con)",
+    "url": "https://icdayroi.com/ph2-0-2p-2-0mm-duc-cong",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "PH2.0-2P-2.0mm đực thẳng (gói 10 con)",
+    "url": "https://icdayroi.com/ph2-0-2p-2-0mm-duc-thang",
+    "price_vnd": 2000,
+    "stock": null
+   }
+  ],
+  "dttn": [],
+  "lktd": []
+ },
+ "điện trở 0805": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở 10 KOhm 0805 1%",
+    "url": "https://www.thegioiic.com/dien-tro-10-kohm-0805-1-",
+    "price_vnd": 95,
+    "stock": 76744,
+    "desc": "Code 1002, 1/8W"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở 470 Ohm 0805 5%",
+    "url": "https://www.thegioiic.com/dien-tro-470-ohm-0805-5-",
+    "price_vnd": 82,
+    "stock": 46060,
+    "desc": "Code 471, 1/8W"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở 4.7 KOhm 0805 1%",
+    "url": "https://www.thegioiic.com/dien-tro-4-7-kohm-0805-1-",
+    "price_vnd": 95,
+    "stock": 37644,
+    "desc": "Code 4701, 1/8W"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở 1 KOhm 0805 1%",
+    "url": "https://www.thegioiic.com/dien-tro-1-kohm-0805-1-",
+    "price_vnd": 95,
+    "stock": 27390,
+    "desc": "Code 1001, 1/8W"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở 470 Ohm 0805 1%",
+    "url": "https://www.thegioiic.com/dien-tro-470-ohm-0805-1-",
+    "price_vnd": 95,
+    "stock": 27223,
+    "desc": "Code 4700, 1/8W"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở 47 KOhm 0805 1%",
+    "url": "https://www.thegioiic.com/dien-tro-47-kohm-0805-1-",
+    "price_vnd": 95,
+    "stock": 27150,
+    "desc": "Code 473, 1/8W"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở 0 Ohm 0805 1%",
+    "url": "https://www.thegioiic.com/dien-tro-0-ohm-0805-1-",
+    "price_vnd": 95,
+    "stock": 23760,
+    "desc": "Code 0R0, 1/8W"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở 1 KOhm 0805 5%",
+    "url": "https://www.thegioiic.com/dien-tro-1-kohm-0805-5-",
+    "price_vnd": 82,
+    "stock": 19961,
+    "desc": "Code 102, 1/8W"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Sổ combo 170 loại điện trở 0805 1%",
+    "url": "https://icdayroi.com/so-combo-170-loai-dien-tro-0805-1",
+    "price_vnd": 620000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Điện trở 2.2K 0805 5% (gói 100 con)",
+    "url": "https://icdayroi.com/dien-tro-2k2-0805-5-goi-50-con",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Điện trở 5.6K 0805 1% (gói 100 con)",
+    "url": "https://icdayroi.com/dien-tro-5k6-0805-1-goi-50-con",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Điện trở 390K 0805 1% (gói 100 con)",
+    "url": "https://icdayroi.com/dien-tro-390k-0805-1-goi-50-con",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Điện trở 82K 0805 1% (gói 100 con)",
+    "url": "https://icdayroi.com/dien-tro-82k-0805-1-goi-50-con",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Điện trở 68K 0805 1% (gói 100 con)",
+    "url": "https://icdayroi.com/dien-tro-68k-0805-1-goi-50-con",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Điện trở 56K 0805 1% (gói 100 con)",
+    "url": "https://icdayroi.com/dien-tro-56k-0805-1-goi-50-con",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Điện trở 49.9K 0805 1% (gói 100 con)",
+    "url": "https://icdayroi.com/dien-tro-49-9k-0805-1-goi-50-con-1",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Điện trở 27K 0805 1% (gói 100 con)",
+    "url": "https://icdayroi.com/dien-tro-27k-0805-1-goi-50-con",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Điện trở 18K 0805 1% (gói 100 con)",
+    "url": "https://icdayroi.com/dien-tro-18k-0805-1-goi-50-con",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Điện trở 12K 0805 1% (gói 100 con)",
+    "url": "https://icdayroi.com/dien-tro-12k-0805-1-goi-50-con",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Điện trở 7.5K 0805 1% (gói 100 con)",
+    "url": "https://icdayroi.com/dien-tro-7-5k-0805-1-goi-50-con",
+    "price_vnd": 6000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Sổ Điện Trở SMD 0805 170 Loại 1%",
+    "url": "https://dientutuyetnga.com/products/so-dien-tro-smd-0805-170-loai-1",
+    "price_vnd": 490000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 910K 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-910k-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 91K 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-91k-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 9.1K 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-9-1k-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 9.1M 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-9-1m-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 910 Ohm 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-910-ohm-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 91 Ohm 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-91-ohm-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 9.1 Ohm 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-9-1-ohm-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 8.2M 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-8-2m-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 7.5M 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-7-5m-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 8.2K 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-8-2k-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 7.5K 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-7-5k-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 82K 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-82k-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 75K 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-75k-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 820K 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-820k-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 750K 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-750k-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 8.2 Ohm 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-8-2-ohm-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 7.5 Ohm 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-7-5-ohm-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 82 Ohm 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-82-ohm-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 75 Ohm 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-75-ohm-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 820 Ohm 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-820-ohm-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 750 Ohm 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-750-ohm-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 680K 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-680k-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 68K 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-68k-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện trở Thin Film 220 Ohm 125mW 150V 0805 0.5%",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-thin-film-220-ohm-125mw-150v-0805-0-5/",
+    "price_vnd": 1200,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện trở Thin Film 0 Ohm 200mW 0805",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-0-ohm-200mw-0805/",
+    "price_vnd": 2000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Tụ Ceramic 220nF 50V X7R 0805",
+    "url": "https://linhkienthuduc.com/san-pham/tu-ceramic-220nf-50v-x7r-0805/",
+    "price_vnd": 436,
+    "stock": 1980
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Tụ Ceramic 10uF 50V 0805 X5R",
+    "url": "https://linhkienthuduc.com/san-pham/tu-ceramic-10uf-50v-0805-x5r/",
+    "price_vnd": 1200,
+    "stock": 990
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Tụ ceramic 10uF 25V 0805 X5R",
+    "url": "https://linhkienthuduc.com/san-pham/tu-ceramic-10uf-25v-0805-x5r/",
+    "price_vnd": 570,
+    "stock": 2152
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện Trở 4.7K Ohm 0805 5%",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-4-7k-ohm-0805-1/",
+    "price_vnd": 140,
+    "stock": 3811
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "CBW201209U121T 80mΩ 120Ω-100MHz 0805 Ferrite Beads",
+    "url": "https://linhkienthuduc.com/san-pham/cbw201209u121t-80m%cf%89-120%cf%89-100mhz-0805-ferrite-beads/",
+    "price_vnd": 500,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện trở 27K Ohm 0805 1%",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-27k-ohm-0805-1/",
+    "price_vnd": 60,
+    "stock": 516
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cuộn cảm Inductor SMD 47nH 5% 0805",
+    "url": "https://linhkienthuduc.com/san-pham/cuon-cam-inductor-smd-47nh-5-0805/",
+    "price_vnd": 400,
+    "stock": 90
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Tụ ceramic 22UF 35V 0805",
+    "url": "https://linhkienthuduc.com/san-pham/tu-ceramic-22uf-35v-0805/",
+    "price_vnd": 2500,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Tụ ceramic 22uF 25V 0805",
+    "url": "https://linhkienthuduc.com/san-pham/tu-ceramic-22uf-25v-0805/",
+    "price_vnd": 1700,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "NTC Thermistors 100kΩ 100mW ±1% 3950K 0805",
+    "url": "https://linhkienthuduc.com/san-pham/ntc-thermistors-100k%cf%89-100mw-%c2%b11-3950k-0805/",
+    "price_vnd": 2500,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện trở 120 Ohm 0805 1%",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-120-ohm-0805-1/",
+    "price_vnd": 50,
+    "stock": 179
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện trở 49.9K Ohm 0805 1%",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-49-9k-ohm-0805-1/",
+    "price_vnd": 50,
+    "stock": 8785
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện trở 200K Ohm 0805 1%",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-200k-ohm-0805-1/",
+    "price_vnd": 50,
+    "stock": 4001
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện Trở Nhiệt NTC 10K 1% 3950K 0805",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-nhiet-ntc-10k-1-3950k-0805/",
+    "price_vnd": 1800,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Tụ ceramic 22uF 16V 0603 10%",
+    "url": "https://linhkienthuduc.com/san-pham/tu-ceramic-22uf-16v-0603-10/",
+    "price_vnd": 800,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED 2 Màu Vàng Xanh 0805 Dán SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-2-mau-vang-xanh-0805-dan-smd-trong-suot/",
+    "price_vnd": 798,
+    "stock": 79
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Trắng 0805 SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-trang-0805-smd-trong-suot/",
+    "price_vnd": 342,
+    "stock": 180
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Xanh Lá 0805 SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-xanh-la-0805-smd-trong-suot/",
+    "price_vnd": 239,
+    "stock": 730
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Xanh Dương 0805 SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-xanh-duong-0805-smd-trong-suot/",
+    "price_vnd": 239,
+    "stock": 2500
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Đỏ 0805 SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-do-0805-smd-trong-suot/",
+    "price_vnd": 239,
+    "stock": 950
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Vàng 0805 SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-vang-0805-smd-trong-suot/",
+    "price_vnd": 239,
+    "stock": 840
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Vàng Xanh 0805 SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-vang-xanh-0805-smd-trong-suot/",
+    "price_vnd": 1140,
+    "stock": 743
+   }
+  ]
+ },
+ "tụ 0805 100nF": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Gốm 0805 100nF (0.1uF) 50V",
+    "url": "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v",
+    "price_vnd": 217,
+    "stock": 249217,
+    "desc": "10%, 0805 (2012 Metric)"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Tantalum 100nF 20V 0805 TAJR104K020RNJ",
+    "url": "https://www.thegioiic.com/tu-tantalum-100nf-20v-0805-tajr104k020rnj",
+    "price_vnd": 14820,
+    "stock": 0,
+    "desc": "Code 104 10%, 0805 (2012 Metric)"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Tantalum 100nF 35V 0805 TAJR104K035RNJ",
+    "url": "https://www.thegioiic.com/tu-tantalum-100nf-35v-0805-tajr104k035rnj",
+    "price_vnd": 3990,
+    "stock": 0,
+    "desc": "Code 104 10%, 0805 (2012 Metric)"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Tantalum 100nF 20V 0805 TMCP1D104KTRF",
+    "url": "https://www.thegioiic.com/tu-tantalum-100nf-20v-0805-tmcp1d104ktrf",
+    "price_vnd": 6384,
+    "stock": 0,
+    "desc": "Code 104 10%, 0805 (2012 Metric)"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Tantalum 100nF 25V 0805 TMCP1E104KTRF",
+    "url": "https://www.thegioiic.com/tu-tantalum-100nf-25v-0805-tmcp1e104ktrf",
+    "price_vnd": 15960,
+    "stock": 0,
+    "desc": "Code 104 10%, 0805 (2012 Metric)"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Tụ điện 100nF 50V 0805 ( 1 gói 10 con )",
+    "url": "https://icdayroi.com/tu-dien-100nf-50v-0805",
+    "price_vnd": 2000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Kẹo Xanh 100nF 100V 2A104J-CL11",
+    "url": "https://dientutuyetnga.com/products/tu-keo-xanh-100nf-100v-2a104j-cl11",
+    "price_vnd": 500,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Tụ ceramic 100nF 50V 0805 X7R",
+    "url": "https://linhkienthuduc.com/san-pham/tu-ceramic-100nf-50v-0805-x7r/",
+    "price_vnd": 700,
+    "stock": 7815
+   }
+  ]
+ },
+ "LED 0805": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "LED Đỏ 0805 Dán SMD Trong Suốt",
+    "url": "https://www.thegioiic.com/led-do-0805-dan-smd-trong-suot",
+    "price_vnd": 262,
+    "stock": 43207,
+    "desc": "Size 2x1.2mm, điện áp 1.8-2.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LED Xanh Dương 0805 Dán SMD Trong Suốt",
+    "url": "https://www.thegioiic.com/led-xanh-duong-0805-dan-smd-trong-suot",
+    "price_vnd": 262,
+    "stock": 38506,
+    "desc": "Size 2x1.2mm, điện áp 1.8-2.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LED Xanh Lá 0805 Dán SMD Trong Suốt",
+    "url": "https://www.thegioiic.com/led-xanh-la-0805-dan-smd-trong-suot",
+    "price_vnd": 262,
+    "stock": 35860,
+    "desc": "Size 2x1.2mm, điện áp 1.8-2.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LED Xanh Dương 0805 Dán SMD Trong Suốt Harvatek",
+    "url": "https://www.thegioiic.com/led-xanh-duong-0805-dan-smd-trong-suot-harvatek",
+    "price_vnd": 693,
+    "stock": 15090,
+    "desc": "Size 2x1.2mm, điện áp 1.8-2.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LED Đỏ 0805 Dán SMD Trong Suốt Harvatek",
+    "url": "https://www.thegioiic.com/led-do-0805-dan-smd-trong-suot-harvatek",
+    "price_vnd": 490,
+    "stock": 15060,
+    "desc": "Size 2x1.2mm, điện áp 1.8-2.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LED Xanh Lá 0805 Dán SMD Trong Suốt Harvatek",
+    "url": "https://www.thegioiic.com/led-xanh-la-0805-dan-smd-trong-suot-harvatek",
+    "price_vnd": 684,
+    "stock": 8986,
+    "desc": "Size 2x1.2mm, điện áp 1.8-2.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LED Cam 0805 Dán SMD Trong Suốt Harvatek",
+    "url": "https://www.thegioiic.com/led-cam-0805-dan-smd-trong-suot-harvatek",
+    "price_vnd": 693,
+    "stock": 3137,
+    "desc": "Size 2x1.2mm, điện áp 1.8-2.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LED Vàng 0805 Dán SMD Trong Suốt Harvatek",
+    "url": "https://www.thegioiic.com/led-vang-0805-dan-smd-trong-suot-harvatek",
+    "price_vnd": 490,
+    "stock": 3040,
+    "desc": "Size 2x1.2mm, điện áp 1.8-2.6VDC"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Led RGB 0805 ( gói 10 con )",
+    "url": "https://icdayroi.com/led-rgb-0805",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Led yellow 0805 ( gói 10 con )",
+    "url": "https://icdayroi.com/led-yellow-0805",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Led white 0805 ( gói 10 con )",
+    "url": "https://icdayroi.com/led-white-0805",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Led blue 0805 ( gói 10 con )",
+    "url": "https://icdayroi.com/led-blue-0805",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Led green 0805 ( gói 10 con )",
+    "url": "https://icdayroi.com/led-green-0805",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Led red 0805 ( gói 10 con )",
+    "url": "https://icdayroi.com/led-red-0805",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cuộn cảm 22uH 0805 (gói 5 con)",
+    "url": "https://icdayroi.com/cuon-cam-22uh-0805-goi-5-con",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cuộn cảm 15uH 0805 (gói 5 con)",
+    "url": "https://icdayroi.com/cuon-cam-15uh-0805-goi-5-con",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cuộn cảm 8.2uH 0805 (gói 5 con)",
+    "url": "https://icdayroi.com/cuon-cam-8-2uh-0805-goi-5-con",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cuộn cảm 6.8uH 0805 (gói 5 con)",
+    "url": "https://icdayroi.com/cuon-cam-6-8uh-0805-goi-5-con",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cuộn cảm 5.6uH 0805 (gói 5 con)",
+    "url": "https://icdayroi.com/cuon-cam-5-6uh-0805-goi-5-con",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cuộn cảm 4.7uH 0805 (gói 5 con)",
+    "url": "https://icdayroi.com/cuon-cam-4-7uh-0805-goi-5-con",
+    "price_vnd": 2000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dimmer Điều khiển Đèn LED Từ Xa 40A",
+    "url": "https://dientutuyetnga.com/products/dimmer-dieu-chinh-den-led-tu-xa-40a",
+    "price_vnd": 205000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dimmer Điều Chỉnh LED 30A 360W",
+    "url": "https://dientutuyetnga.com/products/dimmer-dieu-chinh-led-30a-360w",
+    "price_vnd": 87000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Led 0805 Xanh Lá",
+    "url": "https://dientutuyetnga.com/products/led-0805-xanh-la",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Led 0805 Xanh Dương",
+    "url": "https://dientutuyetnga.com/products/led-0805-xanh-duong",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Led 0805 Vàng",
+    "url": "https://dientutuyetnga.com/products/led-0805-vang",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Led 0805 Trắng",
+    "url": "https://dientutuyetnga.com/products/led-0805-trang",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Led 0805 Đỏ",
+    "url": "https://dientutuyetnga.com/products/led-0805-do",
+    "price_vnd": 1000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED 2 Màu Vàng Xanh 0805 Dán SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-2-mau-vang-xanh-0805-dan-smd-trong-suot/",
+    "price_vnd": 798,
+    "stock": 79
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Trắng 0805 SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-trang-0805-smd-trong-suot/",
+    "price_vnd": 342,
+    "stock": 180
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Xanh Lá 0805 SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-xanh-la-0805-smd-trong-suot/",
+    "price_vnd": 239,
+    "stock": 730
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Xanh Dương 0805 SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-xanh-duong-0805-smd-trong-suot/",
+    "price_vnd": 239,
+    "stock": 2500
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Đỏ 0805 SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-do-0805-smd-trong-suot/",
+    "price_vnd": 239,
+    "stock": 950
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Vàng 0805 SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-vang-0805-smd-trong-suot/",
+    "price_vnd": 239,
+    "stock": 840
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Vàng Xanh 0805 SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-vang-xanh-0805-smd-trong-suot/",
+    "price_vnd": 1140,
+    "stock": 743
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED 2 Màu Đỏ, Xanh Lá 0805 Dán SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-2-mau-do-xanh-la-0805-dan-smd-trong-suot/",
+    "price_vnd": 798,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED 2 Màu Đỏ, Xanh Dương 0805 Dán SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-2-mau-do-xanh-duong-0805-dan-smd-trong-suot/",
+    "price_vnd": 798,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Trắng 0805 Dán SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-trang-0805-dan-smd-trong-suot/",
+    "price_vnd": 180,
+    "stock": 2999
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Đỏ 0805 Dán SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-do-0805-dan-smd-trong-suot/",
+    "price_vnd": 180,
+    "stock": 2439
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Xanh Dương 0805 Dán SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-xanh-duong-0805-dan-smd-trong-suot/",
+    "price_vnd": 220,
+    "stock": 1875
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Xanh Lá Cây 0805 Dán SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-xanh-la-cay-0805-dan-smd-trong-suot/",
+    "price_vnd": 180,
+    "stock": 1
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Vàng 0805 Dán SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-vang-0805-dan-smd-trong-suot/",
+    "price_vnd": 180,
+    "stock": 3000
+   }
+  ]
+ },
+ "SS14": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "SS14 SMA Diode Schottky 1A 1N5819",
+    "url": "https://www.thegioiic.com/ss14-sma-diode-schottky-1a-1n5819",
+    "price_vnd": 342,
+    "stock": 16676,
+    "desc": "Size A, DIODE SCHOTTKY 1A 40V SMA"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "SS14 SMA TE85L,F Diode Schottky 40V 1A",
+    "url": "https://www.thegioiic.com/ss14-sma-te85l-f-diode-schottky-40v-1a",
+    "price_vnd": 684,
+    "stock": 0,
+    "desc": "Size A, DIODE SCHOTTKY 1A 40V SMA"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Diode SS14 1N5819 SMA (gói 10 con)",
+    "url": "https://icdayroi.com/ss14",
+    "price_vnd": 3000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Diode Xung 2A SMD (SS14,SS24)",
+    "url": "https://dientutuyetnga.com/products/diode-xung-2a-dan-ss14-ss24",
+    "price_vnd": 2000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "DSS14 SOD123 40V 1A",
+    "url": "https://linhkienthuduc.com/san-pham/dss14-sod123-40v-1a/",
+    "price_vnd": 513,
+    "stock": 95
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "SS14 SMA Diode Schottky 1A 40V 1N5819",
+    "url": "https://linhkienthuduc.com/san-pham/ss14-sma-diode-schottky-1a-40v-1n5819-cai/",
+    "price_vnd": 350,
+    "stock": 1544
+   }
+  ]
+ },
+ "MMBT2222A": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "MMBT2222A 1P Transistor NPN 40V 0.6A 3 Chân SOT-23",
+    "url": "https://www.thegioiic.com/mmbt2222a-1p-transistor-npn-40v-0-6a-3-chan-sot-23",
+    "price_vnd": 456,
+    "stock": 5320,
+    "desc": "Điện áp Vce max: 40V, dòng Ic max: 0.6A, công suất: 0.3W"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "MMBT2222A TRANS NPN 0.6A 40V SOT-23 (gói 5 con)",
+    "url": "https://icdayroi.com/mmbt2222a",
+    "price_vnd": 2000,
+    "stock": null
+   }
+  ],
+  "dttn": [],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "MMBT2222A Transistor NPN 40V 600mA",
+    "url": "https://linhkienthuduc.com/san-pham/mmbt2222a-transistor-npn-40v-600ma/",
+    "price_vnd": 220,
+    "stock": 4400
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "MMBT2222A Transistor NPN 40V 600mA SOT-23 Diotec",
+    "url": "https://linhkienthuduc.com/san-pham/mmbt2222a-transistor-npn-40v-600ma-sot-23-diotec/",
+    "price_vnd": 310,
+    "stock": 59
+   }
+  ]
+ },
+ "tụ tantalum 100uF": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Tantalum 100uF 10V 1411 TAJB107M010RNJ",
+    "url": "https://www.thegioiic.com/tu-tantalum-100uf-10v-1411-tajb107m010rnj",
+    "price_vnd": 7300,
+    "stock": 1511,
+    "desc": "Code 107 20%, 1411 (3528 Metric)"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Tantalum 100uF 10V 2312 TAJC107K010RNJ",
+    "url": "https://www.thegioiic.com/tu-tantalum-100uf-10v-2312-tajc107k010rnj",
+    "price_vnd": 7182,
+    "stock": 619,
+    "desc": "Code 107 10%, 2312 (6032 Metric)"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Tantalum 100uF 6.3V 1411 TAJB107K006RNJ",
+    "url": "https://www.thegioiic.com/tu-tantalum-100uf-6-3v-1411-tajb107k006rnj",
+    "price_vnd": 6473,
+    "stock": 63,
+    "desc": "Code 107 10%, 1411 (3528 Metric)"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Tantalum 100uF 16V 2917 TAJD107K016RNJ",
+    "url": "https://www.thegioiic.com/tu-tantalum-100uf-16v-2917-tajd107k016rnj",
+    "price_vnd": 11400,
+    "stock": 56,
+    "desc": "Code 107 10%, 2917 (7343 Metric)"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Tantalum 100uF 25V 2917 T491X107K025AT",
+    "url": "https://www.thegioiic.com/tu-tantalum-100uf-25v-2917-t491x107k025at",
+    "price_vnd": 103740,
+    "stock": 0,
+    "desc": "Code 107 10%, 2917 (7343 Metric)"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Tantalum 100uF 10V 2917 T495D107K010ATE100",
+    "url": "https://www.thegioiic.com/tu-tantalum-100uf-10v-2917-t495d107k010ate100",
+    "price_vnd": 28500,
+    "stock": 0,
+    "desc": "Code 107 10%, 2917 (7343 Metric)"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Tantalum 100uF 16V 2917 T491D107K016AT",
+    "url": "https://www.thegioiic.com/tu-tantalum-100uf-16v-2917-t491d107k016at",
+    "price_vnd": 28500,
+    "stock": 0,
+    "desc": "Code 107 10%, 2917 (7343 Metric)"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Tantalum 100uF 16V 2917 T495D107K016ATE125",
+    "url": "https://www.thegioiic.com/tu-tantalum-100uf-16v-2917-t495d107k016ate125",
+    "price_vnd": 49020,
+    "stock": 0,
+    "desc": "Code 107 10%, 2917 (7343 Metric)"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Tụ tantalum 100uF 16V B3528",
+    "url": "https://icdayroi.com/tu-tantalum-100uf-16v-b3528",
+    "price_vnd": 1200,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Tụ Tantalum 100uF 35V SMD7343",
+    "url": "https://icdayroi.com/tu-tantalum-100uf-35v-smd7343",
+    "price_vnd": 5200,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Tụ Tantalum 100uF 6.3V SMD3528",
+    "url": "https://icdayroi.com/tu-tantalum-100uf-6-3v-smd3528",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Tụ Tantalum 100uF 16V SMD6032",
+    "url": "https://icdayroi.com/tu-tantalum-100uf-16v-smd6032",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Tụ Tantalum 100uF 16V SMD3528",
+    "url": "https://icdayroi.com/tu-tantalum-100uf-16v-smd3528",
+    "price_vnd": 3000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Tantalum 107C 100uF 6.3V 1206",
+    "url": "https://dientutuyetnga.com/products/tu-tantalum-107c-100uf-6-3v-1206",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 22uF 100V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-22uf-100v",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 100uF 160V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-100uf-160v",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 100uF 400V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-100uf-400v",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 100uF 100V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-100uf-100v",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 100uF 250V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-100uf-250v",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 100uF 450V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-100uf-450v",
+    "price_vnd": 11000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Tụ Tantalum 100uF 10V 1210",
+    "url": "https://linhkienthuduc.com/san-pham/tu-tantalum-100uf-10v-1210/",
+    "price_vnd": 200000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Tụ Tantalum 100uF 10V 1210 TAJB107K010RNJ",
+    "url": "https://linhkienthuduc.com/san-pham/tu-tantalum-100uf-10v-1210-tajb107k010rnj/",
+    "price_vnd": 5000,
+    "stock": 0
+   }
+  ]
+ },
+ "hàng rào cái 2.54": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đơn 2.54mm 7 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-don-2-54mm-7-chan-1-hang-cao-11-8mm-xuyen-lo",
+    "price_vnd": 969,
+    "stock": 3047,
+    "desc": "1x7 chân, nhựa cao 8.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đơn 2.54mm 4 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-don-2-54mm-4-chan-1-hang-cao-11-8mm-xuyen-lo",
+    "price_vnd": 741,
+    "stock": 2180,
+    "desc": "1x4 chân, nhựa cao 8.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đôi 2.54mm 80 Chân 2 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-doi-2-54mm-80-chan-2-hang-cao-11-8mm-xuyen-lo",
+    "price_vnd": 5244,
+    "stock": 2107,
+    "desc": "2x40 chân, nhựa cao 8.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đơn 2.54mm 8 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-don-2-54mm-8-chan-1-hang-cao-11-8mm-xuyen-lo",
+    "price_vnd": 1083,
+    "stock": 2098,
+    "desc": "1x8 chân, nhựa cao 8.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đôi 2.54mm 16 Chân 2 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-doi-2-54mm-16-chan-2-hang-cao-11-8mm-xuyen-lo",
+    "price_vnd": 1596,
+    "stock": 1475,
+    "desc": "16(2x8) chân, đồng mạ niken"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đơn 2.54mm 2 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-don-2-54mm-2-chan-1-hang-cao-11-8mm-xuyen-lo",
+    "price_vnd": 513,
+    "stock": 1469,
+    "desc": "1x2 chân, nhựa cao 8.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đơn 2.54mm 3 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-don-2-54mm-3-chan-1-hang-cao-11-8mm-xuyen-lo",
+    "price_vnd": 627,
+    "stock": 1455,
+    "desc": "1x3 chân, nhựa cao 8.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đơn 2.54mm 20 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-don-2-54mm-20-chan-1-hang-cao-11-8mm-xuyen-lo",
+    "price_vnd": 2052,
+    "stock": 1434,
+    "desc": "1x20 chân, nhựa cao 8.5mm"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X16-2.54MM Female",
+    "url": "https://icdayroi.com/hang-rao-1x16-2-54mm-female",
+    "price_vnd": 1200,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X10-2.54MM Female",
+    "url": "https://icdayroi.com/header-1x10-2-54mm-female",
+    "price_vnd": 1100,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 2X10-2.54MM female",
+    "url": "https://icdayroi.com/header-2x10-2-54mm-female",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X20-2.54MM Female",
+    "url": "https://icdayroi.com/header-1x20-2-54mm-female",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 2X20-2.54MM Female",
+    "url": "https://icdayroi.com/header-2x20-2-54mm-female",
+    "price_vnd": 1200,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 2X40-2.54MM Female",
+    "url": "https://icdayroi.com/header-2x40-2-54mm-female",
+    "price_vnd": 3200,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X40-2.54MM Female",
+    "url": "https://icdayroi.com/header-1x40-2-54mm-female",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X16-2.54MM Male (gói 10 cái)",
+    "url": "https://icdayroi.com/hang-rao-1x16-2-54mm-male",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X9-2.54MM Female (gói 5 cái)",
+    "url": "https://icdayroi.com/hang-rao-1x9-2-54mm-female",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X6-2.54MM Female (gói 5 cái)",
+    "url": "https://icdayroi.com/hang-rao-1x6-2-54mm-female",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X4-2.54MM Female (gói 10 cái)",
+    "url": "https://icdayroi.com/hang-rao-1x4-2-54mm-female",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X3-2.54MM Female (gói 10 cái)",
+    "url": "https://icdayroi.com/hang-rao-1x3-2-54mm-female",
+    "price_vnd": 6000,
+    "stock": null
+   }
+  ],
+  "dttn": [],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XH 2mm 4 Chân Thẳng Xuyên Lỗ A200E1L1-2W4P11 JXTCONN",
+    "url": "https://linhkienthuduc.com/san-pham/dau-hx-xh2-54-2pzz-chan-thang-xuyen-lo-hanxia/",
+    "price_vnd": 900,
+    "stock": 2999
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đơn 2.54mm 22 Chân 1 Hàng Cao 11.2mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-don-2-54mm-22-chan-1-hang-cao-11-2mm-xuyen-lo/",
+    "price_vnd": 2000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XY-XHB2.54-5A11 Chân Thẳng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xy-xhb2-54-5a11-chan-thang-xuyen-lo/",
+    "price_vnd": 900,
+    "stock": 4379
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân 1 Hàng Cao 11.2mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-don-2-54mm-40-chan-1-hang-cao-11-2mm-xuyen-lo/",
+    "price_vnd": 1000,
+    "stock": 1938
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XY-XHB2.54-6A11 Chân Thẳng Xuyên Lỗ XYECONN",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xy-xhb2-54-6a11-chan-thang-xuyen-lo-xyeconn/",
+    "price_vnd": 590,
+    "stock": 49
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XY-XHB2.54-4A11 Chân Thẳng Xuyên Lỗ XYECONN",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xy-xhb2-54-4a11-chan-thang-xuyen-lo-xyeconn/",
+    "price_vnd": 380,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XY-XHB2.54-2A11 Chân Thẳng Xuyên Lỗ XYECONN",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xh-2-54mm-2-chan-thang-xuyen-lo-xyeconn/",
+    "price_vnd": 2000,
+    "stock": 22704
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XH 2.54mm 4 Chân Cong Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xh-2-54mm-4-chan-cong-xuyen-lo/",
+    "price_vnd": 513,
+    "stock": 235
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XH 2.54mm 3 Chân Cong Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xh-2-54mm-3-chan-cong-xuyen-lo/",
+    "price_vnd": 388,
+    "stock": 614
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Board-to-Board Card Edge Power Connector 2×3 2.54mm",
+    "url": "https://linhkienthuduc.com/san-pham/board-to-board-card-edge-power-connector-2x3-2-54mm/",
+    "price_vnd": 5000,
+    "stock": 12
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân 1 Hàng Cao 20mm",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-don-2-54mm-40-chan-1-hang-cao-20mm/",
+    "price_vnd": 3500,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đôi 2.54mm 2×40 Chân 2 Hàng Cao 11.2mm Xuyên Lỗ mạ vàng",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-doi-2-54mm-2x40-chan-2-hang-cao-11-2mm-xuyen-lo-ma-vang/",
+    "price_vnd": 2000,
+    "stock": 27
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đôi 2.54mm 3 Chân 2 Hàng Chân Cong Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-doi-2-54mm-3-chan-2-hang-chan-cong-xuyen-lo/",
+    "price_vnd": 1800,
+    "stock": 100
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đơn 2.54mm 8 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-don-2-54mm-7-chan-1-hang-cao-11-8mm-xuyen-lo-2/",
+    "price_vnd": 1026,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đơn 2.54mm 6 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-don-2-54mm-6-chan-1-hang-cao-11-8mm-xuyen-lo/",
+    "price_vnd": 1026,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "IDC Box Header Cổng DC3 10 Chân 2 Hàng 2.54mm Chân Thẳng",
+    "url": "https://linhkienthuduc.com/san-pham/idc-box-header-cong-dc3-10-chan-2-hang-2-54mm-chan-thang/",
+    "price_vnd": 2850,
+    "stock": 2
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đôi 2.54mm 12 Chân 2 Hàng Cao 8.5mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-doi-2-54mm-12-chan-2-hang-cao-8-5mm-xuyen-lo/",
+    "price_vnd": 1900,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XH 2.54mm 3 Chân Thẳng",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xh-2-54mm-3-chan-thang/",
+    "price_vnd": 217,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đơn 2.54mm 7 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-don-2-54mm-7-chan-1-hang-cao-11-8mm-xuyen-lo/",
+    "price_vnd": 1026,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đơn 2.54mm 8 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-don-2-54mm-8-chan-1-hang-cao-11-8mm-xuyen-lo/",
+    "price_vnd": 1140,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đơn 2.54mm 40 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-don-2-54mm-40-chan-1-hang-cao-11-8mm-xuyen-lo/",
+    "price_vnd": 3078,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân Tròn 1 Hàng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-don-2-54mm-40-chan-tron-1-hang-xuyen-lo/",
+    "price_vnd": 3420,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Jumper nối đen 2.54mm",
+    "url": "https://linhkienthuduc.com/san-pham/jumper-noi-den-2-54mm/",
+    "price_vnd": 194,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Jumper nối Xanh 2.54mm",
+    "url": "https://linhkienthuduc.com/san-pham/jumper-noi-xanh-2-54mm/",
+    "price_vnd": 194,
+    "stock": 0
+   }
+  ]
+ },
+ "hàng rào đực 2.54": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân 1 Hàng Cao 11.2mm Xuyên Lỗ Mạ Vàng",
+    "url": "https://www.thegioiic.com/hang-rao-duc-don-2-54mm-40-chan-1-hang-cao-11-2mm-xuyen-lo-ma-vang",
+    "price_vnd": 2166,
+    "stock": 9507,
+    "desc": "1x40 chân, Mạ vàng"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân 1 Hàng Cao 11.2mm Xuyên Lỗ Màu Đen",
+    "url": "https://www.thegioiic.com/hang-rao-duc-don-2-54mm-40-chan-1-hang-cao-11-2mm-xuyen-lo-mau-den",
+    "price_vnd": 798,
+    "stock": 8012,
+    "desc": "1x40 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Đực Đôi 2.54mm 80 Chân 2 Hàng Cao 11.2mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-duc-doi-2-54mm-80-chan-2-hang-cao-11-2mm-xuyen-lo",
+    "price_vnd": 1938,
+    "stock": 2970,
+    "desc": "2x40 chân, mạ thiếc"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Đực Đôi 2.54mm 80 Chân 2 Hàng Cao 11.2mm Xuyên Lỗ Chân Mạ Vàng",
+    "url": "https://www.thegioiic.com/hang-rao-duc-doi-2-54mm-80-chan-2-hang-cao-11-2mm-xuyen-lo-chan-ma-vang",
+    "price_vnd": 3420,
+    "stock": 2873,
+    "desc": "2x40 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân 1 Hàng Cao 11.2mm Xuyên Lỗ Chân Đồng Mạ Niken",
+    "url": "https://www.thegioiic.com/hang-rao-duc-don-2-54mm-40-chan-1-hang-cao-11-2mm-xuyen-lo-chan-dong-ma-niken",
+    "price_vnd": 1596,
+    "stock": 2154,
+    "desc": "1x40 chân, đồng mạ niken"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân 1 Hàng Cao 11.2mm Xuyên Lỗ Màu Trắng",
+    "url": "https://www.thegioiic.com/hang-rao-duc-don-2-54mm-40-chan-1-hang-cao-11-2mm-xuyen-lo-mau-trang",
+    "price_vnd": 1050,
+    "stock": 1529,
+    "desc": "1x40 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân 1 Hàng Cao 11.2mm Xuyên Lỗ Màu Vàng",
+    "url": "https://www.thegioiic.com/hang-rao-duc-don-2-54mm-40-chan-1-hang-cao-11-2mm-xuyen-lo-mau-vang",
+    "price_vnd": 1050,
+    "stock": 1521,
+    "desc": "1x40 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân 1 Hàng Cao 11.2mm Xuyên Lỗ Màu Đỏ",
+    "url": "https://www.thegioiic.com/hang-rao-duc-don-2-54mm-40-chan-1-hang-cao-11-2mm-xuyen-lo-mau-do",
+    "price_vnd": 1050,
+    "stock": 1485,
+    "desc": "1x40 chân"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X40-2.54MM Male RA ( Hàng rào đực châ...",
+    "url": "https://icdayroi.com/header-1x40-2-54mm-male-ra-hang-rao-duc-chan-cong",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 2X40-2.54MM Male",
+    "url": "https://icdayroi.com/header-2x40-2-54mm-male",
+    "price_vnd": 1200,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X40-2.54MM Male",
+    "url": "https://icdayroi.com/header-1x40-2-54mm-male",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 2X40-2.54MM male SMD",
+    "url": "https://icdayroi.com/header-2x40-2-54mm-male-smd",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 2X40-2.54MM male RA",
+    "url": "https://icdayroi.com/header-2x40-2-54mm-male-ra",
+    "price_vnd": 2800,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 2X40-2.54MM-19MM Male",
+    "url": "https://icdayroi.com/header-2x40-2-54mm-19mm-male",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 2X40-2.54MM-15MM Male",
+    "url": "https://icdayroi.com/header-2x40-2-54mm-15mm-male",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X40-2.54MM-20MM Male",
+    "url": "https://icdayroi.com/header-1x40-2-54mm-20mm-male",
+    "price_vnd": 2800,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X40-2.54MM Round Male",
+    "url": "https://icdayroi.com/header-1x40-2-54mm-round-male",
+    "price_vnd": 9500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X40-2.54MM-25MM Male",
+    "url": "https://icdayroi.com/header-1x40-2-54mm-25mm-male",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X40-2.54MM-21MM Male",
+    "url": "https://icdayroi.com/header-1x40-2-54mm-21mm-male",
+    "price_vnd": 2500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Hàng rào 1X40-2.54MM-19MM Male",
+    "url": "https://icdayroi.com/header-1x40-2-54mm-19mm-male",
+    "price_vnd": 2000,
+    "stock": null
+   }
+  ],
+  "dttn": [],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XH 2mm 4 Chân Thẳng Xuyên Lỗ A200E1L1-2W4P11 JXTCONN",
+    "url": "https://linhkienthuduc.com/san-pham/dau-hx-xh2-54-2pzz-chan-thang-xuyen-lo-hanxia/",
+    "price_vnd": 900,
+    "stock": 2999
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đơn 2.54mm 22 Chân 1 Hàng Cao 11.2mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-don-2-54mm-22-chan-1-hang-cao-11-2mm-xuyen-lo/",
+    "price_vnd": 2000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XY-XHB2.54-5A11 Chân Thẳng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xy-xhb2-54-5a11-chan-thang-xuyen-lo/",
+    "price_vnd": 900,
+    "stock": 4379
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân 1 Hàng Cao 11.2mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-don-2-54mm-40-chan-1-hang-cao-11-2mm-xuyen-lo/",
+    "price_vnd": 1000,
+    "stock": 1938
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XY-XHB2.54-6A11 Chân Thẳng Xuyên Lỗ XYECONN",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xy-xhb2-54-6a11-chan-thang-xuyen-lo-xyeconn/",
+    "price_vnd": 590,
+    "stock": 49
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XY-XHB2.54-4A11 Chân Thẳng Xuyên Lỗ XYECONN",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xy-xhb2-54-4a11-chan-thang-xuyen-lo-xyeconn/",
+    "price_vnd": 380,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XY-XHB2.54-2A11 Chân Thẳng Xuyên Lỗ XYECONN",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xh-2-54mm-2-chan-thang-xuyen-lo-xyeconn/",
+    "price_vnd": 2000,
+    "stock": 22704
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XH 2.54mm 4 Chân Cong Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xh-2-54mm-4-chan-cong-xuyen-lo/",
+    "price_vnd": 513,
+    "stock": 235
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XH 2.54mm 3 Chân Cong Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xh-2-54mm-3-chan-cong-xuyen-lo/",
+    "price_vnd": 388,
+    "stock": 614
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Board-to-Board Card Edge Power Connector 2×3 2.54mm",
+    "url": "https://linhkienthuduc.com/san-pham/board-to-board-card-edge-power-connector-2x3-2-54mm/",
+    "price_vnd": 5000,
+    "stock": 12
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân 1 Hàng Cao 20mm",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-don-2-54mm-40-chan-1-hang-cao-20mm/",
+    "price_vnd": 3500,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đôi 2.54mm 2×40 Chân 2 Hàng Cao 11.2mm Xuyên Lỗ mạ vàng",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-doi-2-54mm-2x40-chan-2-hang-cao-11-2mm-xuyen-lo-ma-vang/",
+    "price_vnd": 2000,
+    "stock": 27
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đôi 2.54mm 3 Chân 2 Hàng Chân Cong Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-doi-2-54mm-3-chan-2-hang-chan-cong-xuyen-lo/",
+    "price_vnd": 1800,
+    "stock": 100
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đơn 2.54mm 8 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-don-2-54mm-7-chan-1-hang-cao-11-8mm-xuyen-lo-2/",
+    "price_vnd": 1026,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đơn 2.54mm 6 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-don-2-54mm-6-chan-1-hang-cao-11-8mm-xuyen-lo/",
+    "price_vnd": 1026,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "IDC Box Header Cổng DC3 10 Chân 2 Hàng 2.54mm Chân Thẳng",
+    "url": "https://linhkienthuduc.com/san-pham/idc-box-header-cong-dc3-10-chan-2-hang-2-54mm-chan-thang/",
+    "price_vnd": 2850,
+    "stock": 2
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đôi 2.54mm 12 Chân 2 Hàng Cao 8.5mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-doi-2-54mm-12-chan-2-hang-cao-8-5mm-xuyen-lo/",
+    "price_vnd": 1900,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XH 2.54mm 3 Chân Thẳng",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xh-2-54mm-3-chan-thang/",
+    "price_vnd": 217,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đơn 2.54mm 7 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-don-2-54mm-7-chan-1-hang-cao-11-8mm-xuyen-lo/",
+    "price_vnd": 1026,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đơn 2.54mm 8 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-don-2-54mm-8-chan-1-hang-cao-11-8mm-xuyen-lo/",
+    "price_vnd": 1140,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đơn 2.54mm 40 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-don-2-54mm-40-chan-1-hang-cao-11-8mm-xuyen-lo/",
+    "price_vnd": 3078,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân Tròn 1 Hàng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-don-2-54mm-40-chan-tron-1-hang-xuyen-lo/",
+    "price_vnd": 3420,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Jumper nối đen 2.54mm",
+    "url": "https://linhkienthuduc.com/san-pham/jumper-noi-den-2-54mm/",
+    "price_vnd": 194,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Jumper nối Xanh 2.54mm",
+    "url": "https://linhkienthuduc.com/san-pham/jumper-noi-xanh-2-54mm/",
+    "price_vnd": 194,
+    "stock": 0
+   }
+  ]
+ },
+ "JST SH": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [],
+  "lktd": []
+ },
+ "SH 1.0mm": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 6 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-6-chan-dan-smd-nam-ngang",
+    "price_vnd": 1083,
+    "stock": 1954,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 4 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-4-chan-dan-smd-nam-ngang",
+    "price_vnd": 855,
+    "stock": 1647,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 7 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-7-chan-dan-smd-thang-dung",
+    "price_vnd": 1254,
+    "stock": 588,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 9 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-9-chan-dan-smd-nam-ngang",
+    "price_vnd": 1482,
+    "stock": 491,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 5 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-5-chan-dan-smd-thang-dung",
+    "price_vnd": 1083,
+    "stock": 455,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 2 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-2-chan-dan-smd-thang-dung",
+    "price_vnd": 718,
+    "stock": 453,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 7 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-7-chan-dan-smd-nam-ngang",
+    "price_vnd": 1368,
+    "stock": 435,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 3 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-3-chan-dan-smd-nam-ngang",
+    "price_vnd": 718,
+    "stock": 358,
+    "desc": "50V 1A"
+   }
+  ],
+  "icdr": [],
+  "dttn": [],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện Trở Shunt 5mOhm 1.5x10mm",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-shunt-5mohm-1-5x10mm/",
+    "price_vnd": 5000,
+    "stock": 20
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện trở shunt 20mOhm 1x10mm",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-shunt-20mohm-1x10mm/",
+    "price_vnd": 3500,
+    "stock": 185
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện Trở Shunt 10 mOhm 1.5x10mm 10A",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-shunt-10-mohm-1-5x10mm-10a/",
+    "price_vnd": 2600,
+    "stock": 1470
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "EC11 Rotary Encoder 20 Vị Trí Núm Dài 20mm",
+    "url": "https://linhkienthuduc.com/san-pham/ec11-rotary-encoder-20-vi-tri-num-dai-20mm/",
+    "price_vnd": 10260,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Nút Nhấn SMD 6x6x10mm 4 Chân",
+    "url": "https://linhkienthuduc.com/san-pham/nut-nhan-smd-6x6x10mm-4-chan/",
+    "price_vnd": 456,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện Trở Shunt 50mOhm 10A 10mm",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-shunt-50mohm-10a-10mm/",
+    "price_vnd": 3600,
+    "stock": 348
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện Trở Shunt 10mOhm 1x10mm",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-shunt-10mohm-1x10mm/",
+    "price_vnd": 3600,
+    "stock": 887
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Tụ Hóa 120uF 450V 18x30mm 3000h ERT127M2WL30RR chính hãng Samxon",
+    "url": "https://linhkienthuduc.com/san-pham/tu-hoa-120uf-450v-18x30mm-3000h-err127m2wl30rr-chinh-hang-samxon/",
+    "price_vnd": 14000,
+    "stock": 175
+   }
+  ]
+ },
+ "đầu SH1.0": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 6 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-6-chan-dan-smd-nam-ngang",
+    "price_vnd": 1083,
+    "stock": 1954,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 4 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-4-chan-dan-smd-nam-ngang",
+    "price_vnd": 855,
+    "stock": 1647,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 7 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-7-chan-dan-smd-thang-dung",
+    "price_vnd": 1254,
+    "stock": 588,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 9 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-9-chan-dan-smd-nam-ngang",
+    "price_vnd": 1482,
+    "stock": 491,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 5 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-5-chan-dan-smd-thang-dung",
+    "price_vnd": 1083,
+    "stock": 455,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 2 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-2-chan-dan-smd-thang-dung",
+    "price_vnd": 718,
+    "stock": 453,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 7 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-7-chan-dan-smd-nam-ngang",
+    "price_vnd": 1368,
+    "stock": 435,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 3 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-3-chan-dan-smd-nam-ngang",
+    "price_vnd": 718,
+    "stock": 358,
+    "desc": "50V 1A"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 12 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-12-pin-dai-20cm-2-dau",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 10 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-10-pin-dai-20cm-2-dau",
+    "price_vnd": 6500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 9 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-9-pin-dai-20cm-2-dau",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 8 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-8-pin-dai-20cm-2-dau",
+    "price_vnd": 5500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 7 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-7-pin-dai-20cm-2-dau",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 6 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-6-pin-dai-20cm-2-dau",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 5 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-5-pin-dai-20cm-2-dau",
+    "price_vnd": 3700,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 4 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-4-pin-dai-20cm-2-dau",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 3 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-3-pin-dai-20cm-2-dau",
+    "price_vnd": 2200,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 2 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-2-pin-dai-20cm-2-dau",
+    "price_vnd": 2000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "SH1.0": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 6 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-6-chan-dan-smd-nam-ngang",
+    "price_vnd": 1083,
+    "stock": 1954,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 4 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-4-chan-dan-smd-nam-ngang",
+    "price_vnd": 855,
+    "stock": 1647,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 7 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-7-chan-dan-smd-thang-dung",
+    "price_vnd": 1254,
+    "stock": 588,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 9 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-9-chan-dan-smd-nam-ngang",
+    "price_vnd": 1482,
+    "stock": 491,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 5 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-5-chan-dan-smd-thang-dung",
+    "price_vnd": 1083,
+    "stock": 455,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 2 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-2-chan-dan-smd-thang-dung",
+    "price_vnd": 718,
+    "stock": 453,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 7 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-7-chan-dan-smd-nam-ngang",
+    "price_vnd": 1368,
+    "stock": 435,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 3 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-3-chan-dan-smd-nam-ngang",
+    "price_vnd": 718,
+    "stock": 358,
+    "desc": "50V 1A"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bus 4 Chuyển Đổi SH1.0mm Sang Dupont Đực 2.54mm",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-day-bus-4-chuyen-doi-sh1-0mm-sang-dupont-cai-2-54mm",
+    "price_vnd": 5200,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bus 6 Chuyển Đổi SH1.0mm Sang Dupont Đực 2.54mm",
+    "url": "https://dientutuyetnga.com/products/day-bus-6-chuyen-doi-sh1-0mm-sang-dupont-duc-2-54mm",
+    "price_vnd": 7200,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bus 6 Chuyển Đổi SH1.0mm Sang Dupont Cái 2.54mm",
+    "url": "https://dientutuyetnga.com/products/day-bus-6-chuyen-doi-sh1-0mm-sang-dupont-cai-2-54mm",
+    "price_vnd": 7200,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bus 4 Chuyển Đổi SH1.0mm Sang Dupont Cái 2.54mm",
+    "url": "https://dientutuyetnga.com/products/day-bus-4-chuyen-doi-sh1-0mm-sang-dupont-cai-2-54mm",
+    "price_vnd": 5200,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bus 3 Chuyển Đổi SH1.0mm Sang Dupont Cái 2.54mm",
+    "url": "https://dientutuyetnga.com/products/day-bus-3-chuyen-doi-sh1-0mm-sang-dupont-cai-2-54mm",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bus 2 Chuyển Đổi SH1.0mm Sang Dupont Cái 2.54mm",
+    "url": "https://dientutuyetnga.com/products/day-bus-2-chuyen-doi-sh1-0mm-sang-dupont-cai-2-54mm",
+    "price_vnd": 3500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 12 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-12-pin-dai-20cm-2-dau",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 10 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-10-pin-dai-20cm-2-dau",
+    "price_vnd": 6500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 9 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-9-pin-dai-20cm-2-dau",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 8 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-8-pin-dai-20cm-2-dau",
+    "price_vnd": 5500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 7 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-7-pin-dai-20cm-2-dau",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 6 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-6-pin-dai-20cm-2-dau",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 5 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-5-pin-dai-20cm-2-dau",
+    "price_vnd": 3700,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 4 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-4-pin-dai-20cm-2-dau",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 3 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-3-pin-dai-20cm-2-dau",
+    "price_vnd": 2200,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "SH1.0mm Dây Bus 2 Pin Dài 20cm (2 đầu)",
+    "url": "https://dientutuyetnga.com/products/sh1-0mm-day-bus-2-pin-dai-20cm-2-dau",
+    "price_vnd": 2000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "W25Q128JVEIQ chip flash 128Mbit 133MHz SPI",
+    "url": "https://linhkienthuduc.com/san-pham/w25q128jveiq-chip-flash-128mbit-133mhz-spi/",
+    "price_vnd": 128000,
+    "stock": 0
+   }
+  ]
+ },
+ "PH2.0": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Kim Bấm Dây PH2.0 Đầu Cái 2.0mm Mạ Thiếc Dây 0.5-1.2mm2",
+    "url": "https://www.thegioiic.com/kim-bam-day-ph2-0-dau-cai-2-0mm-ma-thiec-day-0-5-1-2mm2",
+    "price_vnd": 171,
+    "stock": 143300,
+    "desc": "Vật liệu: đồng thau"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0 Cái 2.0mm 2 Chân 1 Hàng",
+    "url": "https://www.thegioiic.com/dau-ph2-0-cai-2-0mm-2-chan-1-hang",
+    "price_vnd": 125,
+    "stock": 9870,
+    "desc": "Khoảng cách chân: 2.0mm, 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0mm 2 Chân Cong Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/dau-ph2-0mm-2-chan-cong-xuyen-lo",
+    "price_vnd": 228,
+    "stock": 5822,
+    "desc": "100V 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0mm 4 Chân Thẳng Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/dau-ph2-0mm-4-chan-thang-xuyen-lo",
+    "price_vnd": 331,
+    "stock": 5199,
+    "desc": "100V 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0 Cái 2.0mm 6 Chân 1 Hàng",
+    "url": "https://www.thegioiic.com/dau-ph2-0-cai-2-0mm-6-chan-1-hang",
+    "price_vnd": 285,
+    "stock": 3690,
+    "desc": "Khoảng cách chân: 2.0mm, 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0 Cái 2.0mm 5 Chân 1 Hàng",
+    "url": "https://www.thegioiic.com/dau-ph2-0-cai-2-0mm-5-chan-1-hang",
+    "price_vnd": 228,
+    "stock": 3672,
+    "desc": "Khoảng cách chân: 2.0mm, 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0mm 3 Chân Cong Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/dau-ph2-0mm-3-chan-cong-xuyen-lo",
+    "price_vnd": 319,
+    "stock": 3650,
+    "desc": "100V 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0mm 3 Chân Thẳng Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/dau-ph2-0mm-3-chan-thang-xuyen-lo",
+    "price_vnd": 251,
+    "stock": 3000,
+    "desc": "100V 2A"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-10P 20CM",
+    "url": "https://icdayroi.com/cable-ph2-0-10p-20cm",
+    "price_vnd": 6500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-8P 20CM",
+    "url": "https://icdayroi.com/cable-ph2-0-8p-20cm",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-7P 20CM",
+    "url": "https://icdayroi.com/cable-ph2-0-7p-20cm",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-6P 20CM",
+    "url": "https://icdayroi.com/cable-ph2-0-6p-20cm",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-5P 20CM",
+    "url": "https://icdayroi.com/cable-ph2-0-5p-20cm",
+    "price_vnd": 3500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-4P 20CM",
+    "url": "https://icdayroi.com/cable-ph2-0-4p-20cm",
+    "price_vnd": 2500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-3P 20CM",
+    "url": "https://icdayroi.com/cable-ph2-0-3p-20cm",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-2P 20CM",
+    "url": "https://icdayroi.com/cable-ph2-0-2p-20cm",
+    "price_vnd": 1400,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-12P 30CM 2 đầu",
+    "url": "https://icdayroi.com/cable-ph2-0-12p-30cm-2-dau",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-10P 30CM 2 đầu",
+    "url": "https://icdayroi.com/cable-ph2-0-10p-30cm-2-dau",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-9P 30CM 2 đầu",
+    "url": "https://icdayroi.com/cable-ph2-0-9p-30cm-2-dau",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable PH2.0-8P 30CM 2 đầu",
+    "url": "https://icdayroi.com/cable-ph2-0-8p-30cm-2-dau",
+    "price_vnd": 8000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Đầu Cosse Terminal Cái Kim Bấm Dây 2mm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-dau-cosse-terminal-cai-kim-bam-day-2mm",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Header Đầu Đực 12 Chân 2mm SMD",
+    "url": "https://dientutuyetnga.com/products/ph2-0-header-dau-duc-12-chan-2mm-smd",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Header Đầu Đực 10 Chân 2mm SMD",
+    "url": "https://dientutuyetnga.com/products/ph2-0-header-dau-duc-10-chan-2mm-smd",
+    "price_vnd": 7500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Header Đầu Đực 8 Chân 2mm SMD",
+    "url": "https://dientutuyetnga.com/products/ph2-0-header-dau-duc-8-chan-2mm-smd",
+    "price_vnd": 6500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Header Đầu Đực 7 Chân 2mm SMD",
+    "url": "https://dientutuyetnga.com/products/ph2-0-header-dau-duc-7-chan-2mm-smd",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Header Đầu Đực 6 Chân 2mm SMD",
+    "url": "https://dientutuyetnga.com/products/ph2-0-header-dau-duc-6-chan-2mm-smd",
+    "price_vnd": 5500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Header Đầu Đực 5 Chân 2mm SMD",
+    "url": "https://dientutuyetnga.com/products/ph2-0-header-dau-duc-5-chan-2mm-smd",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Header Đầu Đực 4 Chân 2mm SMD",
+    "url": "https://dientutuyetnga.com/products/ph2-0-header-dau-duc-4-chan-2mm-smd",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Header Đầu Đực 3 Chân 2mm SMD",
+    "url": "https://dientutuyetnga.com/products/ph2-0-header-dau-duc-3-chan-2mm-smd",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Header Đầu Đực 2 Chân 2mm SMD",
+    "url": "https://dientutuyetnga.com/products/ph2-0-header-dau-duc-2-chan-2mm-smd",
+    "price_vnd": 3500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 10 Pin Dài 40cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-10-pin-dai-40cm",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 8 Pin Dài 40cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-8-pin-dai-40cm",
+    "price_vnd": 9500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 7 Pin Dài 40cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-7-pin-dai-40cm",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 6 Pin Dài 40cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-6-pin-dai-40cm",
+    "price_vnd": 8500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 5 Pin Dài 40cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-5-pin-dai-40cm",
+    "price_vnd": 7500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 4 Pin Dài 40cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-4-pin-dai-40cm",
+    "price_vnd": 6500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 2 Pin Dài 40cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-2-pin-dai-40cm",
+    "price_vnd": 4500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 3 Pin Dài 40cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-3-pin-dai-40cm",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 10 Pin Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-10-pin-dai-20cm",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 8 Pin Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-8-pin-dai-20cm",
+    "price_vnd": 8500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 7 Pin Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-7-pin-dai-20cm",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 6 Pin Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-6-pin-dai-20cm",
+    "price_vnd": 7500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 5 Pin Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-5-pin-dai-20cm",
+    "price_vnd": 6500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "PH2.0 Dây Bus 4 Pin Dài 20cm",
+    "url": "https://dientutuyetnga.com/products/ph2-0-day-bus-4-pin-dai-20cm",
+    "price_vnd": 5500,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XY-PH2.0-4A11 Chân Thẳng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xy-ph2-0-4a11-chan-thang-xuyen-lo/",
+    "price_vnd": 400,
+    "stock": 379
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "APH252010T2R2M",
+    "url": "https://linhkienthuduc.com/san-pham/aph252010t2r2m/",
+    "price_vnd": 1900,
+    "stock": 199
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Header 4P PH2.0-4P Cái cắm đứng",
+    "url": "https://linhkienthuduc.com/san-pham/header-4p-ph2-0-4p-cai-cam-dung/",
+    "price_vnd": 1000,
+    "stock": 170
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Header 6P PH2.0-6P Cái cong 90",
+    "url": "https://linhkienthuduc.com/san-pham/header-6p-ph2-0-6p-cai-cong-90/",
+    "price_vnd": 500,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Dây Bus PH2.00 Cái-Cái 6 Tiếp Điểm 2.00mm Dài 6cm",
+    "url": "https://linhkienthuduc.com/san-pham/day-bus-ph2-00-cai-cai-6-tiep-diem-2-00mm-dai-6cm/",
+    "price_vnd": 3500,
+    "stock": 227
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Header 6P PH2.0-6P Cái cắm đứng",
+    "url": "https://linhkienthuduc.com/san-pham/header-6p-ph2-0-6p-cai-cam-dung/",
+    "price_vnd": 1500,
+    "stock": 500
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Dây Bus PH2.00 Cái-Cái 4 Tiếp Điểm 2.00mm Dài 10cm",
+    "url": "https://linhkienthuduc.com/san-pham/day-bus-ph2-00-cai-cai-4-tiep-diem-2-00mm-dai-10cm/",
+    "price_vnd": 2900,
+    "stock": 0
+   }
+  ]
+ },
+ "XH2.54 2P": {
+  "tgic": [],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "XH2.54-2P RA Connector (gói 10 con)",
+    "url": "https://icdayroi.com/xh2-54-2p-ra-connector",
+    "price_vnd": 1400,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "XH2.54-2P Connector (gói 10 con)",
+    "url": "https://icdayroi.com/xh2-54-2p-connector",
+    "price_vnd": 1400,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Dây bus 2pin XH2.54 10CM",
+    "url": "https://icdayroi.com/day-bus-2pin-xh2-54-10cm",
+    "price_vnd": 1200,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Dây bus 2pin XH2.54 30CM",
+    "url": "https://icdayroi.com/day-bus-2pin-xh2-54-30cm",
+    "price_vnd": 1700,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Dây bus 2pin XH2.54 20CM",
+    "url": "https://icdayroi.com/day-bus-2pin-xh2-54-20cm",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "2P-XH2.54MM SMT connector",
+    "url": "https://icdayroi.com/2p-xh2-54mm-smt-connector",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable XH2.54MM-2P 20CM",
+    "url": "https://icdayroi.com/cable-xh2-54mm-2p-20cm",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Cable XH2.54MM-2P 30CM 2 đầu",
+    "url": "https://icdayroi.com/cable-xh2-54mm-2p-30cm-2-dau",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "2P-XH2.54MM connector plug+socket (gói 10 con)",
+    "url": "https://icdayroi.com/2p-xh2-54mm-connector-plug-socket",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Dây jack nối 2Pin XH2.54mm",
+    "url": "https://icdayroi.com/day-jack-noi-2pin-xh2-54mm",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Mạch wifi ESP32 điều khiển máy in 3D CNC MKS Ti...",
+    "url": "https://icdayroi.com/mach-wifi-esp32-dieu-khien-may-in-3d-cnc-mks-tinybee",
+    "price_vnd": 590000,
+    "stock": null
+   }
+  ],
+  "dttn": [],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XH 2mm 4 Chân Thẳng Xuyên Lỗ A200E1L1-2W4P11 JXTCONN",
+    "url": "https://linhkienthuduc.com/san-pham/dau-hx-xh2-54-2pzz-chan-thang-xuyen-lo-hanxia/",
+    "price_vnd": 900,
+    "stock": 2999
+   }
+  ]
+ },
+ "tụ 470uF 16V": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Hóa 470uF 16V 8x12.5mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/tu-hoa-470uf-16v-8x12-5mm-xuyen-lo",
+    "price_vnd": 912,
+    "stock": 3172,
+    "desc": "20%, size(DxL) 8x12.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Nhôm SMD 470uF 16V 8x10.5mm",
+    "url": "https://www.thegioiic.com/tu-nhom-smd-470uf-16v-8x10-5mm",
+    "price_vnd": 1710,
+    "stock": 901,
+    "desc": "Tụ hóa 470uF 16V, 20%"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Hóa 470uF 16V 8x11.5mm Xuyên Lỗ Nichicon",
+    "url": "https://www.thegioiic.com/tu-hoa-470uf-16v-8x11-5mm-xuyen-lo-nichicon",
+    "price_vnd": 2052,
+    "stock": 0,
+    "desc": "20%, size(DxL) 8x11.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Hoá 470uF 16VDC 8x11.5mm Xuyên Lỗ Rubycon 16YXJ470M8X11.5",
+    "url": "https://www.thegioiic.com/tu-hoa-470uf-16vdc-8x11-5mm-xuyen-lo-rubycon-16yxj470m8x11-5",
+    "price_vnd": 3420,
+    "stock": 0,
+    "desc": "20%, kích thước (DxL) 8x11.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Hoá 470uF 16VDC 8x11.5mm Xuyên Lỗ Rubycon 16ZLJ470M8X11.5",
+    "url": "https://www.thegioiic.com/tu-hoa-470uf-16vdc-8x11-5mm-xuyen-lo-rubycon-16zlj470m8x11-5",
+    "price_vnd": 11742,
+    "stock": 0,
+    "desc": "20%, kích thước (DxL) 8x11.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Hoá 470uF 16VDC 10x9mm Xuyên Lỗ Rubycon 16ML470MEFC10X9",
+    "url": "https://www.thegioiic.com/tu-hoa-470uf-16vdc-10x9mm-xuyen-lo-rubycon-16ml470mefc10x9",
+    "price_vnd": 14592,
+    "stock": 0,
+    "desc": "20%, kích thước (DxL) 10x9mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Hoá 470uF 16VDC 10x12.5mm Xuyên Lỗ Rubycon 16ZL470MEFC10X12.5",
+    "url": "https://www.thegioiic.com/tu-hoa-470uf-16vdc-10x12-5mm-xuyen-lo-rubycon-16zl470mefc10x12-5",
+    "price_vnd": 20178,
+    "stock": 0,
+    "desc": "20%, kích thước (DxL) 10x12.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Tụ Hóa 470uF 16V 8x11.5mm Xuyên Lỗ SAMWHA RD1C477M0811MPG18P",
+    "url": "https://www.thegioiic.com/tu-hoa-470uf-16v-8x11-5mm-xuyen-lo-samwha-rd1c477m0811mpg18p",
+    "price_vnd": 4560,
+    "stock": 0,
+    "desc": "470uF 16V ±20% Plugin, 8xL11.5mm"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Tụ Tantalum 470uF 16V SMD7343",
+    "url": "https://icdayroi.com/tu-tantalum-470uf-16v-smd7343",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Tụ aluminum SMD 470UF16V",
+    "url": "https://icdayroi.com/aluminum-capacitor-smd-470uf16v",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "icdayroi",
+    "name": "Tụ hoá 470UF16V (gói 5 con)",
+    "url": "https://icdayroi.com/tu-hoa-470uf16v",
+    "price_vnd": 4000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 470uF 50V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-470uf-50v-2",
+    "price_vnd": 3500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 470uF 25V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-470uf-25v-1",
+    "price_vnd": 750,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 100uF 50V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-100uf-50v-1",
+    "price_vnd": 700,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 220uF 50V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-220uf-50v-1",
+    "price_vnd": 700,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 330uF 50V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-330uf-50v-1",
+    "price_vnd": 900,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Nhôm 470uF 16V SMD Aluminum",
+    "url": "https://dientutuyetnga.com/products/tu-nhom-470uf-16v-smd-aluminum",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 470uF 50V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-470uf-50v-1",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 470uF 100V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-470uf-100v",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 470uF 160V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-470uf-160v",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Nhôm 470UF 16V",
+    "url": "https://dientutuyetnga.com/products/tu-nhom-470uf-16v",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 470uF 250V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-470uf-250v",
+    "price_vnd": 14000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 470uF 450V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-470uf-450v",
+    "price_vnd": 31000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 470uF 63V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-470uf-63v",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 470uF 35V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-470uf-35v",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 470uF 50V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-470uf-50v",
+    "price_vnd": 3500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 470uF 25V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-470uf-25v",
+    "price_vnd": 2000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Tụ Hóa 470uF 16V",
+    "url": "https://dientutuyetnga.com/products/tu-hoa-470uf-16v",
+    "price_vnd": 1500,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Tụ Nhôm SMD 470uF 16V 8×10.5mm",
+    "url": "https://linhkienthuduc.com/san-pham/tu-nhom-smd-470uf-16v-8x10-5mm/",
+    "price_vnd": 2280,
+    "stock": 573
+   }
+  ]
+ },
+ "LED đỏ 0805": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "LED Đỏ 0805 Dán SMD Trong Suốt",
+    "url": "https://www.thegioiic.com/led-do-0805-dan-smd-trong-suot",
+    "price_vnd": 262,
+    "stock": 43207,
+    "desc": "Size 2x1.2mm, điện áp 1.8-2.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LED Đỏ 0805 Dán SMD Trong Suốt Harvatek",
+    "url": "https://www.thegioiic.com/led-do-0805-dan-smd-trong-suot-harvatek",
+    "price_vnd": 490,
+    "stock": 15060,
+    "desc": "Size 2x1.2mm, điện áp 1.8-2.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LED 2 Màu Đỏ, Xanh Dương 0805 Dán SMD Trong Suốt",
+    "url": "https://www.thegioiic.com/led-2-mau-do-xanh-duong-0805-dan-smd-trong-suot",
+    "price_vnd": 616,
+    "stock": 43,
+    "desc": "Size 2x1.2mm, điện áp 1.8-2.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LED Đỏ 0805 Dán SMD Trong Suốt Side View",
+    "url": "https://www.thegioiic.com/led-do-0805-dan-smd-trong-suot-side-view",
+    "price_vnd": 456,
+    "stock": 0,
+    "desc": "Size 2.1 x 0.6mm, điện áp 1.8-2.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LED 2 Màu Đỏ, Xanh Lá 0805 Dán SMD Trong Suốt",
+    "url": "https://www.thegioiic.com/led-2-mau-do-xanh-la-0805-dan-smd-trong-suot",
+    "price_vnd": 707,
+    "stock": 0,
+    "desc": "Size 2x1.2mm, điện áp 1.8-2.6VDC"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "LED 2 Màu Đỏ, Vàng 0805 Dán SMD Trong Suốt",
+    "url": "https://www.thegioiic.com/led-2-mau-do-vang-0805-dan-smd-trong-suot",
+    "price_vnd": 616,
+    "stock": 0,
+    "desc": "Size 2x1.2mm, điện áp 1.8-2.6VDC"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Led red 0805 ( gói 10 con )",
+    "url": "https://icdayroi.com/led-red-0805",
+    "price_vnd": 2000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dimmer Điều khiển Đèn LED Từ Xa 40A",
+    "url": "https://dientutuyetnga.com/products/dimmer-dieu-chinh-den-led-tu-xa-40a",
+    "price_vnd": 205000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dimmer Điều Chỉnh LED 30A 360W",
+    "url": "https://dientutuyetnga.com/products/dimmer-dieu-chinh-led-30a-360w",
+    "price_vnd": 87000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Led 0805 Đỏ",
+    "url": "https://dientutuyetnga.com/products/led-0805-do",
+    "price_vnd": 1000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Đỏ 0805 SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-do-0805-smd-trong-suot/",
+    "price_vnd": 239,
+    "stock": 950
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED 2 Màu Đỏ, Xanh Lá 0805 Dán SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-2-mau-do-xanh-la-0805-dan-smd-trong-suot/",
+    "price_vnd": 798,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED 2 Màu Đỏ, Xanh Dương 0805 Dán SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-2-mau-do-xanh-duong-0805-dan-smd-trong-suot/",
+    "price_vnd": 798,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "LED Đỏ 0805 Dán SMD Trong Suốt",
+    "url": "https://linhkienthuduc.com/san-pham/led-do-0805-dan-smd-trong-suot/",
+    "price_vnd": 180,
+    "stock": 2439
+   }
+  ]
+ },
+ "ốc M2 ISO7380": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [],
+  "lktd": []
+ },
+ "vít M2 đầu tròn": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "RV1.25-3 Đầu Cos Tròn 19A Cỡ Dây 0.25-1.65mm2 Vít M3 Màu Đỏ",
+    "url": "https://www.thegioiic.com/rv1-25-3-dau-cos-tron-19a-co-day-0-25-1-65mm2-vit-m3-mau-do",
+    "price_vnd": 342,
+    "stock": 2732,
+    "desc": "Dài: 18mm, đường kính lỗ xỏ dây: 4.3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "RV1.25-4 Đầu Cos Tròn 19A Cỡ Dây 0.25-1.65mm2 Vít M4 Màu Đỏ",
+    "url": "https://www.thegioiic.com/rv1-25-4-dau-cos-tron-19a-co-day-0-25-1-65mm2-vit-m4-mau-do",
+    "price_vnd": 342,
+    "stock": 2520,
+    "desc": "Dài: 22.3mm, đường kính lỗ xỏ dây: 4.3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "RV1.25-3 Đầu Cos Tròn 19A Cỡ Dây 0.25-1.65mm2 Vít M3 Màu Đen",
+    "url": "https://www.thegioiic.com/rv1-25-3-dau-cos-tron-19a-co-day-0-25-1-65mm2-vit-m3-mau-den",
+    "price_vnd": 342,
+    "stock": 2482,
+    "desc": "Dài: 18mm, đường kính lỗ xỏ dây: 4.3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "RV1.25-3 Đầu Cos Tròn 19A Cỡ Dây 0.25-1.65mm2 Vít M3 Màu Xanh Dương",
+    "url": "https://www.thegioiic.com/rv1-25-3-dau-cos-tron-19a-co-day-0-25-1-65mm2-vit-m3-mau-xanh-duong",
+    "price_vnd": 342,
+    "stock": 2229,
+    "desc": "Dài: 18mm, đường kính lỗ xỏ dây: 4.3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "RV1.25-3 Đầu Cos Tròn 19A Cỡ Dây 0.25-1.65mm2 Vít M3 Màu Vàng",
+    "url": "https://www.thegioiic.com/rv1-25-3-dau-cos-tron-19a-co-day-0-25-1-65mm2-vit-m3-mau-vang",
+    "price_vnd": 342,
+    "stock": 1950,
+    "desc": "Dài: 18mm, đường kính lỗ xỏ dây: 4.3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "RV2-4 Đầu Cos Tròn 27A Cỡ Dây 1.04-2.63mm2 Vít M4 Màu Xanh Lá",
+    "url": "https://www.thegioiic.com/rv2-4-dau-cos-tron-27a-co-day-1-04-2-63mm2-vit-m4-mau-xanh-la",
+    "price_vnd": 456,
+    "stock": 1804,
+    "desc": "Dài: 23mm, đường kính lỗ xỏ dây: 4.9mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "RV2-10 Đầu Cos Tròn 27A Cỡ Dây 1.04-2.63mm2 Vít M10 Màu Xanh Dương",
+    "url": "https://www.thegioiic.com/rv2-10-dau-cos-tron-27a-co-day-1-04-2-63mm2-vit-m10-mau-xanh-duong",
+    "price_vnd": 855,
+    "stock": 1799,
+    "desc": "Dài: 31.7mm, đường kính lỗ xỏ dây: 4.9mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "RV1.25-4 Đầu Cos Tròn 19A Cỡ Dây 0.25-1.65mm2 Vít M4 Màu Xanh Dương",
+    "url": "https://www.thegioiic.com/rv1-25-4-dau-cos-tron-19a-co-day-0-25-1-65mm2-vit-m4-mau-xanh-duong",
+    "price_vnd": 342,
+    "stock": 1770,
+    "desc": "Dài: 22.3mm, đường kính lỗ xỏ dây: 4.3mm"
+   }
+  ],
+  "icdr": [],
+  "dttn": [],
+  "lktd": []
+ },
+ "M2x5": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2x5 Ốc Inox 304 M2 Dài 5mm (10pcs)",
+    "url": "https://dientutuyetnga.com/products/m2x5-oc-inox-304-m2-dai-5mm-10pcs",
+    "price_vnd": 1500,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "M2x5 Ốc Đệm M2 Dài 5mm",
+    "url": "https://dientutuyetnga.com/products/m2x5-oc-dem-m2-dai-5mm",
+    "price_vnd": 550,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "SH1.0mm Thẳng Đứng": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 7 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-7-chan-dan-smd-thang-dung",
+    "price_vnd": 1254,
+    "stock": 588,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 5 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-5-chan-dan-smd-thang-dung",
+    "price_vnd": 1083,
+    "stock": 455,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 2 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-2-chan-dan-smd-thang-dung",
+    "price_vnd": 718,
+    "stock": 453,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 6 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-6-chan-dan-smd-thang-dung",
+    "price_vnd": 1254,
+    "stock": 189,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 9 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-9-chan-dan-smd-thang-dung",
+    "price_vnd": 1710,
+    "stock": 169,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 8 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-8-chan-dan-smd-thang-dung",
+    "price_vnd": 1482,
+    "stock": 131,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 3 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-3-chan-dan-smd-thang-dung",
+    "price_vnd": 855,
+    "stock": 48,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 4 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-4-chan-dan-smd-thang-dung",
+    "price_vnd": 969,
+    "stock": 0,
+    "desc": "50V 1A"
+   }
+  ],
+  "icdr": [],
+  "dttn": [],
+  "lktd": []
+ },
+ "SH1.0mm 6 Chân": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 6 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-6-chan-dan-smd-nam-ngang",
+    "price_vnd": 1083,
+    "stock": 1954,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 6 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-6-chan-dan-smd-thang-dung",
+    "price_vnd": 1254,
+    "stock": 189,
+    "desc": "50V 1A"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mosfet 6N80 6A 800V",
+    "url": "https://dientutuyetnga.com/products/mosfet-6n80-6a-800v",
+    "price_vnd": 15000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mosfet 6N60 6A 600V TO-220",
+    "url": "https://dientutuyetnga.com/products/mosfet-6n60-6a-600v-to-220",
+    "price_vnd": 12000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "SH1.0mm 8 Chân": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 8 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-8-chan-dan-smd-thang-dung",
+    "price_vnd": 1482,
+    "stock": 131,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 8 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-8-chan-dan-smd-nam-ngang",
+    "price_vnd": 1368,
+    "stock": 0,
+    "desc": "50V 1A"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "ATMEGA8",
+    "url": "https://dientutuyetnga.com/products/atmega8",
+    "price_vnd": 70000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mosfet 8N60 8A 600V TO-220",
+    "url": "https://dientutuyetnga.com/products/mosfet-8n60-8a-600v-to-220",
+    "price_vnd": 13000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "SH1.0mm 10 Chân": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 10 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-10-chan-dan-smd-nam-ngang",
+    "price_vnd": 1710,
+    "stock": 206,
+    "desc": "50V 1A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu SH1.0mm 10 Chân Dán SMD Thẳng Đứng",
+    "url": "https://www.thegioiic.com/dau-sh1-0mm-10-chan-dan-smd-thang-dung",
+    "price_vnd": 1824,
+    "stock": 0,
+    "desc": "50V 1A"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "KSP10",
+    "url": "https://dientutuyetnga.com/products/ksp10",
+    "price_vnd": 1000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mosfet 10N60 10A 600V TO-220",
+    "url": "https://dientutuyetnga.com/products/mosfet-10n60-10a-600v-to-220",
+    "price_vnd": 14000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "Chuyển Đổi SH1.0mm Sang Dupont": {
+  "tgic": [],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bus 4 Chuyển Đổi SH1.0mm Sang Dupont Đực 2.54mm",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-day-bus-4-chuyen-doi-sh1-0mm-sang-dupont-cai-2-54mm",
+    "price_vnd": 5200,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bus 6 Chuyển Đổi SH1.0mm Sang Dupont Đực 2.54mm",
+    "url": "https://dientutuyetnga.com/products/day-bus-6-chuyen-doi-sh1-0mm-sang-dupont-duc-2-54mm",
+    "price_vnd": 7200,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bus 6 Chuyển Đổi SH1.0mm Sang Dupont Cái 2.54mm",
+    "url": "https://dientutuyetnga.com/products/day-bus-6-chuyen-doi-sh1-0mm-sang-dupont-cai-2-54mm",
+    "price_vnd": 7200,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bus 4 Chuyển Đổi SH1.0mm Sang Dupont Cái 2.54mm",
+    "url": "https://dientutuyetnga.com/products/day-bus-4-chuyen-doi-sh1-0mm-sang-dupont-cai-2-54mm",
+    "price_vnd": 5200,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bus 3 Chuyển Đổi SH1.0mm Sang Dupont Cái 2.54mm",
+    "url": "https://dientutuyetnga.com/products/day-bus-3-chuyen-doi-sh1-0mm-sang-dupont-cai-2-54mm",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Dây Bus 2 Chuyển Đổi SH1.0mm Sang Dupont Cái 2.54mm",
+    "url": "https://dientutuyetnga.com/products/day-bus-2-chuyen-doi-sh1-0mm-sang-dupont-cai-2-54mm",
+    "price_vnd": 3500,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "hàng rào cái đôi 2.54 40 chân": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đôi 2.54mm 40 Chân 2 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-doi-2-54mm-40-chan-2-hang-cao-11-8mm-xuyen-lo",
+    "price_vnd": 4560,
+    "stock": 561,
+    "desc": "2x20 chân, nhựa cao 8.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đôi 2.54mm 40 Chân 2 Hàng SMD",
+    "url": "https://www.thegioiic.com/hang-rao-cai-doi-2-54mm-40-chan-2-hang-smd",
+    "price_vnd": 9576,
+    "stock": 150,
+    "desc": "2x20 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đôi 2.54mm 40 Chân 2 Hàng Chân Cong Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-doi-2-54mm-40-chan-2-hang-chan-cong-xuyen-lo",
+    "price_vnd": 7182,
+    "stock": 73,
+    "desc": "2x20 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đôi 2.54mm 40 Chân 2 Hàng Cao 24mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-doi-2-54mm-40-chan-2-hang-cao-24mm-xuyen-lo",
+    "price_vnd": 17100,
+    "stock": 0,
+    "desc": "40(2x20) chân mạ vàng"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đôi 2.54mm 40 Chân 2 Hàng Cao 19.5mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-doi-2-54mm-40-chan-2-hang-cao-19-5mm-xuyen-lo",
+    "price_vnd": 10260,
+    "stock": 0,
+    "desc": "2x20 chân mạ vàng, nhựa cao 8.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đôi 2.54mm 40 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/hang-rao-cai-doi-2-54mm-40-chan-dan-smd-nam-ngang",
+    "price_vnd": 26220,
+    "stock": 0,
+    "desc": "40(2x20) chân,"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "IC 4060 Binary Counter/Divider CD4060BE",
+    "url": "https://dientutuyetnga.com/products/ic-4060-binary-counter-divider-cd4060be-1",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "IC 4070 Quad Exclisive-OR Gate HCF4070BE",
+    "url": "https://dientutuyetnga.com/products/nhan-ban-tu-ic-4070-quad-exclisive-or-gate-hcf4070be",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "IC Đếm 4013 Flip Flop CD4013BE",
+    "url": "https://dientutuyetnga.com/products/ic-dem-4013-flip-flop-cd4013be-1",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "IC 4011 Quad 2-Input NAND Logic Gates CD4011BE",
+    "url": "https://dientutuyetnga.com/products/ic-4011-quad-2-input-nand-logic-gates-cd4011be-1",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "IC CD4093BE Quad 2-Input NAND Gates Schmitt Trigger",
+    "url": "https://dientutuyetnga.com/products/ic-cd4093be-quad-2-input-nand-gates-schmitt-trigger-1",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "IC Đếm CD4017BE Flip Flop",
+    "url": "https://dientutuyetnga.com/products/ic-dem-cd4017be-flip-flop-1",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TC4027BP",
+    "url": "https://dientutuyetnga.com/products/tc4027bp",
+    "price_vnd": 7000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "CD4002BE",
+    "url": "https://dientutuyetnga.com/products/cd4002be",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "IC 4051 Multiplexer/Demultiplexer Single CD4051BE",
+    "url": "https://dientutuyetnga.com/products/ic-4051-multiplexer-demultiplexer-single-cd4051be",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "CD4043BE",
+    "url": "https://dientutuyetnga.com/products/cd4043be",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "IC 4051 Multiplexer/Demultiplexer Single CD4051BE",
+    "url": "https://dientutuyetnga.com/products/ic-4051-multiplexer-demultiplexer-single-cd4051be-1",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "TC4009UBP",
+    "url": "https://dientutuyetnga.com/products/tc4009ubp",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "CD40193BE",
+    "url": "https://dientutuyetnga.com/products/cd40193be",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "CD40192BE",
+    "url": "https://dientutuyetnga.com/products/cd40192be",
+    "price_vnd": 11000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "CD40110BE",
+    "url": "https://dientutuyetnga.com/products/cd40110be",
+    "price_vnd": 12000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "CD40106BE",
+    "url": "https://dientutuyetnga.com/products/cd40106be",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "IC Đếm CD4017BE Flip Flop",
+    "url": "https://dientutuyetnga.com/products/ic-dem-cd4017be-flip-flop",
+    "price_vnd": 10000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "CD4077BE",
+    "url": "https://dientutuyetnga.com/products/cd4077be",
+    "price_vnd": 9000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "CD4072BE",
+    "url": "https://dientutuyetnga.com/products/cd4072be",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "HEF4073BP",
+    "url": "https://dientutuyetnga.com/products/hef4073bp",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "HCF4094BP",
+    "url": "https://dientutuyetnga.com/products/hcf4094bp",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "HEF4082BP",
+    "url": "https://dientutuyetnga.com/products/hef4082bp",
+    "price_vnd": 6000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "HEF4071BP",
+    "url": "https://dientutuyetnga.com/products/hef4071bp",
+    "price_vnd": 8000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "HEF4081BP",
+    "url": "https://dientutuyetnga.com/products/hef4081bp",
+    "price_vnd": 11000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đôi 2.54mm 2×40 Chân 2 Hàng Cao 11.2mm Xuyên Lỗ mạ vàng",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-doi-2-54mm-2x40-chan-2-hang-cao-11-2mm-xuyen-lo-ma-vang/",
+    "price_vnd": 2000,
+    "stock": 27
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đôi 2.54mm 3 Chân 2 Hàng Chân Cong Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-doi-2-54mm-3-chan-2-hang-chan-cong-xuyen-lo/",
+    "price_vnd": 1800,
+    "stock": 100
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đôi 2.54mm 12 Chân 2 Hàng Cao 8.5mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-doi-2-54mm-12-chan-2-hang-cao-8-5mm-xuyen-lo/",
+    "price_vnd": 1900,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đôi 2.0mm 80 Chân 2 Hàng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-doi-2-0mm-80-chan-2-hang-xuyen-lo/",
+    "price_vnd": 1938,
+    "stock": 141
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đôi 2.0mm 80 Chân Cong 2 Hàng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-doi-2-0mm-80-chan-cong-2-hang-xuyen-lo/",
+    "price_vnd": 4218,
+    "stock": 110
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đôi 2.54mm 80 Chân 2 Hàng Cao 11.2mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-doi-2-54mm-80-chan-2-hang-cao-11-2mm-xuyen-lo/",
+    "price_vnd": 1600,
+    "stock": 2
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đôi 2.54mm 80 Chân 2 Hàng Cao 13mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-doi-2-54mm-80-chan-2-hang-cao-13mm-xuyen-lo/",
+    "price_vnd": 2300,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đôi 2.54mm 80 Chân 2 Hàng Cao 20mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-doi-2-54mm-80-chan-2-hang-cao-20mm-xuyen-lo/",
+    "price_vnd": 2300,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đôi 2.54mm 80 Chân 2 Hàng SMD",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-doi-2-54mm-80-chan-2-hang-smd/",
+    "price_vnd": 3000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đôi 2.0mm 12 Chân 2 Hàng SMD",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-doi-2-0mm-12-chan-2-hang-smd/",
+    "price_vnd": 1900,
+    "stock": 433
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Cái Đôi 2.54mm 20 Chân 2 Hàng Cao 8.5mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-cai-doi-2-54mm-20-chan-2-hang-cao-8-5mm-xuyen-lo/",
+    "price_vnd": 3000,
+    "stock": 40
+   }
+  ]
+ },
+ "hàng rào cái 20 chân": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đơn 2.54mm 20 Chân 1 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-don-2-54mm-20-chan-1-hang-cao-11-8mm-xuyen-lo",
+    "price_vnd": 2052,
+    "stock": 1434,
+    "desc": "1x20 chân, nhựa cao 8.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đôi 2.0mm 20 Chân 2 Hàng SMD",
+    "url": "https://www.thegioiic.com/hang-rao-cai-doi-2-0mm-20-chan-2-hang-smd",
+    "price_vnd": 3762,
+    "stock": 682,
+    "desc": "2x10 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đôi 2.54mm 20 Chân 2 Hàng Cao 11.8mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-doi-2-54mm-20-chan-2-hang-cao-11-8mm-xuyen-lo",
+    "price_vnd": 1710,
+    "stock": 580,
+    "desc": "20(2x10) chân, phần nhựa cao 8.5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "F2.0 2x20P Hàng Rào Cái Đôi 2.0mm 40 Chân 2 Hàng Cao 4.3mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/f2-0-2x20p-hang-rao-cai-doi-2-0mm-40-chan-2-hang-cao-4-3mm-xuyen-lo",
+    "price_vnd": 5016,
+    "stock": 486,
+    "desc": "40(2x20) chân, phần nhựa cao 4.3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "F2.0 2x10P Hàng Rào Cái Đôi 2.0mm 20 Chân 2 Hàng Cao 4.3mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/f2-0-2x10p-hang-rao-cai-doi-2-0mm-20-chan-2-hang-cao-4-3mm-xuyen-lo",
+    "price_vnd": 2850,
+    "stock": 463,
+    "desc": "20(2x10) chân, phần nhựa cao 4.3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đơn 2.54mm 20 Chân Dán SMD Nằm Ngang",
+    "url": "https://www.thegioiic.com/hang-rao-cai-don-2-54mm-20-chan-dan-smd-nam-ngang",
+    "price_vnd": 13680,
+    "stock": 195,
+    "desc": "1x20 chân"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đơn 2.0mm 20 Chân 1 Hàng Cao 4.3mm Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-don-2-0mm-20-chan-1-hang-cao-4-3mm-xuyen-lo",
+    "price_vnd": 3420,
+    "stock": 187,
+    "desc": "1x20 chân, nhựa cao 4.3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Hàng Rào Cái Đôi 2.54mm 20 Chân 2 Hàng Chân Cong Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/hang-rao-cai-doi-2-54mm-20-chan-2-hang-chan-cong-xuyen-lo",
+    "price_vnd": 3876,
+    "stock": 168,
+    "desc": "2x10 chân"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mosfet 20N60 20A 600V",
+    "url": "https://dientutuyetnga.com/products/mosfet-20n60-20a-600v",
+    "price_vnd": 25000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mosfet 20N60 20A 600V TO-220",
+    "url": "https://dientutuyetnga.com/products/mosfet-20n60-20a-600v-to-220",
+    "price_vnd": 17000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XH 2mm 4 Chân Thẳng Xuyên Lỗ A200E1L1-2W4P11 JXTCONN",
+    "url": "https://linhkienthuduc.com/san-pham/dau-hx-xh2-54-2pzz-chan-thang-xuyen-lo-hanxia/",
+    "price_vnd": 900,
+    "stock": 2999
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu XY-PH2.0-4A11 Chân Thẳng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/dau-xy-ph2-0-4a11-chan-thang-xuyen-lo/",
+    "price_vnd": 400,
+    "stock": 379
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "FFC FPC Connector 6 Position 0.5mm Pitch Top Contact",
+    "url": "https://linhkienthuduc.com/san-pham/ffc-fpc-connector-6-position-0-5mm-pitch-top-contact/",
+    "price_vnd": 2000,
+    "stock": 18
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Khay nano sim 7 chân mã SIM92006-0137 hãng NextG",
+    "url": "https://linhkienthuduc.com/san-pham/khay-nano-sim-7-chan-ma-sim92006-0137-hang-nextg/",
+    "price_vnd": 6000,
+    "stock": 54
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "HYCW104-TF08-375B",
+    "url": "https://linhkienthuduc.com/san-pham/hycw104-tf08-375b/",
+    "price_vnd": 12000,
+    "stock": 30
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cổng USB Type A Cái 2.0 4 chân cắm hàn board cong 90 độ",
+    "url": "https://linhkienthuduc.com/san-pham/cong-usb-type-a-cai-2-0-4-chan-cam-han-board-cong-90-do/",
+    "price_vnd": 2000,
+    "stock": 4748
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Header 4P PH2.0-4P Cái cắm đứng",
+    "url": "https://linhkienthuduc.com/san-pham/header-4p-ph2-0-4p-cai-cam-dung/",
+    "price_vnd": 1000,
+    "stock": 170
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Header 6P PH2.0-6P Cái cong 90",
+    "url": "https://linhkienthuduc.com/san-pham/header-6p-ph2-0-6p-cai-cong-90/",
+    "price_vnd": 500,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Header 6P PH2.0-6P Cái cắm đứng",
+    "url": "https://linhkienthuduc.com/san-pham/header-6p-ph2-0-6p-cai-cam-dung/",
+    "price_vnd": 1500,
+    "stock": 500
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân 1 Hàng Cao 20mm",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-don-2-54mm-40-chan-1-hang-cao-20mm/",
+    "price_vnd": 3500,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cổng USB Micro-B 2.0 Đầu Cái 5 Chân SMD V1 – cái",
+    "url": "https://linhkienthuduc.com/san-pham/cong-usb-micro-b-2-0-dau-cai-5-chan-smd-v1-cai/",
+    "price_vnd": 1254,
+    "stock": 579
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cổng USB Type A Cái 2.0 4 chân cắm hàn board",
+    "url": "https://linhkienthuduc.com/san-pham/cong-usb-type-a-cai-2-0-4-chan-cam-han-board/",
+    "price_vnd": 2850,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cổng USB Type A Đực 2.0 4 chân cắm hàn board",
+    "url": "https://linhkienthuduc.com/san-pham/cong-usb-type-a-duc-2-0-4-chan-cam-han-board/",
+    "price_vnd": 2850,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cổng USB Type B Cái 2.0 hàn board",
+    "url": "https://linhkienthuduc.com/san-pham/cong-usb-type-b-cai-2-0-han-board/",
+    "price_vnd": 2850,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đơn 2.0mm 40 Chân 1 Hàng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-don-2-0mm-40-chan-1-hang-xuyen-lo/",
+    "price_vnd": 1026,
+    "stock": 12
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đôi 2.0mm 80 Chân 2 Hàng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-doi-2-0mm-80-chan-2-hang-xuyen-lo/",
+    "price_vnd": 1938,
+    "stock": 141
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đôi 2.0mm 80 Chân Cong 2 Hàng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-doi-2-0mm-80-chan-cong-2-hang-xuyen-lo/",
+    "price_vnd": 4218,
+    "stock": 110
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đơn 2.0mm 40 Chân Cong 1 Hàng Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-don-2-0mm-40-chan-cong-1-hang-xuyen-lo/",
+    "price_vnd": 1254,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Jumper nối đen 2.54mm",
+    "url": "https://linhkienthuduc.com/san-pham/jumper-noi-den-2-54mm/",
+    "price_vnd": 194,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân 1 Hàng Cao 11.5mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-don-2-54mm-40-chan-1-hang-cao-11-5mm-xuyen-lo/",
+    "price_vnd": 1500,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đơn 2.54mm 40 Chân 1 Hàng Cao 20mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-don-2-54mm-40-chan-1-hang-cao-20mm-xuyen-lo/",
+    "price_vnd": 2000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Hàng Rào Đực Đôi 2.54mm 80 Chân 2 Hàng Cao 20mm Xuyên Lỗ",
+    "url": "https://linhkienthuduc.com/san-pham/hang-rao-duc-doi-2-54mm-80-chan-2-hang-cao-20mm-xuyen-lo/",
+    "price_vnd": 2300,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Cổng USB Micro-B 2.0 Đầu Cái 5 Chân Hàn Đứng PCB",
+    "url": "https://linhkienthuduc.com/san-pham/cong-usb-micro-b-2-0-dau-cai-5-chan-han-dung-pcb/",
+    "price_vnd": 1600,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Đầu Nối Nhiệt K Plug Omega Thermocouple -29~220°C Đực",
+    "url": "https://linhkienthuduc.com/san-pham/dau-noi-nhiet-k-plug-omega-thermocouple-29220c-duc/",
+    "price_vnd": 35000,
+    "stock": 98
+   }
+  ]
+ },
+ "vít M2 x 5": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "SV1.25-3 Đầu Cos Chữ Y Có Vỏ Dây 0.5-1.5mm2 Vít M3 Màu Xanh Dương",
+    "url": "https://www.thegioiic.com/sv1-25-3-dau-cos-chu-y-co-vo-day-0-5-1-5mm2-vit-m3-mau-xanh-duong",
+    "price_vnd": 456,
+    "stock": 35614,
+    "desc": "Độ dày 0.8mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "SV2-3 Đầu Cos Chữ Y Có Vỏ Dây 1.5-2.5mm2 Vít M3 Màu Xanh Dương",
+    "url": "https://www.thegioiic.com/sv2-3-dau-cos-chu-y-co-vo-day-1-5-2-5mm2-vit-m3-mau-xanh-duong",
+    "price_vnd": 399,
+    "stock": 21160,
+    "desc": "Độ dày 0.8mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "SV1.25-3 Đầu Cos Chữ Y Có Vỏ Dây 0.5-1.5mm2 Vít M3 Màu Xanh Lá",
+    "url": "https://www.thegioiic.com/sv1-25-3-dau-cos-chu-y-co-vo-day-0-5-1-5mm2-vit-m3-mau-xanh-la",
+    "price_vnd": 456,
+    "stock": 9841,
+    "desc": "Độ dày 0.8mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "SV1.25-4 Đầu Cos Chữ Y Có Vỏ Dây 0.5-1.5mm2 Vít M4 Màu Xanh Dương",
+    "url": "https://www.thegioiic.com/sv1-25-4-dau-cos-chu-y-co-vo-day-0-5-1-5mm2-vit-m4-mau-xanh-duong",
+    "price_vnd": 456,
+    "stock": 8410,
+    "desc": "Độ dày 0.8mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Vít Nhọn PA M2 x 5mm 304",
+    "url": "https://www.thegioiic.com/vit-nhon-pa-m2-x-5mm-304",
+    "price_vnd": 388,
+    "stock": 8105,
+    "desc": "Vít nhọn loại M2, dài 5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "SV2-4 Đầu Cos Chữ Y Có Vỏ Dây 1.5-2.5mm2 Vít M4 Màu Xanh Dương",
+    "url": "https://www.thegioiic.com/sv2-4-dau-cos-chu-y-co-vo-day-1-5-2-5mm2-vit-m4-mau-xanh-duong",
+    "price_vnd": 399,
+    "stock": 3698,
+    "desc": "Độ dày 0.8mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Vít Máy KM M2.5 x 3mm",
+    "url": "https://www.thegioiic.com/vit-may-km-m2-5-x-3mm",
+    "price_vnd": 262,
+    "stock": 3357,
+    "desc": "Vít đầu bằng M2.5 không đai, chiều dài 3mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "SV1.25-4 Đầu Cos Chữ Y Có Vỏ Dây 0.5-1.5mm2 Vít M4 Màu Xanh Lá",
+    "url": "https://www.thegioiic.com/sv1-25-4-dau-cos-chu-y-co-vo-day-0-5-1-5mm2-vit-m4-mau-xanh-la",
+    "price_vnd": 456,
+    "stock": 3038,
+    "desc": "Độ dày 0.8mm"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mosfet 5N60 5A 600V TO-220",
+    "url": "https://dientutuyetnga.com/products/mosfet-5n60-5a-600v-to-220",
+    "price_vnd": 11500,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32‑S3 Ethernet Kit",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-s3-ethernet-kit-rj45/",
+    "price_vnd": 420000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32‑C5 Ethernet Kit",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-c5-ethernet-kit/",
+    "price_vnd": 420000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "ESP32-C5-DevKitC-1 mạch phát triển WIFI 6 băng tần kép 2.4Ghz và 5Ghz TDM2524",
+    "url": "https://linhkienthuduc.com/san-pham/esp32-c5-devkitc-1-mach-phat-trien-wifi-6-bang-tan-kep-2-4ghz-va-5ghz-tdm2524/",
+    "price_vnd": 160000,
+    "stock": 1
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Kit phát triển ESP32-S3-N16R8 Wifi Bluetooth TDM2533",
+    "url": "https://linhkienthuduc.com/san-pham/kit-phat-trien-wifi-bluetooth-esp32-s3-devkit-n16r8-tdm2533/",
+    "price_vnd": 165000,
+    "stock": 59
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Kit phát triển Wi-Fi Bluetooth ESP32 USB Type C 38 chân",
+    "url": "https://linhkienthuduc.com/san-pham/kit-phat-trien-wi-fi-bluetooth-esp32-usb-type-c-38-chan/",
+    "price_vnd": 145000,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "SV2-4 Đầu Cos Chữ Y Có Vỏ Dây 1.5-2.5mm2 Vít M4 Màu Đen",
+    "url": "https://linhkienthuduc.com/san-pham/sv2-4-dau-cos-chu-y-co-vo-day-1-5-2-5mm2-vit-m4-mau-den/",
+    "price_vnd": 500,
+    "stock": 2000
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "SV2-4 Đầu Cos Chữ Y Có Vỏ Dây 1.5-2.5mm2 Vít M4 Màu Đỏ",
+    "url": "https://linhkienthuduc.com/san-pham/sv2-4-dau-cos-chu-y-co-vo-day-1-5-2-5mm2-vit-m4-mau-do/",
+    "price_vnd": 500,
+    "stock": 2000
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Kit phát triển Wifi Bluetooth Nano ESP32-S3 N16R8",
+    "url": "https://linhkienthuduc.com/san-pham/kit-phat-trien-wifi-bluetooth-nano-esp32-s3-n16r8/",
+    "price_vnd": 179000,
+    "stock": 99
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Vít đinh M2x4 đầu nhọn – Cái",
+    "url": "https://linhkienthuduc.com/san-pham/vit-dinh-m2x4-dau-nhon-cai/",
+    "price_vnd": 150,
+    "stock": 0
+   }
+  ]
+ },
+ "lục giác M2 x 5": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Ốc Lục Giác M2.5 x 10mm DIN912 304",
+    "url": "https://www.thegioiic.com/oc-luc-giac-m2-5-x-10mm-din912-304",
+    "price_vnd": 627,
+    "stock": 4537,
+    "desc": "Ren: M2.5(2.5mm), dài 10mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Vít Lục Giác 10.9 M2.5 x 12mm DIN7991",
+    "url": "https://www.thegioiic.com/vit-luc-giac-10-9-m2-5-x-12mm-din7991",
+    "price_vnd": 388,
+    "stock": 2063,
+    "desc": "Vít M2.5(2.5mm) lục giác, dài 12mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Ốc Lục Giác M2.5 x 14mm DIN912 304",
+    "url": "https://www.thegioiic.com/oc-luc-giac-m2-5-x-14mm-din912-304",
+    "price_vnd": 735,
+    "stock": 1876,
+    "desc": "Ren: M2.5(2.5mm), dài 14mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Ốc Lục Giác Chìm M2.5 x 6mm DIN916 Thép Carbon",
+    "url": "https://www.thegioiic.com/oc-luc-giac-chim-m2-5-x-6mm-din916-thep-carbon",
+    "price_vnd": 741,
+    "stock": 1770,
+    "desc": "Ren: M2.5(2.5mm), chiều dài 6mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Ốc Lục Giác Chìm M2.5 x 4mm DIN916 Thép Carbon",
+    "url": "https://www.thegioiic.com/oc-luc-giac-chim-m2-5-x-4mm-din916-thep-carbon",
+    "price_vnd": 741,
+    "stock": 1670,
+    "desc": "Ren: M2.5(2.5mm), chiều dài 4mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Ốc Lục Giác Chìm M2.5 x 5mm DIN916 Thép Carbon",
+    "url": "https://www.thegioiic.com/oc-luc-giac-chim-m2-5-x-5mm-din916-thep-carbon",
+    "price_vnd": 741,
+    "stock": 1631,
+    "desc": "Ren: M2.5(2.5mm), chiều dài 5mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Vít Lục Giác 10.9 M2.5 x 4mm DIN7991",
+    "url": "https://www.thegioiic.com/vit-luc-giac-10-9-m2-5-x-4mm-din7991",
+    "price_vnd": 570,
+    "stock": 1593,
+    "desc": "Vít M2.5(2.5mm) lục giác, dài 4mm"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Ốc Lục Giác Chìm M2.5 x 3mm DIN916 Thép Carbon",
+    "url": "https://www.thegioiic.com/oc-luc-giac-chim-m2-5-x-3mm-din916-thep-carbon",
+    "price_vnd": 741,
+    "stock": 1435,
+    "desc": "Ren: M2.5(2.5mm), chiều dài 3mm"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mosfet 5N60 5A 600V TO-220",
+    "url": "https://dientutuyetnga.com/products/mosfet-5n60-5a-600v-to-220",
+    "price_vnd": 11500,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "điện trở 100K 0805": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở 100 KOhm 0805 1%",
+    "url": "https://www.thegioiic.com/dien-tro-100-kohm-0805-1-",
+    "price_vnd": 95,
+    "stock": 14476,
+    "desc": "Code 1003, 1/8W"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở 100 KOhm 0805 5%",
+    "url": "https://www.thegioiic.com/dien-tro-100-kohm-0805-5-",
+    "price_vnd": 82,
+    "stock": 6850,
+    "desc": "Code 104, 1/8W"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở Mạng 100 KOhm 5% 4 x 0805",
+    "url": "https://www.thegioiic.com/dien-tro-mang-100-kohm-5-4-x-0805",
+    "price_vnd": 433,
+    "stock": 0,
+    "desc": "4 điện trở 0603, 5%"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở Mạng 100 KOhm 5% 8 x 0805",
+    "url": "https://www.thegioiic.com/dien-tro-mang-100-kohm-5-8-x-0805",
+    "price_vnd": 912,
+    "stock": 0,
+    "desc": "8 điện trở 0508, 5%"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Điện trở 100K 0805 1% (gói 100 con)",
+    "url": "https://icdayroi.com/dien-tro-100k-0805-1-goi-50-con",
+    "price_vnd": 6000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 100K 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-100k-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "RV09-104 Biến Trở Đứng 100K",
+    "url": "https://dientutuyetnga.com/products/rv09-104-bien-tro-dung-100k",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở Nhiệt TTC 100K",
+    "url": "https://dientutuyetnga.com/products/dien-tro-nhiet-ttc-100k",
+    "price_vnd": 4000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "MF58 Trở Nhiệt NTC 100K",
+    "url": "https://dientutuyetnga.com/products/mf58-tro-nhiet-ntc-100k",
+    "price_vnd": 3000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "3006P-104 Biến Trở Tinh Chỉnh Ngang 100K",
+    "url": "https://dientutuyetnga.com/products/3006p-104-bien-tro-tinh-chinh-ngang-100k",
+    "price_vnd": 5000,
+    "stock": null
+   },
+   {
+    "shop": "dientutuyetnga",
+    "name": "Biến Trở Trượt Radio 100K",
+    "url": "https://dientutuyetnga.com/products/bien-tro-truot-radio-100k",
+    "price_vnd": 5000,
+    "stock": null
+   }
+  ],
+  "lktd": [
+   {
+    "shop": "linhkienthuduc",
+    "name": "NTC Thermistors 100kΩ 100mW ±1% 3950K 0805",
+    "url": "https://linhkienthuduc.com/san-pham/ntc-thermistors-100k%cf%89-100mw-%c2%b11-3950k-0805/",
+    "price_vnd": 2500,
+    "stock": 0
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện Trở Nhiệt NTC 100K 1% 3950K -40~125°C SDNT2012X104F3950FTF 0805",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-nhiet-ntc-100k-1-3950k-40125c-sdnt2012x104f3950ftf-0805/",
+    "price_vnd": 1900,
+    "stock": 2482
+   },
+   {
+    "shop": "linhkienthuduc",
+    "name": "Điện trở 100K Ohm 0805 1%",
+    "url": "https://linhkienthuduc.com/san-pham/dien-tro-100k-ohm-0805-1/",
+    "price_vnd": 90,
+    "stock": 8096
+   }
+  ]
+ },
+ "điện trở 180 ohm 0805": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở 180 Ohm 0805 5%",
+    "url": "https://www.thegioiic.com/dien-tro-180-ohm-0805-5-",
+    "price_vnd": 82,
+    "stock": 5200,
+    "desc": "Code 181, 1/8W"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Điện Trở 180 Ohm 0805 1%",
+    "url": "https://www.thegioiic.com/dien-tro-180-ohm-0805-1-",
+    "price_vnd": 95,
+    "stock": 3606,
+    "desc": "Code 1800, 1/8W"
+   }
+  ],
+  "icdr": [
+   {
+    "shop": "icdayroi",
+    "name": "Điện trở 180R 0805 1% (gói 100 con)",
+    "url": "https://icdayroi.com/dien-tro-180-ohm-0805-1-goi-50-con",
+    "price_vnd": 6000,
+    "stock": null
+   }
+  ],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Điện Trở 180 Ohm 0805 1%",
+    "url": "https://dientutuyetnga.com/products/dien-tro-180-ohm-0805-1",
+    "price_vnd": 3000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ },
+ "PH2.0mm 2 Chân Thẳng": {
+  "tgic": [
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0mm 4 Chân Thẳng Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/dau-ph2-0mm-4-chan-thang-xuyen-lo",
+    "price_vnd": 331,
+    "stock": 5199,
+    "desc": "100V 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0mm 3 Chân Thẳng Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/dau-ph2-0mm-3-chan-thang-xuyen-lo",
+    "price_vnd": 251,
+    "stock": 3000,
+    "desc": "100V 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0mm 2 Chân Thẳng Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/dau-ph2-0mm-2-chan-thang-xuyen-lo",
+    "price_vnd": 182,
+    "stock": 2010,
+    "desc": "100V 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0mm 7 Chân Thẳng Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/dau-ph2-0mm-7-chan-thang-xuyen-lo",
+    "price_vnd": 570,
+    "stock": 1468,
+    "desc": "100V 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0mm 8 Chân Thẳng Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/dau-ph2-0mm-8-chan-thang-xuyen-lo",
+    "price_vnd": 650,
+    "stock": 1142,
+    "desc": "100V 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0mm 5 Chân Thẳng Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/dau-ph2-0mm-5-chan-thang-xuyen-lo",
+    "price_vnd": 410,
+    "stock": 1136,
+    "desc": "100V 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0mm 11 Chân Thẳng Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/dau-ph2-0mm-11-chan-thang-xuyen-lo",
+    "price_vnd": 912,
+    "stock": 795,
+    "desc": "100V 2A"
+   },
+   {
+    "shop": "thegioiic",
+    "name": "Đầu PH2.0mm 12 Chân Thẳng Xuyên Lỗ",
+    "url": "https://www.thegioiic.com/dau-ph2-0mm-12-chan-thang-xuyen-lo",
+    "price_vnd": 969,
+    "stock": 497,
+    "desc": "100V 2A"
+   }
+  ],
+  "icdr": [],
+  "dttn": [
+   {
+    "shop": "dientutuyetnga",
+    "name": "Mosfet 2N60 2A 600V TO-220",
+    "url": "https://dientutuyetnga.com/products/mosfet-2n60-2a-600v-to-220",
+    "price_vnd": 10000,
+    "stock": null
+   }
+  ],
+  "lktd": []
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "PASS": true,
+ "n_blocks": 42,
+ "near_mm": 3.0,
+ "parts": [
+  {
+   "part": "module_tray",
+   "min_mm": 0.0,
+   "common_mm3": 0.0,
+   "carrier_block": 41,
+   "carrier_block_bbox_xyz": [
+    -41.2,
+    33.5,
+    -18.9,
+    18.9,
+    19.7,
+    20.81
+   ]
+  },
+  {
+   "part": "tub",
+   "min_mm": 0.0,
+   "common_mm3": 0.0,
+   "carrier_block": 41,
+   "carrier_block_bbox_xyz": [
+    -41.2,
+    33.5,
+    -18.9,
+    18.9,
+    19.7,
+    20.81
+   ]
+  },
+  {
+   "part": "dummy_mt3608_logic",
+   "min_mm": 0.15,
+   "common_mm3": 0.0,
+   "carrier_block": 12,
+   "carrier_block_bbox_xyz": [
+    18.1,
+    24.1,
+    13.8,
+    18.4,
+    13.61,
+    23.02
+   ]
+  },
+  {
+   "part": "body_outer_shell",
+   "min_mm": 0.19,
+   "common_mm3": 0.0,
+   "carrier_block": 41,
+   "carrier_block_bbox_xyz": [
+    -41.2,
+    33.5,
+    -18.9,
+    18.9,
+    19.7,
+    20.81
+   ]
+  },
+  {
+   "part": "dummy_drv8833",
+   "min_mm": 0.4,
+   "common_mm3": 0.0,
+   "carrier_block": 41,
+   "carrier_block_bbox_xyz": [
+    -41.2,
+    33.5,
+    -18.9,
+    18.9,
+    19.7,
+    20.81
+   ]
+  },
+  {
+   "part": "dummy_motor_L",
+   "min_mm": 0.595,
+   "common_mm3": 0.0,
+   "carrier_block": 37,
+   "carrier_block_bbox_xyz": [
+    -26.0,
+    -21.0,
+    15.1,
+    17.9,
+    17.39,
+    19.62
+   ]
+  },
+  {
+   "part": "dummy_motor_R",
+   "min_mm": 0.675,
+   "common_mm3": 0.0,
+   "carrier_block": 41,
+   "carrier_block_bbox_xyz": [
+    -41.2,
+    33.5,
+    -18.9,
+    18.9,
+    19.7,
+    20.81
+   ]
+  },
+  {
+   "part": "dummy_bmi160",
+   "min_mm": 0.881,
+   "common_mm3": 0.0,
+   "carrier_block": 38,
+   "carrier_block_bbox_xyz": [
+    7.0,
+    9.0,
+    9.9,
+    11.1,
+    18.36,
+    19.61
+   ]
+  },
+  {
+   "part": "dummy_esp32_board",
+   "min_mm": 1.19,
+   "common_mm3": 0.0,
+   "carrier_block": 41,
+   "carrier_block_bbox_xyz": [
+    -41.2,
+    33.5,
+    -18.9,
+    18.9,
+    19.7,
+    20.81
+   ]
+  },
+  {
+   "part": "dummy_cliff_0",
+   "min_mm": 2.8,
+   "common_mm3": 0.0,
+   "carrier_block": 27,
+   "carrier_block_bbox_xyz": [
+    25.0,
+    33.0,
+    10.4,
+    18.4,
+    7.16,
+    22.73
+   ]
+  },
+  {
+   "part": "dummy_cliff_3",
+   "min_mm": 2.907,
+   "common_mm3": 0.0,
+   "carrier_block": 11,
+   "carrier_block_bbox_xyz": [
+    -34.0,
+    -28.1,
+    -18.7,
+    -14.1,
+    13.61,
+    23.02
+   ]
+  },
+  {
+   "part": "dummy_esp32_usb",
+   "min_mm": 5.961,
+   "common_mm3": 0.0,
+   "carrier_block": 11,
+   "carrier_block_bbox_xyz": [
+    -34.0,
+    -28.1,
+    -18.7,
+    -14.1,
+    13.61,
+    23.02
+   ]
+  },
+  {
+   "part": "lift_frame",
+   "min_mm": 13.465,
+   "common_mm3": 0.0,
+   "carrier_block": 41,
+   "carrier_block_bbox_xyz": [
+    -41.2,
+    33.5,
+    -18.9,
+    18.9,
+    19.7,
+    20.81
+   ]
+  }
+ ],
+ "clashes": [],
+ "note": "khe 0 + giao 0 = tiep xuc mat (do/kep), hop le",
+ "seconds": 656.1
+}
