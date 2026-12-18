@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "vector_mainboard") (type "KiCad") (uri "${KIPRJMOD}/lib/vector_mainboard.kicad_sym") (options "") (descr ""))
+)

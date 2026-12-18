@@ -1,6 +1,6 @@
 # 06 – QA độc lập carrier mainboard PCB bằng agy-minion (GĐ4)
 
-Tài liệu ghi lại cách kiểm tra, các điểm tự sửa trước QA và toàn bộ phản hồi của agy-minion cho carrier PCB `pcb/vector_mainboard`.
+Tài liệu ghi lại cách kiểm tra, các điểm tự sửa trước QA và toàn bộ phản hồi của agy-minion cho carrier PCB `pcb/v1/vector_mainboard`.
 
 GĐ4 chỉ làm mạch. Không có code firmware (C/C++/ESP-IDF/Arduino) nào được viết.
 
@@ -12,23 +12,23 @@ GĐ4 chỉ làm mạch. Không có code firmware (C/C++/ESP-IDF/Arduino) nào đ
 - Konnect dùng cho: tạo project, đặt luật / netclass ban đầu, ERC, DRC, snapshot PDF.
 
 **Script dựng mạch (chỉ dựng ECAD, không phải firmware)**
-- `pcb/tools/gen_schematic.py`: schematic 4 sheet.
+- `pcb/v1/tools/gen_schematic.py`: schematic 4 sheet.
   - power
   - mcu
   - motion
   - sensors / head bus
-- `pcb/tools/gen_pcb.py`: outline theo `cad/dimensions.json`, đặt linh kiện, router và đổ đồng GND.
+- `pcb/v1/tools/gen_pcb.py`: outline theo `cad/dimensions.json`, đặt linh kiện, router và đổ đồng GND.
   - Router: PathFinder trên lưới 0.254 mm; GND được đàm phán chung với tín hiệu.
   - Sau route: nới rộng track nguồn, khâu via GND, nối đảo GND.
   - `ensure_project_rules()` ghi lại luật JLCPCB và netclass vào `.kicad_pro` mỗi lần chạy.
-- `pcb/tools/export_pcb.py`: xuất qua `kicad-cli`.
-  - `pcb/export/mainboard.step`
+- `pcb/v1/tools/export_pcb.py`: xuất qua `kicad-cli`.
+  - `pcb/v1/export/mainboard.step`
   - Gerber 9 lớp + khoan + job
   - SVG / PDF
-  - ảnh 3D `pcb/renders/pcb_3d_*.png`
+  - ảnh 3D `pcb/v1/renders/pcb_3d_*.png`
 
 **Trang review cho QA**
-- `pcb/tools/qa_page.py` sinh `pcb/export/review.html`. Mọi số liệu đọc thẳng từ file thiết kế, không nhập tay:
+- `pcb/v1/tools/qa_page.py` sinh `pcb/v1/export/review.html`. Mọi số liệu đọc thẳng từ file thiết kế, không nhập tay:
   - ERC / DRC
   - bảng GPIO trích từ docs/03
   - ảnh schematic, ảnh PCB
@@ -44,9 +44,9 @@ GĐ4 chỉ làm mạch. Không có code firmware (C/C++/ESP-IDF/Arduino) nào đ
 
 | Hạng mục | Kết quả |
 |---|---|
-| ERC (Konnect `run_erc`, 4 sheet) | 0 lỗi, 0 cảnh báo (`pcb/export/erc_report.json`) |
-| DRC `kicad-cli --severity-all --schematic-parity` | 0 vi phạm, 0 chưa nối, 0 lệch schematic (`pcb/export/drc_report.json`) |
-| DRC Konnect `run_drc` (refill zone) | 0 lỗi, 0 cảnh báo, 0 chưa nối, 0 parity (`pcb/export/drc_report_konnect.json`) |
+| ERC (Konnect `run_erc`, 4 sheet) | 0 lỗi, 0 cảnh báo (`pcb/v1/export/erc_report.json`) |
+| DRC `kicad-cli --severity-all --schematic-parity` | 0 vi phạm, 0 chưa nối, 0 lệch schematic (`pcb/v1/export/drc_report.json`) |
+| DRC Konnect `run_drc` (refill zone) | 0 lỗi, 0 cảnh báo, 0 chưa nối, 0 parity (`pcb/v1/export/drc_report_konnect.json`) |
 | Board | 74.7 × 37.8 mm, 2 lớp, dày 1.2 mm. CAD x −41.2..33.5, \|y\| ≤ 18.9; z 19.7..20.9 |
 | Luật (JLCPCB 2 lớp) | Clearance 0.2; track tối thiểu 0.2; via 0.6/0.3; lỗ–lỗ 0.25; đồng–mép 0.3 |
 | Netclass | Default 0.25; `PWR_0.8mm` 0.8 (+VBAT, +5V_ACT, +5V_LOGIC, +5V_BOARD); `MOTOR_0.6mm` 0.6 (MOT_x_A/B); `PWR_3V3` 0.5 (+3V3_LOGIC) |

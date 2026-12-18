@@ -267,7 +267,7 @@
       "src": "Cat tu Board dong duc lo 5x7cm (dientutuyetnga); T = PCB 1.6 + linh kien nam",
       "confidence": "datasheet",
       "url": "https://dientutuyetnga.com/products/board-dong-duc-lo-pcb-5x7cm",
-      "note": "GD4: KHONG con dung - thay bang carrier PCB (pcb/vector_mainboard)"
+      "note": "GD4: KHONG con dung - thay bang carrier PCB (pcb/v1/vector_mainboard)"
     }
   },
   "drivetrain": {
@@ -1049,8 +1049,8 @@
     }
   },
   "carrier_pcb": {
-    "kicad": "pcb/vector_mainboard/vector_mainboard.kicad_pcb",
-    "step": "pcb/export/mainboard.step",
+    "kicad": "pcb/v1/vector_mainboard/vector_mainboard.kicad_pcb",
+    "step": "pcb/v1/export/mainboard.step",
     "z_bottom": 19.7,
     "t": 1.2,
     "layers": 2,

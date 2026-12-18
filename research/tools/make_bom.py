@@ -130,9 +130,9 @@ BOM = [
      456, 2, "5320", "40V 0.6A", "SOT-23",
      "Q1 trên carrier: low-side 4 LED IR (80mA) – bật/tắt để trừ ánh sáng nền. (GĐ4: thay P2N2222A TO-92.)"),
     # ---------------- Carrier PCB (GĐ4) ----------------
-    ("PCB carrier", "Mạch in 2 lớp 1.2mm, 74.7 x 37.8 mm (pcb/export/gerber)", "Gia công ngoài (vd JLCPCB)",
+    ("PCB carrier", "Mạch in 2 lớp 1.2mm, 74.7 x 37.8 mm (pcb/v1/export/gerber)", "Gia công ngoài (vd JLCPCB)",
      "-", 0, 1, "-", "-", "74.7 x 37.8 x 1.2",
-     "Không có ở 4 shop (chỉ bán linh kiện). Gerber + drill trong pcb/export/gerber/."),
+     "Không có ở 4 shop (chỉ bán linh kiện). Gerber + drill trong pcb/v1/export/gerber/."),
     ("Đầu nối carrier", "Đầu SH1.0mm 5 Chân Dán SMD Thẳng Đứng", TG,
      "https://www.thegioiic.com/dau-sh1-0mm-5-chan-dan-smd-thang-dung",
      1083, 1, "455", "1A/chân", "SH 1.0mm 5P đứng", "J10 SPK (MAX98357)."),

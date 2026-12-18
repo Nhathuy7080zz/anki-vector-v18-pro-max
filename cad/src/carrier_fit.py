@@ -1,4 +1,4 @@
-"""GD4: kiem tra lap carrier PCB (pcb/export/mainboard.step, dat o z_bottom theo dimensions.json) trong khung CAD v2.
+"""GD4: kiem tra lap carrier PCB (pcb/v1/export/mainboard.step, dat o z_bottom theo dimensions.json) trong khung CAD v2.
 Voi tung khoi (board + tung linh kien co model 3D) cua carrier: the tich giao va khe ho nho nhat toi moi chi tiet
 lan can o tu the mac dinh. Tiep xuc mat (gia do sau, tru vit) = khe 0, giao 0 -> hop le.
 Ghi cad/export/reports/carrier_fit.json + in bang.
